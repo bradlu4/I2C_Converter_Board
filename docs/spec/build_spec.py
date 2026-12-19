@@ -151,6 +151,15 @@ def main() -> None:
     if len(sys.argv) != 3:
         sys.exit(__doc__)
     src, dst = Path(sys.argv[1]), Path(sys.argv[2])
+    # Word keeps an owner file "~$<name minus first 2 chars>" while the document is open,
+    # and the .docx itself cannot be overwritten then.
+    lock = dst.with_name("~$" + dst.name[2:])
+    if lock.exists():
+        try:
+            with open(dst, "r+b"):
+                pass  # writable: the lock file is just stale
+        except OSError:
+            sys.exit(f"{dst} is open in Word; close it and run again.")
     run_pandoc(src, dst)
     removed = clean_docx(dst)
     print(f"built {dst}; removed {len(removed)} unused part(s): {removed}")

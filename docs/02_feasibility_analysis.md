@@ -2,6 +2,7 @@
 
 > 依據：01_requirements_analysis.md
 > 標示「待查證」的數值是初估或來自網路搜尋，選定零件前必須核對原廠 datasheet 的最新版本。
+> **2026-12-19 更新**：§4 的 MCU 結論（CH32X315 + USB 3）已由 [ADR-002](decisions/ADR-002-mcu-selection.md) 取代：改用 STM32H7R/S + USB 2.0 HS，每通道 2.5 MSPS。本文其餘分析保留當時的內容。
 
 ## 0. 結論摘要
 

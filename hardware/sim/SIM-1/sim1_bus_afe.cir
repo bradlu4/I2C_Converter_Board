@@ -1,0 +1,42 @@
+* SIM-1: one I2C line (SDA or SCL) with an optional AFE sampling tap.
+* Verified with ngspice (KiCad 10 built-in). run_sim1.py rewrites the .param
+* line for each sweep point; the defaults below run on their own.
+*
+* Topology
+*   VCC --Rp--+-- bus --------------------------+
+*             |                                 |
+*            Cbus (DUT pins + cable + board)   Cpad (pad + stub, bus side of R_iso)
+*             |                                 |
+*            S1 (open-drain driver, Ron)       Riso
+*                                               |
+*                                              amp node: Cin (op-amp input + PCB) || Rbias (10 Mohm)
+*
+* tap=0 removes the whole AFE tap (baseline "before" case).
+
+.param vcc=3.3 rp=2.2k cbus=50p riso=1k cpad=0.5p cin=2.5p rbias=10Meg tap=1
+.param ron=100 trel=1u tass=6u tstop=8u
+
+Vcc  vcc 0 {vcc}
+Rp   vcc bus {rp}
+Cb   bus 0 {cbus}
+
+* Open-drain driver: ctl high = pull low. Released at trel, asserted again at tass.
+Vctl ctl 0 PULSE(1 0 {trel} 1n 1n {tass-trel} 1)
+S1   bus 0 ctl 0 swod
+.model swod SW(RON={ron} ROFF=1e12 VT=0.5)
+
+* AFE tap (scaled to ~0 when tap=0 so the netlist topology never changes)
+Cpad bus 0 {cpad*tap+1e-18}
+Riso bus amp {riso*tap+1e9*(1-tap)+1e-3}
+Cin  amp 0 {cin}
+Rb   amp 0 {rbias}
+
+.tran 0.1n {tstop} 0 0.5n
+* I2C rise/fall time is defined between 30 % and 70 % of VDD.
+.meas tran tr    TRIG v(bus) VAL={0.3*vcc} RISE=1 TARG v(bus) VAL={0.7*vcc} RISE=1
+.meas tran tf    TRIG v(bus) VAL={0.7*vcc} FALL=1 TARG v(bus) VAL={0.3*vcc} FALL=1
+.meas tran tr_amp TRIG v(amp) VAL={0.3*vcc} RISE=1 TARG v(amp) VAL={0.7*vcc} RISE=1
+.meas tran t50_bus WHEN v(bus)={0.5*vcc} RISE=1
+.meas tran t50_amp WHEN v(amp)={0.5*vcc} RISE=1
+.meas tran vhigh FIND v(bus) AT={tass-10n}
+.end
