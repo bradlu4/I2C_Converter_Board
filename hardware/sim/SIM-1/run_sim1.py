@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import math
 import ctypes as C
 import os
 import re
@@ -210,18 +211,27 @@ LIMIT_CASES = [("Sm", 4.7e3), ("Sm", 2.2e3), ("Fm", 4.7e3), ("Fm", 2.2e3), ("Fm"
 
 
 def sweep_c(ng: NgSpice) -> list[dict]:
-    """Bisection: largest Cbus that still meets the tr limit, without and with the 3 pF tap."""
-    ctap = CPAD + CIN_NOM
+    """Bisection: largest Cbus that still meets the tr limit, without a tap and with a
+    3 pF (design target) and 5 pF (upper limit) tap.
+
+    The *_spec_pF columns are floor()ed: a spec maximum must never be rounded up,
+    or a bus at the printed value would already exceed the tr limit.
+    """
     rows = []
     for mode, rp in LIMIT_CASES:
         lim = TR_LIMIT[mode]
         guess = lim / (0.8473 * rp)
-        c_base = bisect(lambda c: tr_of(ng, rp, c, ctap, 0) - lim, 0.8 * guess, 1.2 * guess, 0.01e-12)
-        c_tap = bisect(lambda c: tr_of(ng, rp, c, ctap, 1) - lim, 0.8 * guess, 1.2 * guess, 0.01e-12)
-        rows.append({"mode": mode, "rp_ohm": rp, "ctap_pF": ctap * 1e12,
-                     "cmax_base_pF": c_base * 1e12, "cmax_tap_pF": c_tap * 1e12,
-                     "lost_pF": (c_base - c_tap) * 1e12})
-    write_csv(OUT / "sim1_limits.csv", rows)
+
+        def cmax(ctap, tap):
+            return bisect(lambda c: tr_of(ng, rp, c, ctap, tap) - lim, 0.8 * guess, 1.2 * guess, 0.01e-12) * 1e12
+
+        base, t3, t5 = cmax(CPAD + CIN_NOM, 0), cmax(3e-12, 1), cmax(5e-12, 1)
+        rows.append({"mode": mode, "rp_ohm": rp,
+                     "cmax_base_pF": base, "cmax_tap3_pF": t3, "cmax_tap5_pF": t5,
+                     "base_spec_pF": math.floor(base), "tap3_spec_pF": math.floor(t3),
+                     "tap5_spec_pF": math.floor(t5)})
+    # Fixed 3 decimals, not 4 significant digits: %.4g would round 247.96 up to 248.
+    write_csv(OUT / "sim1_limits.csv", rows, fmt="{:.3f}")
     return rows
 
 
@@ -267,12 +277,12 @@ def read_csv(path: Path) -> list[dict]:
         return [{k: conv(v) for k, v in r.items()} for r in csv.DictReader(fh)]
 
 
-def write_csv(path: Path, rows: list[dict]) -> None:
+def write_csv(path: Path, rows: list[dict], fmt: str = "{:.4g}") -> None:
     with path.open("w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader()
         for r in rows:
-            w.writerow({k: (f"{v:.4g}" if isinstance(v, float) else v) for k, v in r.items()})
+            w.writerow({k: (fmt.format(v) if isinstance(v, float) else v) for k, v in r.items()})
     print(f"wrote {path.relative_to(HERE)} ({len(rows)} rows)")
 
 
@@ -304,10 +314,10 @@ def report(rows, crows, lim_rows, thr_rows) -> None:
             cells.append(f"{r['dtr_pct']:8.2f}{flag:1}")
         print(f"  {cb*1e12:7.0f} " + " ".join(cells))
 
-    print("\n== Max Cbus meeting the tr limit (bisection, tap 3 pF) ==")
+    print("\n== Max Cbus meeting the tr limit (bisection; spec value = floor) ==")
     for r in lim_rows:
-        print(f"  {r['mode']} {r['rp_ohm']/1e3:.1f}k: without tap {r['cmax_base_pF']:.2f} pF, "
-              f"with tap {r['cmax_tap_pF']:.2f} pF, lost {r['lost_pF']:.2f} pF")
+        print(f"  {r['mode']} {r['rp_ohm']/1e3:.1f}k: no tap {r['cmax_base_pF']:.3f} ({r['base_spec_pF']}), "
+              f"3 pF {r['cmax_tap3_pF']:.3f} ({r['tap3_spec_pF']}), 5 pF {r['cmax_tap5_pF']:.3f} ({r['tap5_spec_pF']})")
 
     print("\n== Fidelity at the op-amp input (R_iso 1k, 3.3 V) ==")
     sel = [r for r in rows if r["vcc_V"] == 3.3 and r["riso_ohm"] == 1000]
