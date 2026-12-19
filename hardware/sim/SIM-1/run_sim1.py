@@ -85,7 +85,10 @@ class NgSpice:
         return meas
 
     def remove(self) -> None:
+        # "destroy all" frees the result vectors; without it a long sweep keeps
+        # every transient plot in memory and slows down.
         self.cmd("remcirc")
+        self.cmd("destroy all")
 
 
 def netlist(vcc, rp, cbus, riso, cpad, cin, tap) -> str:

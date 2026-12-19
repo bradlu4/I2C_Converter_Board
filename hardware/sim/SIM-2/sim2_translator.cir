@@ -1,0 +1,61 @@
+* SIM-2: one I2C line (SDA or SCL) through a PCA9306 equivalent circuit.
+* Verified with ngspice (KiCad 10 built-in). run_sim2.py rewrites the two .param
+* lines for each sweep point; the defaults below run on their own.
+*
+* PCA9306 equivalent (TI SCPS113O, 2023-09):
+*   - Pass NFET between pin A (SDA1/SCL1) and pin B (SDA2/SCL2), gate = EN.
+*   - Reference NFET between VREF1 (source) and VREF2 (drain), gate = EN.
+*   - EN and VREF2 shorted, pulled to VCCB through 200 kOhm, 100 pF filter cap
+*     on VREF2 (datasheet 8.1.2, 9.2.2.1, 10). The reference NFET is then
+*     diode-connected and EN settles at VREF1 + Vth.
+*   - Vth ~0.6 V (datasheet 8.1.1). Level-1 model, no body effect; the same
+*     model for the pass and reference FETs, so the clamp tracks VREF1.
+*   - KP sized for Ron ~6 ohm at EN = 2.3 V, VI = 0 (datasheet 6.5: 6.3 ohm typ).
+*   - Pin capacitance worst case: Cio(off) 6 pF max per pin to GND, plus 0.25 pF
+*     overlap from each pin to EN, so Cio(on) = 6 + 6 + 0.5 = 12.5 pF max (6.5).
+*
+* Each side: VCCx --Rp-- pin x, Cext (DUT + cable), Cboard (tap 3 pF + connector
+* and traces 2 pF), and an open-drain driver (switch, Ron = rdrv).
+* drv = 0: side A drives; drv = 1: side B drives.
+
+.param vcca=1.8 vccb=3.3 rpa=2.2k rpb=2.2k cexta=50p cextb=50p cboard=5p
+.param drv=0 rdrva=133 rdrvb=133 t1=1u t2=3u tstop=8u
+
+VA   vcca 0 {vcca}
+VB   vccb 0 {vccb}
+
+* ---- PCA9306 equivalent ----------------------------------------------------
+Rcc  vccb en 200k
+Cen  en 0 111p
+* reference FET: drain = VREF2/EN, gate = EN, source = VREF1
+Mref en en vcca 0 nfet W=1 L=1
+* pass FET (symmetric): A <-> B, gate = EN
+Mpass a en b 0 nfet W=1 L=1
+Cpa  a 0 6p
+Cpb  b 0 6p
+Cova a en 0.25p
+Covb b en 0.25p
+.model nfet NMOS(LEVEL=1 VTO=0.6 KP=0.09 GAMMA=0 LAMBDA=0)
+
+* ---- side A ------------------------------------------------------------------
+Rpa  vcca a {rpa}
+Cxa  a 0 {cexta+cboard}
+* ---- side B ------------------------------------------------------------------
+Rpb  vccb b {rpb}
+Cxb  b 0 {cextb+cboard}
+
+* ---- open-drain drivers: pull low between t1 and t2 ---------------------------
+* Ideal switch in series with rdrv; rdrv sets the driver's VOL (I2C: 0.4 V at
+* 3 mA -> 133 ohm for VDD > 2 V; 0.2*VDD at 2 mA for VDD <= 2 V).
+Vctl ctl 0 PULSE(0 1 {t1} 1n 1n {t2-t1} 1)
+Bca  ctla 0 V={v(ctl)*(1-drv)}
+Bcb  ctlb 0 V={v(ctl)*drv}
+Sa   a da ctla 0 swod
+Rda  da 0 {rdrva}
+Sb   b db ctlb 0 swod
+Rdb  db 0 {rdrvb}
+.model swod SW(RON=0.01 ROFF=1e12 VT=0.5)
+
+.tran 0.1n {tstop} 0 1n
+* run_sim2.py appends the .meas lines (they depend on which side drives)
+.end
