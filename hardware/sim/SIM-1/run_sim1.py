@@ -6,8 +6,14 @@ through ctypes, runs sim1_bus_afe.cir over the sweep below, and writes:
   results/sim1_ctap.csv      tap capacitance sweep (budget question)
   results/fig_sim1_dtr.png   delta-tr vs bus capacitance, per tap capacitance
   results/fig_sim1_wave.png  example waveform, Fm / 2.2 kOhm / 50 pF
+  results/sim1_limits.csv    max Cbus that meets the I2C tr limit, without/with tap (bisection)
+  results/sim1_thresh.csv    smallest Cbus with dtr < 10 %, per tap capacitance (bisection)
 
-Usage:  python run_sim1.py [--ngspice "C:/Program Files/KiCad/10.0/bin"]
+The grid sweeps (A, B) say how dtr scales; the bisections (C, D) give the exact
+boundaries, so no conclusion depends on where the grid points happen to fall.
+
+Usage:  python run_sim1.py [--ngspice "C:/Program Files/KiCad/10.0/bin"] [--reuse]
+        --reuse  read sweeps A/B from the existing CSVs and only run C/D and the figures
 """
 from __future__ import annotations
 
@@ -103,6 +109,7 @@ def simulate(ng: NgSpice, **kw) -> dict[str, float]:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--ngspice", default=r"C:\Program Files\KiCad\10.0\bin", help="folder holding ngspice.dll")
+    ap.add_argument("--reuse", action="store_true", help="reuse sweep A/B CSVs, rerun only C/D and figures")
     args = ap.parse_args()
     OUT.mkdir(exist_ok=True)
     ng = NgSpice(args.ngspice)
@@ -113,7 +120,35 @@ def main() -> None:
     print(f"sanity: tr={m['tr']*1e9:.2f} ns, closed form {expect*1e9:.2f} ns")
     assert abs(m["tr"] / expect - 1) < 0.01
 
-    # ---- Sweep A: Vcc x Rp x Cbus x R_iso, nominal 3 pF tap ------------------
+    if args.reuse:
+        rows, crows = read_csv(OUT / "sim1_main.csv"), read_csv(OUT / "sim1_ctap.csv")
+    else:
+        rows, crows = sweep_a(ng), sweep_b(ng)
+    lim_rows = sweep_c(ng)
+    thr_rows = sweep_d(ng)
+    spots = spot_checks(ng)
+    print("\n== Spot checks just below the tr limit (tap 3 pF) ==")
+    for r in spots:
+        print(f"  {r['mode']} {r['rp_ohm']/1e3:.1f}k {r['cbus_pF']:.0f} pF: {r['tr_base_ns']:.1f} -> "
+              f"{r['tr_tap_ns']:.1f} ns  ({'pass' if r['base_ok'] else 'FAIL'} -> {'pass' if r['tap_ok'] else 'FAIL'})")
+
+    # ---- Example waveform: Fm, 3.3 V, 2.2 kOhm, 50 pF, R_iso 1 kOhm ----------
+    waves = {}
+    for tag, tap in (("base", 0), ("afe", 1)):
+        ng.run(netlist(vcc=3.3, rp=2.2e3, cbus=50e-12, riso=1000, cpad=CPAD, cin=CIN_NOM, tap=tap))
+        f = OUT / f"_wave_{tag}.txt"
+        ng.cmd(f"wrdata {f.as_posix()} v(bus) v(amp)")
+        ng.remove()
+        waves[tag] = f
+
+    report(rows, crows, lim_rows, thr_rows)
+    plot(crows, waves, thr_rows)
+    for f in waves.values():
+        f.unlink(missing_ok=True)
+
+
+def sweep_a(ng: NgSpice) -> list[dict]:
+    """Grid: Vcc x Rp x Cbus x R_iso with the nominal 3 pF tap."""
     rows = []
     for vcc in VCCS:
         for rp in RPS:
@@ -134,8 +169,11 @@ def main() -> None:
                         "base_sm_ok": base["tr"] <= TR_LIMIT["Sm"], "base_fm_ok": base["tr"] <= TR_LIMIT["Fm"],
                     })
     write_csv(OUT / "sim1_main.csv", rows)
+    return rows
 
-    # ---- Sweep B: tap capacitance budget (3.3 V, R_iso 1 kOhm) ---------------
+
+def sweep_b(ng: NgSpice) -> list[dict]:
+    """Grid: tap capacitance x Rp x Cbus (3.3 V, R_iso 1 kOhm)."""
     crows = []
     for rp in RPS:
         for cbus in CBUSES:
@@ -146,20 +184,87 @@ def main() -> None:
                               "tr_base_ns": base["tr"] * 1e9, "tr_ns": m["tr"] * 1e9,
                               "dtr_pct": (m["tr"] / base["tr"] - 1) * 100})
     write_csv(OUT / "sim1_ctap.csv", crows)
+    return crows
 
-    # ---- Example waveform: Fm, 3.3 V, 2.2 kOhm, 50 pF, R_iso 1 kOhm ----------
-    waves = {}
-    for tag, tap in (("base", 0), ("afe", 1)):
-        ng.run(netlist(vcc=3.3, rp=2.2e3, cbus=50e-12, riso=1000, cpad=CPAD, cin=CIN_NOM, tap=tap))
-        f = OUT / f"_wave_{tag}.txt"
-        ng.cmd(f"wrdata {f.as_posix()} v(bus) v(amp)")
-        ng.remove()
-        waves[tag] = f
 
-    report(rows, crows)
-    plot(crows, waves)
-    for f in waves.values():
-        f.unlink(missing_ok=True)
+def tr_of(ng: NgSpice, rp: float, cbus: float, ctap: float, tap: int) -> float:
+    """Rise time (s) of one line at 3.3 V; tr is independent of VCC (sweep A)."""
+    return simulate(ng, vcc=3.3, rp=rp, cbus=cbus, riso=1000, cpad=CPAD, cin=ctap - CPAD, tap=tap)["tr"]
+
+
+def bisect(f, lo: float, hi: float, tol: float) -> float:
+    """Root of a monotonic f on [lo, hi] (f(lo) and f(hi) must differ in sign)."""
+    flo = f(lo)
+    assert (flo > 0) != (f(hi) > 0), "root not bracketed"
+    while hi - lo > tol:
+        mid = 0.5 * (lo + hi)
+        if (f(mid) > 0) == (flo > 0):
+            lo = mid
+        else:
+            hi = mid
+    return 0.5 * (lo + hi)
+
+
+# Pull-up / mode pairs listed in spec section 5.1 (1 kOhm is not used for Sm).
+LIMIT_CASES = [("Sm", 4.7e3), ("Sm", 2.2e3), ("Fm", 4.7e3), ("Fm", 2.2e3), ("Fm", 1.0e3)]
+
+
+def sweep_c(ng: NgSpice) -> list[dict]:
+    """Bisection: largest Cbus that still meets the tr limit, without and with the 3 pF tap."""
+    ctap = CPAD + CIN_NOM
+    rows = []
+    for mode, rp in LIMIT_CASES:
+        lim = TR_LIMIT[mode]
+        guess = lim / (0.8473 * rp)
+        c_base = bisect(lambda c: tr_of(ng, rp, c, ctap, 0) - lim, 0.8 * guess, 1.2 * guess, 0.01e-12)
+        c_tap = bisect(lambda c: tr_of(ng, rp, c, ctap, 1) - lim, 0.8 * guess, 1.2 * guess, 0.01e-12)
+        rows.append({"mode": mode, "rp_ohm": rp, "ctap_pF": ctap * 1e12,
+                     "cmax_base_pF": c_base * 1e12, "cmax_tap_pF": c_tap * 1e12,
+                     "lost_pF": (c_base - c_tap) * 1e12})
+    write_csv(OUT / "sim1_limits.csv", rows)
+    return rows
+
+
+# Spot checks just below the limits: buses that pass without the tap.
+SPOT_CHECKS = [("Fm", 4.7e3, 73e-12), ("Fm", 4.7e3, 75e-12), ("Fm", 2.2e3, 158e-12),
+               ("Fm", 1.0e3, 354e-12), ("Sm", 4.7e3, 248e-12)]
+
+
+def spot_checks(ng: NgSpice) -> list[dict]:
+    ctap = CPAD + CIN_NOM
+    out = []
+    for mode, rp, cbus in SPOT_CHECKS:
+        b, t = tr_of(ng, rp, cbus, ctap, 0), tr_of(ng, rp, cbus, ctap, 1)
+        out.append({"mode": mode, "rp_ohm": rp, "cbus_pF": cbus * 1e12, "tr_base_ns": b * 1e9,
+                    "tr_tap_ns": t * 1e9, "base_ok": b <= TR_LIMIT[mode], "tap_ok": t <= TR_LIMIT[mode]})
+    return out
+
+
+def sweep_d(ng: NgSpice) -> list[dict]:
+    """Bisection: smallest Cbus whose dtr is below 10 %, per tap capacitance and pull-up."""
+    def dtr(rp, cbus, ctap):
+        return tr_of(ng, rp, cbus, ctap, 1) / tr_of(ng, rp, cbus, ctap, 0) - 1
+
+    rows = []
+    for ctap in CTAPS:
+        for rp in RPS:
+            c = bisect(lambda cb: dtr(rp, cb, ctap) - 0.10, 3 * ctap, 20 * ctap, 0.05e-12)
+            rows.append({"ctap_pF": ctap * 1e12, "rp_ohm": rp, "cbus_min_pF": c * 1e12})
+    write_csv(OUT / "sim1_thresh.csv", rows)
+    return rows
+
+
+def read_csv(path: Path) -> list[dict]:
+    """Load a CSV written by write_csv back into floats and bools."""
+    def conv(v):
+        if v in ("True", "False"):
+            return v == "True"
+        try:
+            return float(v)
+        except ValueError:
+            return v
+    with path.open(encoding="utf-8") as fh:
+        return [{k: conv(v) for k, v in r.items()} for r in csv.DictReader(fh)]
 
 
 def write_csv(path: Path, rows: list[dict]) -> None:
@@ -171,7 +276,7 @@ def write_csv(path: Path, rows: list[dict]) -> None:
     print(f"wrote {path.relative_to(HERE)} ({len(rows)} rows)")
 
 
-def report(rows, crows) -> None:
+def report(rows, crows, lim_rows, thr_rows) -> None:
     """Print the numbers the SIM-1 report quotes."""
     print("\n== R_iso effect (3.3 V): max |dtr(R_iso) - dtr(0)| over all Rp, Cbus ==")
     ref = {(r["rp_ohm"], r["cbus_pF"]): r["dtr_pct"] for r in rows if r["vcc_V"] == 3.3 and r["riso_ohm"] == 0}
@@ -199,13 +304,10 @@ def report(rows, crows) -> None:
             cells.append(f"{r['dtr_pct']:8.2f}{flag:1}")
         print(f"  {cb*1e12:7.0f} " + " ".join(cells))
 
-    print("\n== Limit crossings caused by the tap (base passes, with tap fails) ==")
-    hits = [r for r in rows if (r["base_fm_ok"] and not r["fm_ok"]) or (r["base_sm_ok"] and not r["sm_ok"])]
-    for r in hits:
-        print(f"  {r['vcc_V']} V {r['rp_ohm']:.0f} ohm {r['cbus_pF']:.0f} pF Riso {r['riso_ohm']:.0f}: "
-              f"{r['tr_base_ns']:.1f} -> {r['tr_ns']:.1f} ns")
-    if not hits:
-        print("  none")
+    print("\n== Max Cbus meeting the tr limit (bisection, tap 3 pF) ==")
+    for r in lim_rows:
+        print(f"  {r['mode']} {r['rp_ohm']/1e3:.1f}k: without tap {r['cmax_base_pF']:.2f} pF, "
+              f"with tap {r['cmax_tap_pF']:.2f} pF, lost {r['lost_pF']:.2f} pF")
 
     print("\n== Fidelity at the op-amp input (R_iso 1k, 3.3 V) ==")
     sel = [r for r in rows if r["vcc_V"] == 3.3 and r["riso_ohm"] == 1000]
@@ -214,13 +316,15 @@ def report(rows, crows) -> None:
     print(f"  VOH drop (10 Mohm bias): max {max(r['vhigh_drop_mV'] for r in rows):.2f} mV")
     print(f"  tf change: max {max(abs(r['tf_ns']/r['tf_base_ns']-1) for r in rows)*100:.2f} %")
 
-    print("\n== Smallest Cbus with dtr < 10 %, per tap capacitance (Rp 2.2k) ==")
+    print("\n== Smallest Cbus with dtr < 10 % (bisection) ==")
+    print("  Ctap pF " + "".join(f"{rp/1e3:>8.1f}k" for rp in RPS))
     for ct in CTAPS:
-        ok = [r["cbus_pF"] for r in crows if r["rp_ohm"] == 2.2e3 and r["ctap_pF"] == ct * 1e12 and r["dtr_pct"] < 10]
-        print(f"  Ctap {ct*1e12:4.1f} pF -> Cbus >= {min(ok):.0f} pF" if ok else f"  Ctap {ct*1e12:4.1f} pF -> none")
+        cells = [next(r["cbus_min_pF"] for r in thr_rows if r["ctap_pF"] == ct * 1e12 and r["rp_ohm"] == rp)
+                 for rp in RPS]
+        print(f"  {ct*1e12:7.1f} " + "".join(f"{c:9.1f}" for c in cells))
 
 
-def plot(crows, waves) -> None:
+def plot(crows, waves, thr_rows) -> None:
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -240,6 +344,13 @@ def plot(crows, waves) -> None:
         ax.plot(x, y, color=col, lw=2, marker=mk, ms=6, mec="white", mew=1.2, label=f"取樣點 {ct} pF")
         ax.annotate(f"{ct} pF", (x[0], y[0]), xytext=(-8, 0), textcoords="offset points",
                     ha="right", va="center", color="#191919")
+        # Exact 10 % crossing from the bisection (sweep D), not the nearest grid point.
+        cx = next(r["cbus_min_pF"] for r in thr_rows if r["rp_ohm"] == 2.2e3 and r["ctap_pF"] == ct)
+        ax.plot([cx], [10], marker="|", ms=14, mew=2, color=col)
+        # 5 pF label goes above-right so it does not sit on the 2 pF marker at 50 pF.
+        off, ha, va = ((6, 4), "left", "bottom") if ct == 5 else ((0, -16), "center", "top")
+        ax.annotate(f"{cx:.0f} pF", (cx, 10), xytext=off, textcoords="offset points",
+                    ha=ha, va=va, color="#191919", fontsize=8)
     ax.axhline(10, color="#666666", lw=1, ls="--")
     ax.text(400, 10.6, "原通過條件 10%", ha="right", color="#666666")
     ax.set_xscale("log")
@@ -249,7 +360,7 @@ def plot(crows, waves) -> None:
     ax.set_xlim(7, 450)
     ax.grid(axis="y", color="#e6e6e6", lw=0.8)
     ax.legend(frameon=False, loc="upper right")
-    ax.set_title("SIM-1：加上取樣點後的 tr 增加（3.3 V、上拉 2.2 kΩ；各上拉、各電壓結果相同）",
+    ax.set_title("SIM-1：加上取樣點後的 tr 增加（上拉 2.2 kΩ，與 VCC 無關）",
                  fontsize=10, loc="left", color="#191919")
     fig.tight_layout()
     fig.savefig(OUT / "fig_sim1_dtr.png")
