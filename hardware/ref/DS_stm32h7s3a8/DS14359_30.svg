@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="189.921px" height="99.213px" viewBox="0 0 189.921 99.213" enable-background="new 0 0 189.921 99.213"
+	 xml:space="preserve">
+<text transform="matrix(1 0 0 1 155.7671 97.9482)" fill="#010101" font-family="'Helvetica'" font-size="6">MS19010V2</text>
+<rect x="77.641" y="23.681" fill="#010101" width="0" height="0.843"/>
+<text transform="matrix(0.9975 0 0 1 89.6084 26.5635)" fill="#010101" font-family="'Helvetica'" font-size="8">MCU pin</text>
+<polyline fill="none" stroke="#010101" stroke-width="0.75" points="81.177,9.793 81.177,62.409 124.227,62.409 "/>
+<rect x="76.394" y="19.36" fill="#FFFFFF" stroke="#010101" stroke-width="1.75" width="9.567" height="9.566"/>
+<polyline fill="none" stroke="#010101" stroke-width="0.75" points="76.394,24.143 53.177,24.143 53.177,39.546 "/>
+<line fill="none" stroke="#010101" stroke-width="0.75" x1="53.177" y1="46.464" x2="53.177" y2="69.288"/>
+<circle fill="#FFFFFF" stroke="#010101" stroke-width="1.75" cx="53.177" cy="44.374" r="9.566"/>
+<text transform="matrix(1 0 0 1 48.1753 45.3643)" fill="#010101" font-family="'Helvetica'" font-size="6">V</text>
+<text transform="matrix(1 0 0 1 52.1772 47.6143)" fill="#010101" font-family="'Helvetica'" font-size="6">IN</text>
+<rect x="52.011" y="68.776" fill="#010101" width="0" height="1.211"/>
+<line fill="none" stroke="#010101" stroke-width="1.75" x1="43.61" y1="68.786" x2="63.53" y2="68.786"/>
+<line fill="none" stroke="#010101" stroke-width="1.75" x1="51.171" y1="76.347" x2="55.969" y2="76.347"/>
+<line fill="none" stroke="#010101" stroke-width="1.75" x1="46.852" y1="72.388" x2="60.291" y2="72.388"/>
+</svg>

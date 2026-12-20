@@ -62,7 +62,7 @@ TI：這次沒找到兼具多通道高速 ADC 和 USB HS 的一般 MCU 適合本
 |---|---|---|
 | 雙 ADC 同步模式的勘誤 | ES0596 列出「dual regular simultaneous 模式下，從屬 ADC 資料可能錯位」 | 讀最新 errata；PoC 實測；必要時改用兩組 ADC 各自觸發 |
 | H7R/S 的交錯取樣率 | 10 MSPS 是 H7 系列通用數字 | 查 DS14359／DS14360 和 RM0477 |
-| 封裝 | 要確認有沒有 LQFP 版本（避免 BGA） | 查 datasheet 的封裝表 |
+| 封裝 | 要確認有沒有 LQFP 版本（避免 BGA） | ✅ 2026-12-20 查證（DS14359 Rev 8）：H7S3 的 LQFP100（V8T6）、LQFP144（Z8T6）、LQFP176（I8T6）都有 USB HS PHY 與 UCPD；H7S7 的 LQFP176 沒有 OTG_HS。ADC 快速通道 LQFP100 只有 4 個、LQFP144 5 個、LQFP176 6 個（r2 更正，原寫「只有 LQFP176」有誤）；ADC 取樣率與精度只對 BGA 保證，LQFP176 要 PoC-2 實測（見 `docs/research/Q-8_STM32H7RS_查證.md`） |
 | ADC 類比看門狗 | STM32 ADC 通常都有（START 觸發要用，見 ADR-007） | 查 RM0477 |
 | USB HS PHY 初始化 | 社群回報要另外開 USBHSREG 穩壓器 | 照 CubeH7RS 的 USB_Device 範例 |
 
