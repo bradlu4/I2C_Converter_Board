@@ -1,0 +1,144 @@
+  part A: VCC 1.2 V done
+  part A: VCC 1.8 V done
+  part A: VCC 3.3 V done
+  part A: VCC 5.0 V done
+wrote results/sim8_det.csv (1920 rows)
+  part B: VCC 1.2 V done
+  part B: VCC 3.3 V done
+  part B: VCC 5.0 V done
+wrote results/sim8_noise.csv (180 rows)
+
+SIM-3A worst |error| at |m| <= 3 % (ns, by edge time): 50: 2.0, 100: 3.0, 150: 5.2, 300: 9.0, 500: 17.4, 1000: 29.0
+
+== Part A: error with ideal comparators (dispersion + buffer lag only), worst over shapes ==
+  VCC 1.2 V: tr 30: 0.99, tr 50: 1.27, tr 100: 1.79, tr 300: 3.09, tr 1000: 5.62
+  VCC 1.8 V: tr 30: 0.81, tr 50: 1.03, tr 100: 1.46, tr 300: 2.51, tr 1000: 4.58
+  VCC 3.3 V: tr 30: 0.59, tr 50: 0.76, tr 100: 1.07, tr 300: 1.85, tr 1000: 3.38
+  VCC 5.0 V: tr 30: 0.48, tr 50: 0.62, tr 100: 0.87, tr 300: 1.51, tr 1000: 2.77
+
+== Largest Vos [mV] that meets the half budget +-(2.5 % + 5 ns), SIM-8 alone; tick 3.33 ns; worst over shapes ==
+  hysteresis 0 mV:
+    VCC 1.2 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: 1
+    VCC 1.8 V: tr 30: --, tr 50: --, tr 100: --, tr 300: 1, tr 1000: 2
+    VCC 3.3 V: tr 30: --, tr 50: 0.5, tr 100: 1, tr 300: 3, tr 1000: 3
+    VCC 5.0 V: tr 30: 3, tr 50: 3, tr 100: 3, tr 300: 5, tr 1000: 7
+  hysteresis 2 mV:
+    VCC 1.2 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: 0.5
+    VCC 1.8 V: tr 30: --, tr 50: --, tr 100: --, tr 300: 0.5, tr 1000: 1
+    VCC 3.3 V: tr 30: --, tr 50: --, tr 100: 1, tr 300: 2, tr 1000: 3
+    VCC 5.0 V: tr 30: 3, tr 50: 3, tr 100: 3, tr 300: 5, tr 1000: 7
+  hysteresis 5 mV:
+    VCC 1.2 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: --
+    VCC 1.8 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: 1
+    VCC 3.3 V: tr 30: --, tr 50: --, tr 100: 0.5, tr 300: 2, tr 1000: 3
+    VCC 5.0 V: tr 30: 3, tr 50: 2, tr 100: 3, tr 300: 5, tr 1000: 5
+  hysteresis 10 mV:
+    VCC 1.2 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: --
+    VCC 1.8 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: --
+    VCC 3.3 V: tr 30: --, tr 50: --, tr 100: --, tr 300: 1, tr 1000: 2
+    VCC 5.0 V: tr 30: 2, tr 50: 1, tr 100: 2, tr 300: 3, tr 1000: 5
+
+== Largest Vos [mV] that meets the full budget +-(5 % + 10 ns), SIM-8 + SIM-3A; tick 3.33 ns; worst over shapes ==
+  hysteresis 0 mV:
+    VCC 1.2 V: tr 30: 7, tr 50: 5, tr 100: 3, tr 300: 1, tr 1000: 1
+    VCC 1.8 V: tr 30: 7, tr 50: 7, tr 100: 5, tr 300: 2, tr 1000: 2
+    VCC 3.3 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 5, tr 1000: 3
+    VCC 5.0 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 7, tr 1000: 7
+  hysteresis 2 mV:
+    VCC 1.2 V: tr 30: 7, tr 50: 5, tr 100: 3, tr 300: 1, tr 1000: 0.5
+    VCC 1.8 V: tr 30: 7, tr 50: 7, tr 100: 5, tr 300: 2, tr 1000: 1
+    VCC 3.3 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 5, tr 1000: 3
+    VCC 5.0 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 7, tr 1000: 7
+  hysteresis 5 mV:
+    VCC 1.2 V: tr 30: 7, tr 50: 5, tr 100: 2, tr 300: --, tr 1000: --
+    VCC 1.8 V: tr 30: 7, tr 50: 7, tr 100: 5, tr 300: 1, tr 1000: 1
+    VCC 3.3 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 5, tr 1000: 3
+    VCC 5.0 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 7, tr 1000: 7
+  hysteresis 10 mV:
+    VCC 1.2 V: tr 30: 7, tr 50: 3, tr 100: 1, tr 300: --, tr 1000: --
+    VCC 1.8 V: tr 30: 7, tr 50: 7, tr 100: 3, tr 300: 0.5, tr 1000: --
+    VCC 3.3 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 3, tr 1000: 2
+    VCC 5.0 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 7, tr 1000: 5
+
+== Largest Vos [mV] that meets the half budget +-(2.5 % + 5 ns), SIM-8 alone; tick 5.00 ns; worst over shapes ==
+  hysteresis 0 mV:
+    VCC 1.2 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: 0.5
+    VCC 1.8 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: 1
+    VCC 3.3 V: tr 30: --, tr 50: --, tr 100: --, tr 300: 1, tr 1000: 3
+    VCC 5.0 V: tr 30: --, tr 50: --, tr 100: --, tr 300: 3, tr 1000: 5
+  hysteresis 2 mV:
+    VCC 1.2 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: 0.5
+    VCC 1.8 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: 1
+    VCC 3.3 V: tr 30: --, tr 50: --, tr 100: --, tr 300: 1, tr 1000: 3
+    VCC 5.0 V: tr 30: --, tr 50: --, tr 100: --, tr 300: 3, tr 1000: 5
+  hysteresis 5 mV:
+    VCC 1.2 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: --
+    VCC 1.8 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: 0.5
+    VCC 3.3 V: tr 30: --, tr 50: --, tr 100: --, tr 300: 0.5, tr 1000: 3
+    VCC 5.0 V: tr 30: --, tr 50: --, tr 100: --, tr 300: 2, tr 1000: 5
+  hysteresis 10 mV:
+    VCC 1.2 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: --
+    VCC 1.8 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: --
+    VCC 3.3 V: tr 30: --, tr 50: --, tr 100: --, tr 300: --, tr 1000: 2
+    VCC 5.0 V: tr 30: --, tr 50: --, tr 100: --, tr 300: 1, tr 1000: 3
+
+== Largest Vos [mV] that meets the full budget +-(5 % + 10 ns), SIM-8 + SIM-3A; tick 5.00 ns; worst over shapes ==
+  hysteresis 0 mV:
+    VCC 1.2 V: tr 30: 5, tr 50: 3, tr 100: 1, tr 300: 0.5, tr 1000: 1
+    VCC 1.8 V: tr 30: 7, tr 50: 5, tr 100: 3, tr 300: 1, tr 1000: 1
+    VCC 3.3 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 5, tr 1000: 3
+    VCC 5.0 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 7, tr 1000: 7
+  hysteresis 2 mV:
+    VCC 1.2 V: tr 30: 5, tr 50: 2, tr 100: 1, tr 300: --, tr 1000: 0.5
+    VCC 1.8 V: tr 30: 7, tr 50: 5, tr 100: 3, tr 300: 1, tr 1000: 1
+    VCC 3.3 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 3, tr 1000: 3
+    VCC 5.0 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 7, tr 1000: 5
+  hysteresis 5 mV:
+    VCC 1.2 V: tr 30: 5, tr 50: 2, tr 100: 0.5, tr 300: --, tr 1000: --
+    VCC 1.8 V: tr 30: 7, tr 50: 5, tr 100: 2, tr 300: 0.5, tr 1000: 0.5
+    VCC 3.3 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 3, tr 1000: 3
+    VCC 5.0 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 7, tr 1000: 5
+  hysteresis 10 mV:
+    VCC 1.2 V: tr 30: 3, tr 50: 1, tr 100: --, tr 300: --, tr 1000: --
+    VCC 1.8 V: tr 30: 7, tr 50: 3, tr 100: 1, tr 300: --, tr 1000: --
+    VCC 3.3 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 2, tr 1000: 2
+    VCC 5.0 V: tr 30: 7, tr 50: 7, tr 100: 7, tr 300: 5, tr 1000: 5
+
+== Part B: chatter probability / tr jitter (1 sigma, ns) on exponential rises ==
+  VCC 1.2 V tr 50 ns sigma 0.5 mV: h0: 0%/0.2  h2: 0%/0.2  h5: 0%/0.2  h10: 0%/0.2  h20: 0%/0.2
+  VCC 1.2 V tr 50 ns sigma 1.0 mV: h0: 3%/0.4  h2: 0%/0.4  h5: 0%/0.4  h10: 0%/0.3  h20: 0%/0.4
+  VCC 1.2 V tr 50 ns sigma 2.0 mV: h0: 18%/0.7  h2: 0%/0.7  h5: 0%/0.7  h10: 0%/0.7  h20: 0%/0.8
+  VCC 1.2 V tr 50 ns sigma 5.0 mV: h0: 60%/1.7  h2: 28%/1.6  h5: 5%/1.7  h10: 0%/1.6  h20: 0%/1.8
+  VCC 1.2 V tr 300 ns sigma 0.5 mV: h0: 40%/1.0  h2: 0%/1.1  h5: 0%/1.0  h10: 0%/1.1  h20: 0%/1.1
+  VCC 1.2 V tr 300 ns sigma 1.0 mV: h0: 72%/1.9  h2: 1%/2.0  h5: 0%/2.0  h10: 0%/2.0  h20: 0%/2.1
+  VCC 1.2 V tr 300 ns sigma 2.0 mV: h0: 94%/3.6  h2: 37%/3.7  h5: 1%/3.7  h10: 0%/3.6  h20: 0%/3.6
+  VCC 1.2 V tr 300 ns sigma 5.0 mV: h0: 100%/7.9  h2: 98%/7.8  h5: 87%/8.0  h10: 43%/7.9  h20: 1%/8.0
+  VCC 1.2 V tr 1000 ns sigma 0.5 mV: h0: 88%/3.2  h2: 0%/3.2  h5: 0%/3.1  h10: 0%/3.3  h20: 0%/3.3
+  VCC 1.2 V tr 1000 ns sigma 1.0 mV: h0: 99%/5.9  h2: 20%/5.9  h5: 0%/5.7  h10: 0%/5.6  h20: 0%/5.8
+  VCC 1.2 V tr 1000 ns sigma 2.0 mV: h0: 100%/10.2  h2: 96%/10.1  h5: 41%/9.9  h10: 0%/9.8  h20: 0%/9.9
+  VCC 1.2 V tr 1000 ns sigma 5.0 mV: h0: 100%/22.2  h2: 100%/21.4  h5: 100%/20.5  h10: 98%/21.3  h20: 22%/21.8
+  VCC 3.3 V tr 50 ns sigma 0.5 mV: h0: 0%/0.1  h2: 0%/0.1  h5: 0%/0.1  h10: 0%/0.1  h20: 0%/0.1
+  VCC 3.3 V tr 50 ns sigma 1.0 mV: h0: 0%/0.1  h2: 0%/0.1  h5: 0%/0.1  h10: 0%/0.1  h20: 0%/0.1
+  VCC 3.3 V tr 50 ns sigma 2.0 mV: h0: 0%/0.3  h2: 0%/0.3  h5: 0%/0.3  h10: 0%/0.3  h20: 0%/0.3
+  VCC 3.3 V tr 50 ns sigma 5.0 mV: h0: 16%/0.6  h2: 2%/0.7  h5: 0%/0.6  h10: 0%/0.7  h20: 0%/0.6
+  VCC 3.3 V tr 300 ns sigma 0.5 mV: h0: 3%/0.4  h2: 0%/0.4  h5: 0%/0.4  h10: 0%/0.4  h20: 0%/0.4
+  VCC 3.3 V tr 300 ns sigma 1.0 mV: h0: 25%/0.8  h2: 0%/0.8  h5: 0%/0.7  h10: 0%/0.8  h20: 0%/0.8
+  VCC 3.3 V tr 300 ns sigma 2.0 mV: h0: 55%/1.4  h2: 3%/1.5  h5: 0%/1.5  h10: 0%/1.5  h20: 0%/1.5
+  VCC 3.3 V tr 300 ns sigma 5.0 mV: h0: 90%/3.3  h2: 70%/3.5  h5: 28%/3.3  h10: 5%/3.6  h20: 0%/3.3
+  VCC 3.3 V tr 1000 ns sigma 0.5 mV: h0: 47%/1.3  h2: 0%/1.3  h5: 0%/1.2  h10: 0%/1.3  h20: 0%/1.3
+  VCC 3.3 V tr 1000 ns sigma 1.0 mV: h0: 80%/2.4  h2: 2%/2.3  h5: 0%/2.4  h10: 0%/2.3  h20: 0%/2.4
+  VCC 3.3 V tr 1000 ns sigma 2.0 mV: h0: 95%/4.1  h2: 53%/4.3  h5: 4%/4.4  h10: 0%/4.5  h20: 0%/4.4
+  VCC 3.3 V tr 1000 ns sigma 5.0 mV: h0: 100%/8.9  h2: 100%/9.1  h5: 95%/9.2  h10: 58%/9.6  h20: 3%/9.4
+  VCC 5.0 V tr 50 ns sigma 0.5 mV: h0: 0%/0.1  h2: 0%/0.0  h5: 0%/0.1  h10: 0%/0.1  h20: 0%/0.1
+  VCC 5.0 V tr 50 ns sigma 1.0 mV: h0: 0%/0.1  h2: 0%/0.1  h5: 0%/0.1  h10: 0%/0.1  h20: 0%/0.1
+  VCC 5.0 V tr 50 ns sigma 2.0 mV: h0: 0%/0.2  h2: 0%/0.2  h5: 0%/0.2  h10: 0%/0.2  h20: 0%/0.2
+  VCC 5.0 V tr 50 ns sigma 5.0 mV: h0: 5%/0.4  h2: 0%/0.4  h5: 0%/0.4  h10: 0%/0.4  h20: 0%/0.4
+  VCC 5.0 V tr 300 ns sigma 0.5 mV: h0: 1%/0.3  h2: 0%/0.3  h5: 0%/0.3  h10: 0%/0.2  h20: 0%/0.3
+  VCC 5.0 V tr 300 ns sigma 1.0 mV: h0: 7%/0.5  h2: 0%/0.5  h5: 0%/0.5  h10: 0%/0.5  h20: 0%/0.5
+  VCC 5.0 V tr 300 ns sigma 2.0 mV: h0: 36%/1.0  h2: 1%/1.0  h5: 0%/1.0  h10: 0%/1.0  h20: 0%/1.0
+  VCC 5.0 V tr 300 ns sigma 5.0 mV: h0: 79%/2.4  h2: 43%/2.3  h5: 15%/2.3  h10: 1%/2.4  h20: 0%/2.3
+  VCC 5.0 V tr 1000 ns sigma 0.5 mV: h0: 26%/0.9  h2: 0%/0.8  h5: 0%/0.8  h10: 0%/0.9  h20: 0%/0.8
+  VCC 5.0 V tr 1000 ns sigma 1.0 mV: h0: 63%/1.6  h2: 0%/1.5  h5: 0%/1.6  h10: 0%/1.6  h20: 0%/1.6
+  VCC 5.0 V tr 1000 ns sigma 2.0 mV: h0: 86%/3.0  h2: 25%/3.0  h5: 1%/3.1  h10: 0%/2.9  h20: 0%/3.0
+  VCC 5.0 V tr 1000 ns sigma 5.0 mV: h0: 100%/6.6  h2: 96%/6.5  h5: 79%/6.3  h10: 33%/7.0  h20: 1%/6.4
+wrote results/fig_sim8_vos.png
