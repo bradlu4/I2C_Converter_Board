@@ -1,4 +1,4 @@
-* SIM-4 part A: board off, DUT powered; tap = riso
+* SIM-4 part A: board off, DUT powered; tap = riso; rail = opamp
 * line: DUT VDD --Rp-- bus --tap-- op-amp input (ESD diodes to V+ rail and GND)
 .subckt line vd vrail
 Rp vd bus 4700.0

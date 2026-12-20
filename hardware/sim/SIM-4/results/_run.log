@@ -1,32 +1,65 @@
-wrote results/sim4_tap.csv (640 rows)
-wrote results/sim4_pullup.csv (96 rows)
+wrote results/sim4_tap.csv (960 rows)
+wrote results/sim4_board.csv (1248 rows)
 
-== Part A: worst bus high level per tap (over Rp, Iq, other lines), VDD 5.0 / 3.3 V ==
-  VDD 5.0: riso 100     worst Vbus 2.132 V ( 42.6 %), Iinj    286.8 uA, rail 1.48 V (Rp 10000, Iq 5 mA, others False)
-  VDD 5.0: riso 470     worst Vbus 2.229 V ( 44.6 %), Iinj    277.1 uA, rail 1.48 V (Rp 10000, Iq 5 mA, others False)
-  VDD 5.0: riso 1000    worst Vbus 2.358 V ( 47.2 %), Iinj    264.2 uA, rail 1.47 V (Rp 10000, Iq 5 mA, others False)
-  VDD 5.0: riso 4700    worst Vbus 3.003 V ( 60.1 %), Iinj    199.7 uA, rail 1.45 V (Rp 10000, Iq 5 mA, others False)
-  VDD 5.0: riso 10000   worst Vbus 3.516 V ( 70.3 %), Iinj    148.4 uA, rail 1.43 V (Rp 10000, Iq 5 mA, others False)
-  VDD 5.0: riso 47000   worst Vbus 4.459 V ( 89.2 %), Iinj     54.1 uA, rail 1.34 V (Rp 10000, Iq 5 mA, others False)
-  VDD 5.0: riso 100000  worst Vbus 4.712 V ( 94.2 %), Iinj     28.8 uA, rail 1.27 V (Rp 10000, Iq 5 mA, others False)
-  VDD 5.0: atten        worst Vbus 4.991 V ( 99.8 %), Iinj      0.9 uA, rail 0.08 V (Rp 10000, Iq 1 mA, others False)
-  VDD 3.3: riso 100     worst Vbus 2.027 V ( 61.4 %), Iinj    127.3 uA, rail 1.41 V (Rp 10000, Iq 5 mA, others False)
-  VDD 3.3: riso 470     worst Vbus 2.069 V ( 62.7 %), Iinj    123.1 uA, rail 1.41 V (Rp 10000, Iq 5 mA, others False)
-  VDD 3.3: riso 1000    worst Vbus 2.123 V ( 64.3 %), Iinj    117.7 uA, rail 1.41 V (Rp 10000, Iq 5 mA, others False)
-  VDD 3.3: riso 4700    worst Vbus 2.399 V ( 72.7 %), Iinj     90.1 uA, rail 1.38 V (Rp 10000, Iq 5 mA, others False)
-  VDD 3.3: riso 10000   worst Vbus 2.621 V ( 79.4 %), Iinj     67.9 uA, rail 1.36 V (Rp 10000, Iq 5 mA, others False)
-  VDD 3.3: riso 47000   worst Vbus 3.039 V ( 92.1 %), Iinj     26.1 uA, rail 1.25 V (Rp 10000, Iq 5 mA, others False)
-  VDD 3.3: riso 100000  worst Vbus 3.153 V ( 95.6 %), Iinj     14.7 uA, rail 1.14 V (Rp 10000, Iq 5 mA, others False)
-  VDD 3.3: atten        worst Vbus 3.295 V ( 99.8 %), Iinj      0.5 uA, rail 0.04 V (Rp 10000, Iq 1 mA, others False)
+== Part A: worst bus high level (% VDD) per tap and DUT pull-up ==
+  VDD 5.0 V, op-amp rail:
+    riso 100     Rp 1k/2.2k/4.7k/10k:  51.6  47.5  44.8  42.6 %, Iinj max   2417.6 uA, rail 1.48..3.23 V
+    riso 470     Rp 1k/2.2k/4.7k/10k:  63.4  54.5  48.6  44.6 %, Iinj max   1831.9 uA, rail 1.48..2.86 V
+    riso 1000    Rp 1k/2.2k/4.7k/10k:  72.7  61.8  53.2  47.2 %, Iinj max   1363.6 uA, rail 1.47..2.33 V
+    riso 4700    Rp 1k/2.2k/4.7k/10k:  90.0  81.8  71.1  60.1 %, Iinj max    497.9 uA, rail 1.45..1.78 V
+    riso 10000   Rp 1k/2.2k/4.7k/10k:  94.7  89.5  81.2  70.3 %, Iinj max    264.2 uA, rail 1.43..1.71 V
+    riso 47000   Rp 1k/2.2k/4.7k/10k:  98.7  97.3  94.4  89.2 %, Iinj max     63.8 uA, rail 1.34..1.59 V
+    riso 100000  Rp 1k/2.2k/4.7k/10k:  99.4  98.6  97.2  94.2 %, Iinj max     31.3 uA, rail 1.27..1.52 V
+    atten        Rp 1k/2.2k/4.7k/10k: 100.0 100.0  99.9  99.8 %, Iinj max      0.9 uA, rail 0.08..0.28 V
+  VDD 5.0 V, rail 0 V:
+    riso 100     Rp 1k/2.2k/4.7k/10k:  22.0  17.4  15.0  13.6 %, Iinj max   3900.2 uA, rail 0.00..0.00 V
+    riso 470     Rp 1k/2.2k/4.7k/10k:  41.5  28.7  21.0  16.6 %, Iinj max   2926.8 uA, rail 0.00..0.00 V
+    riso 1000    Rp 1k/2.2k/4.7k/10k:  56.9  40.5  28.3  20.6 %, Iinj max   2157.1 uA, rail 0.00..0.00 V
+    riso 4700    Rp 1k/2.2k/4.7k/10k:  84.7  72.2  56.4  40.5 %, Iinj max    762.8 uA, rail 0.00..0.00 V
+    riso 10000   Rp 1k/2.2k/4.7k/10k:  92.1  84.2  72.0  56.2 %, Iinj max    397.0 uA, rail 0.00..0.00 V
+    riso 47000   Rp 1k/2.2k/4.7k/10k:  98.2  96.1  92.0  84.5 %, Iinj max     91.8 uA, rail 0.00..0.00 V
+    riso 100000  Rp 1k/2.2k/4.7k/10k:  99.1  98.1  96.0  91.9 %, Iinj max     43.8 uA, rail 0.00..0.00 V
+    atten        Rp 1k/2.2k/4.7k/10k: 100.0 100.0  99.9  99.8 %, Iinj max      0.9 uA, rail 0.00..0.00 V
+  VDD 3.3 V, op-amp rail:
+    riso 100     Rp 1k/2.2k/4.7k/10k:  70.6  67.0  64.1  61.4 %, Iinj max    968.7 uA, rail 1.41..1.87 V
+    riso 470     Rp 1k/2.2k/4.7k/10k:  77.4  71.2  66.4  62.7 %, Iinj max    744.5 uA, rail 1.41..1.82 V
+    riso 1000    Rp 1k/2.2k/4.7k/10k:  83.0  75.6  69.3  64.3 %, Iinj max    562.4 uA, rail 1.41..1.78 V
+    riso 4700    Rp 1k/2.2k/4.7k/10k:  93.5  88.0  80.6  72.7 %, Iinj max    215.4 uA, rail 1.38..1.68 V
+    riso 10000   Rp 1k/2.2k/4.7k/10k:  96.4  92.9  87.2  79.4 %, Iinj max    117.7 uA, rail 1.36..1.63 V
+    riso 47000   Rp 1k/2.2k/4.7k/10k:  99.1  98.0  95.9  92.1 %, Iinj max     30.5 uA, rail 1.25..1.51 V
+    riso 100000  Rp 1k/2.2k/4.7k/10k:  99.5  99.0  97.8  95.6 %, Iinj max     15.8 uA, rail 1.14..1.45 V
+    atten        Rp 1k/2.2k/4.7k/10k: 100.0 100.0  99.9  99.8 %, Iinj max      0.5 uA, rail 0.04..0.16 V
+  VDD 3.3 V, rail 0 V:
+    riso 100     Rp 1k/2.2k/4.7k/10k:  28.1  23.6  21.2  19.7 %, Iinj max   2373.3 uA, rail 0.00..0.00 V
+    riso 470     Rp 1k/2.2k/4.7k/10k:  46.0  34.1  26.7  22.5 %, Iinj max   1783.0 uA, rail 0.00..0.00 V
+    riso 1000    Rp 1k/2.2k/4.7k/10k:  60.1  44.9  33.5  26.2 %, Iinj max   1315.6 uA, rail 0.00..0.00 V
+    riso 4700    Rp 1k/2.2k/4.7k/10k:  85.8  74.2  59.5  44.6 %, Iinj max    467.1 uA, rail 0.00..0.00 V
+    riso 10000   Rp 1k/2.2k/4.7k/10k:  92.6  85.3  74.0  59.2 %, Iinj max    243.7 uA, rail 0.00..0.00 V
+    riso 47000   Rp 1k/2.2k/4.7k/10k:  98.3  96.3  92.5  85.5 %, Iinj max     56.6 uA, rail 0.00..0.00 V
+    riso 100000  Rp 1k/2.2k/4.7k/10k:  99.2  98.2  96.3  92.5 %, Iinj max     27.1 uA, rail 0.00..0.00 V
+    atten        Rp 1k/2.2k/4.7k/10k: 100.0 100.0  99.9  99.8 %, Iinj max      0.6 uA, rail 0.00..0.00 V
+  VDD 1.8 V, op-amp rail:
+    riso 100     Rp 1k/2.2k/4.7k/10k:  98.8  97.7  95.7  92.4 %, Iinj max     21.3 uA, rail 1.12..1.28 V
+    riso 470     Rp 1k/2.2k/4.7k/10k:  98.9  97.7  95.8  92.5 %, Iinj max     20.6 uA, rail 1.12..1.28 V
+    riso 1000    Rp 1k/2.2k/4.7k/10k:  98.9  97.8  95.9  92.6 %, Iinj max     19.6 uA, rail 1.11..1.28 V
+    riso 4700    Rp 1k/2.2k/4.7k/10k:  99.1  98.2  96.4  93.2 %, Iinj max     15.8 uA, rail 1.08..1.26 V
+    riso 10000   Rp 1k/2.2k/4.7k/10k:  99.3  98.4  96.8  93.7 %, Iinj max     13.3 uA, rail 1.04..1.25 V
+    riso 47000   Rp 1k/2.2k/4.7k/10k:  99.5  98.9  97.8  95.4 %, Iinj max      8.7 uA, rail 0.80..1.14 V
+    riso 100000  Rp 1k/2.2k/4.7k/10k:  99.6  99.2  98.4  96.6 %, Iinj max      6.4 uA, rail 0.60..1.02 V
+    atten        Rp 1k/2.2k/4.7k/10k: 100.0 100.0  99.9  99.9 %, Iinj max      0.3 uA, rail 0.02..0.06 V
+  VDD 1.8 V, rail 0 V:
+    riso 100     Rp 1k/2.2k/4.7k/10k:  42.5  38.4  35.8  34.0 %, Iinj max   1035.3 uA, rail 0.00..0.00 V
+    riso 470     Rp 1k/2.2k/4.7k/10k:  56.6  46.7  40.3  36.3 %, Iinj max    780.5 uA, rail 0.00..0.00 V
+    riso 1000    Rp 1k/2.2k/4.7k/10k:  67.9  55.3  45.7  39.3 %, Iinj max    578.1 uA, rail 0.00..0.00 V
+    riso 4700    Rp 1k/2.2k/4.7k/10k:  88.5  78.9  66.7  54.3 %, Iinj max    207.8 uA, rail 0.00..0.00 V
+    riso 10000   Rp 1k/2.2k/4.7k/10k:  93.9  87.9  78.5  66.2 %, Iinj max    109.2 uA, rail 0.00..0.00 V
+    riso 47000   Rp 1k/2.2k/4.7k/10k:  98.6  96.9  93.7  87.9 %, Iinj max     25.8 uA, rail 0.00..0.00 V
+    riso 100000  Rp 1k/2.2k/4.7k/10k:  99.3  98.5  96.9  93.6 %, Iinj max     12.5 uA, rail 0.00..0.00 V
+    atten        Rp 1k/2.2k/4.7k/10k: 100.0 100.0  99.9  99.9 %, Iinj max      0.3 uA, rail 0.00..0.00 V
 
-== Part A: max injection current per line, VDD 5.0 V ==
-  riso 1000: 1363.57 uA
-  riso 47000: 63.85 uA
-  atten: 0.87 uA
-
-== Part B: worst cases with the board off ==
-  pmos: translator on in 0/48 cases; max VCCB 4.46 V, max EN 3.27 V, max |I pass| 0.0 uA
-     worst bus A 2.316 V of 3.3 (70.2 %), worst bus B 3.559 V of 5.0 (71.2 %)
-  b2b: translator on in 0/48 cases; max VCCB 0.01 V, max EN 0.01 V, max |I pass| 0.0 uA
-     worst bus A 1.800 V of 1.8 (100.0 %), worst bus B 3.300 V of 3.3 (100.0 %)
+== Part B: whole board (13 pairs), worst per tap x switch ==
+  riso  pmos: translator on 0/312, max Vgs(pass) 0.114 V, min busA-VCCA 0.490 V, max VCCB 2.66 V; worst A 25.7 % (3.3/3.3), worst B 20.2 % (1.2/5.0), max I/line 1374.6 uA
+  riso  b2b : translator on 0/312, max Vgs(pass) -0.635 V, min busA-VCCA 0.637 V, max VCCB 0.01 V; worst A 26.2 % (3.3/3.3), worst B 20.6 % (1.2/5.0), max I/line 1353.2 uA
+  atten pmos: translator on 0/312, max Vgs(pass) 0.158 V, min busA-VCCA 0.461 V, max VCCB 4.46 V; worst A 70.1 % (3.3/3.3), worst B 71.0 % (1.2/5.0), max I/line 195.4 uA
+  atten b2b : translator on 0/312, max Vgs(pass) -1.188 V, min busA-VCCA 1.198 V, max VCCB 0.01 V; worst A 99.8 % (3.3/3.3), worst B 99.8 % (1.2/5.0), max I/line 0.9 uA
 wrote results/fig_sim4_tap.png

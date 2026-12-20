@@ -1,19 +1,24 @@
-* SIM-4 part B: board off, both DUTs powered; pull-up switch = pmos
-.subckt pu vd vrail bus
+* SIM-4 part B: board off, both DUTs powered; tap = atten, pull-up switch = b2b
+.subckt ln vd vccx vafe bus
 Rd vd bus 10000.0
 Rpu bus sw 1000.0
-Dbody sw vrail desd
+Roff sw vccx 1g
+Rs bus in 5100000.0
+Rb in 0 5100000.0
+Dp in vafe desd
+Dn 0 in desd
 .ends
 VDA vda 0 3.3
 VDB vdb 0 5.0
-XA1 vda vcca busa1 pu
-XA2 vda vcca busa2 pu
-XB1 vdb vccb busb1 pu
-XB2 vdb vccb busb2 pu
-* VCCA / VCCB rails with their LDOs off
+XA1 vda vcca vafe busa1 ln
+XA2 vda vcca vafe busa2 ln
+XB1 vdb vccb vafe busb1 ln
+XB2 vdb vccb vafe busb2 ln
+* rails with the board off: VCCA / VCCB LDOs off, AFE rail back-powered
 Rla vcca 0 100000.0
 Rbl vcca 0 47k
 Rlb vccb 0 100000.0
+Brail vafe 0 I=0.02*0.5*(1+tanh((V(vafe)-1.8)/0.15)) + V(vafe)/100k
 * PCA9306 EN network (spec 5.1) and pass FETs; Vs* sense the current A <- B
 Rcc vccb en 200k
 Mref en en vcca 0 nfet W=1 L=1

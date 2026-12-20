@@ -6,16 +6,17 @@ rail through the tap. Compares the current tap (R_iso into the op-amp, spec 5.2)
 for several R_iso values with a compensated resistive attenuator (high-value
 divider in front of the op-amp).
 
-Part B - board pull-up switches and the translator. With VCCA/VCCB off, a pull-up
-switch whose body diode points from the bus to VCCx back-powers that rail; VCCB
-then lifts EN through the 200 kOhm and can turn the PCA9306 on while the board is
-off. Compares a single high-side PMOS with a back-to-back pair (no diode path).
+Part B - the whole board on all four lines at once: AFE tap + board pull-up
+switch + PCA9306, for the 13 voltage pairs of spec 3.1. With VCCA/VCCB off, a
+pull-up switch whose body diode points from the bus to VCCx back-powers that rail;
+VCCB then lifts EN through the 200 kOhm. Compares a single high-side PMOS with a
+back-to-back pair (no diode path), for the current tap and the attenuator.
 
 Writes:
-  results/sim4_tap.csv         Part A, one row per (tap, Rp, op-amp Iq, other lines, VDD)
-  results/sim4_pullup.csv      Part B, one row per (switch, Rpu, rail load, Rp DUT, VA, VB)
+  results/sim4_tap.csv         Part A, one row per (tap, Rp, AFE rail model, other lines, VDD)
+  results/sim4_board.csv       Part B, one row per (tap, switch, Rpu, rail load, Rp DUT, AFE rail, VA, VB)
   results/fig_sim4_tap.png     bus high level vs R_iso, board off
-  sim4_tap_example.cir, sim4_pullup_example.cir  netlists that run on their own
+  sim4_tap_example.cir, sim4_board_example.cir  netlists that run on their own
 
 Usage:  python -u run_sim4.py [--ngspice "C:/Program Files/KiCad/10.0/bin"]
 """
@@ -43,7 +44,7 @@ DIODE = ".model desd D(IS=1e-14 N=1 RS=5)"
 NFET = ".model nfet NMOS(LEVEL=1 VTO=0.6 KP=0.09 GAMMA=0 LAMBDA=0)"   # same as SIM-2
 
 # ---------------------------------------------------------------------------
-# Part A: AFE tap
+# Part A: AFE tap alone
 # ---------------------------------------------------------------------------
 # Tap options. "riso": spec 5.2 today (R_iso -> op-amp input, 10 MOhm bias).
 # "atten": compensated attenuator, Rtop / Rbot = 5.1 MOhm / 5.1 MOhm (ratio 0.5,
@@ -52,32 +53,44 @@ NFET = ".model nfet NMOS(LEVEL=1 VTO=0.6 KP=0.09 GAMMA=0 LAMBDA=0)"   # same as 
 RISO_LIST = [100, 470, 1e3, 4.7e3, 10e3, 47e3, 100e3]
 ATTEN = {"rtop": 5.1e6, "rbot": 5.1e6}
 RP_DUT = [1e3, 2.2e3, 4.7e3, 10e3]       # DUT pull-up on the line
-IQ_LIST = [1e-3, 5e-3]                   # quiescent current of one back-powered op-amp
 N_OPAMP = 4
+# Back-powered AFE rail. ("opamp", Iq): the four op-amps draw nothing below ~1.8 V,
+# then N_OPAMP * Iq (smooth step), plus 100 kOhm of other loads; the rail settles
+# where that load equals the injected current. ("short", 0): the rail is held at
+# 0 V by something else (upper bound on the injection).
+RAIL_MODELS = [("opamp", 1e-3), ("opamp", 5e-3), ("short", 0.0)]
 
 
-def tap_netlist(tap: str, riso: float, rp: float, iq: float, others: bool) -> str:
+def tap_body(tap: str, riso: float) -> str:
+    """Tap from node 'bus' to the op-amp input 'in' (ESD diodes are added by the caller)."""
+    if tap == "riso":
+        return f"Rs bus in {riso}\nRb in 0 10meg"
+    return f"Rs bus in {ATTEN['rtop']}\nRb in 0 {ATTEN['rbot']}"
+
+
+def rail_load(node: str, model: str, iq: float) -> str:
+    if model == "short":
+        return f"Vrl {node} 0 0"
+    return (f"Brail {node} 0 I={N_OPAMP * iq}*0.5*(1+tanh((V({node})-1.8)/0.15))"
+            f" + V({node})/100k")
+
+
+def tap_netlist(tap: str, riso: float, rp: float, rail: tuple, others: bool) -> str:
     """One line under test (X1) plus the other three lines (X2..X4) on one AFE rail.
 
     others=True: the other lines sit at the same VDD (bus idle high on all four);
     others=False: they are low, so only the line under test feeds the rail.
-    The rail load models the four op-amps once back-powered: no current below
-    ~1.8 V, then N_OPAMP * iq (smooth step), plus 100 kOhm of other loads.
     """
-    if tap == "riso":
-        body = f"Rs bus in {riso}\nRb in 0 10meg"
-    else:
-        body = f"Rs bus in {ATTEN['rtop']}\nRb in 0 {ATTEN['rbot']}"
     meas = "\n".join(
         f".meas dc vbus_{int(v*10)} FIND v(x1.bus) AT={v}\n"
         f".meas dc iinj_{int(v*10)} FIND i(VDUT) AT={v}\n"
         f".meas dc vrail_{int(v*10)} FIND v(vrail) AT={v}"
         for v in VDDS)
-    return f"""* SIM-4 part A: board off, DUT powered; tap = {tap}
+    return f"""* SIM-4 part A: board off, DUT powered; tap = {tap}; rail = {rail[0]}
 * line: DUT VDD --Rp-- bus --tap-- op-amp input (ESD diodes to V+ rail and GND)
 .subckt line vd vrail
 Rp vd bus {rp}
-{body}
+{tap_body(tap, riso)}
 Dp in vrail desd
 Dn 0 in desd
 .ends
@@ -88,7 +101,7 @@ X2 voth vrail line
 X3 voth vrail line
 X4 voth vrail line
 * back-powered AFE rail (V+ of the four op-amps; board off)
-Brail vrail 0 I={N_OPAMP * iq}*0.5*(1+tanh((V(vrail)-1.8)/0.15)) + V(vrail)/100k
+{rail_load("vrail", *rail)}
 {DIODE}
 .dc VDUT 0 5.5 0.01
 {meas}
@@ -101,60 +114,70 @@ def sweep_tap(ng: NgSpice) -> list[dict]:
     cases = [("riso", r) for r in RISO_LIST] + [("atten", math.nan)]
     for tap, riso in cases:
         for rp in RP_DUT:
-            for iq in IQ_LIST:
+            for rail in RAIL_MODELS:
                 for others in (False, True):
-                    m = ng.run(tap_netlist(tap, riso, rp, iq, others))
+                    m = ng.run(tap_netlist(tap, riso, rp, rail, others))
                     for v in VDDS:
                         k = int(v * 10)
                         vb = m[f"vbus_{k}"]
                         rows.append({
-                            "tap": tap, "riso_ohm": riso, "rp_dut_ohm": rp, "iq_opamp_mA": iq * 1e3,
-                            "other_lines_high": others, "vdd_V": v, "vbus_high_V": vb,
-                            "vbus_over_vdd": vb / v, "i_inj_uA": -m[f"iinj_{k}"] * 1e6,
+                            "tap": tap, "riso_ohm": riso, "rp_dut_ohm": rp, "rail_model": rail[0],
+                            "iq_opamp_mA": rail[1] * 1e3, "other_lines_high": others, "vdd_V": v,
+                            "vbus_high_V": vb, "vbus_over_vdd": vb / v, "i_inj_uA": -m[f"iinj_{k}"] * 1e6,
                             "vrail_V": m[f"vrail_{k}"],
                             "above_vih": vb >= 0.7 * v, "drop_le_10pct": vb >= 0.9 * v,
                         })
     write_csv(OUT / "sim4_tap.csv", rows)
-    (HERE / "sim4_tap_example.cir").write_text(tap_netlist("riso", 1e3, 4.7e3, 5e-3, False), encoding="utf-8")
+    (HERE / "sim4_tap_example.cir").write_text(
+        tap_netlist("riso", 1e3, 4.7e3, ("opamp", 5e-3), False), encoding="utf-8")
     return rows
 
 
 # ---------------------------------------------------------------------------
-# Part B: pull-up switches + translator EN with the board off
+# Part B: whole board on four lines - tap + pull-up switch + translator together
 # ---------------------------------------------------------------------------
-RPU_LIST = [1e3, 4.7e3]                 # board pull-up selected before power-off (worst: 1k)
+# Voltage pairs allowed by spec 3.1 (same 13 as SIM-2): A 1.2..3.3 V, B 1.8..5.0 V,
+# VB >= VA + 0.6 V or VA == VB.
+PAIRS = [(a, b) for a in (1.2, 1.8, 2.5, 3.3) for b in (1.8, 2.5, 3.3, 5.0)
+         if b >= a + 0.6 - 1e-9 or abs(a - b) < 1e-9]
+TAPS_B = [("riso", 1e3), ("atten", math.nan)]
+RPU_LIST = [1e3, 4.7e3]                  # board pull-up selected before power-off (worst: 1k)
 RLOAD_LIST = [10e3, 100e3, 1e6]          # VCCx rail load with its LDO off (divider, leakage)
 RPD_LIST = [2.2e3, 10e3]                 # DUT pull-up
-VA_LIST = [1.8, 3.3]
-VB_LIST = [3.3, 5.0]
+RAILS_B = [("opamp", 5e-3), ("short", 0.0)]
 
 
-def pullup_netlist(switch: str, rpu: float, rload: float, rpd: float, va: float, vb: float) -> str:
-    """Two lines per side (SDA, SCL), each with the DUT pull-up and a board pull-up
-    behind an OFF switch to VCCx; the PCA9306 EN network and pass FETs (SIM-2 model).
+def board_netlist(tap: str, riso: float, switch: str, rpu: float, rload: float, rpd: float,
+                  va: float, vb: float, rail: tuple) -> str:
+    """Two lines per side (SDA, SCL). Each line: DUT pull-up, AFE tap to the shared AFE
+    rail, board pull-up behind an OFF switch to VCCx; PCA9306 EN network and pass FETs.
 
-    switch="pmos": single high-side PMOS; only its body diode (bus side -> VCCx) is modelled.
+    switch="pmos": single high-side PMOS, only its body diode (bus side -> VCCx) modelled.
     switch="b2b":  back-to-back PMOS pair, off: no diode path (1 GOhm leakage).
     The MCU that drives EN is unpowered; its 5 V-tolerant pin has no clamp to VDD,
     so EN is left to the 200 kOhm from VCCB.
     """
-    sw = "Dbody sw vrail desd" if switch == "pmos" else "Roff sw vrail 1g"
-    return f"""* SIM-4 part B: board off, both DUTs powered; pull-up switch = {switch}
-.subckt pu vd vrail bus
+    sw = "Dbody sw vccx desd" if switch == "pmos" else "Roff sw vccx 1g"
+    return f"""* SIM-4 part B: board off, both DUTs powered; tap = {tap}, pull-up switch = {switch}
+.subckt ln vd vccx vafe bus
 Rd vd bus {rpd}
 Rpu bus sw {rpu}
 {sw}
+{tap_body(tap, riso)}
+Dp in vafe desd
+Dn 0 in desd
 .ends
 VDA vda 0 {va}
 VDB vdb 0 {vb}
-XA1 vda vcca busa1 pu
-XA2 vda vcca busa2 pu
-XB1 vdb vccb busb1 pu
-XB2 vdb vccb busb2 pu
-* VCCA / VCCB rails with their LDOs off
+XA1 vda vcca vafe busa1 ln
+XA2 vda vcca vafe busa2 ln
+XB1 vdb vccb vafe busb1 ln
+XB2 vdb vccb vafe busb2 ln
+* rails with the board off: VCCA / VCCB LDOs off, AFE rail back-powered
 Rla vcca 0 {rload}
 Rbl vcca 0 47k
 Rlb vccb 0 {rload}
+{rail_load("vafe", *rail)}
 * PCA9306 EN network (spec 5.1) and pass FETs; Vs* sense the current A <- B
 Rcc vccb en 200k
 Mref en en vcca 0 nfet W=1 L=1
@@ -169,28 +192,35 @@ Mp2 na2 en busb2 0 nfet W=1 L=1
 """
 
 
-def sweep_pullup(ng: NgSpice) -> list[dict]:
+def sweep_board(ng: NgSpice) -> list[dict]:
     rows = []
-    for switch in ("pmos", "b2b"):
-        for rpu in RPU_LIST:
-            for rload in RLOAD_LIST:
-                for rpd in RPD_LIST:
-                    for va in VA_LIST:
-                        for vb in VB_LIST:
-                            v = op_point(ng, pullup_netlist(switch, rpu, rload, rpd, va, vb),
-                                         ["v(vcca)", "v(vccb)", "v(en)", "v(busa1)", "v(busb1)", "i(vs1)"])
-                            en, vcca = v["v(en)"], v["v(vcca)"]
-                            rows.append({
-                                "switch": switch, "rpu_ohm": rpu, "rail_load_ohm": rload, "rp_dut_ohm": rpd,
-                                "va_V": va, "vb_V": vb, "vcca_V": vcca, "vccb_V": v["v(vccb)"], "en_V": en,
-                                "vbus_a_V": v["v(busa1)"], "vbus_b_V": v["v(busb1)"],
-                                "a_over_vdd": v["v(busa1)"] / va, "b_over_vdd": v["v(busb1)"] / vb,
-                                "i_pass_uA": -v["i(vs1)"] * 1e6,           # >0: B side feeds A side
-                                "translator_on": en - min(va, v["v(busa1)"]) > 0.6,
-                            })
-    write_csv(OUT / "sim4_pullup.csv", rows)
-    (HERE / "sim4_pullup_example.cir").write_text(
-        pullup_netlist("pmos", 1e3, 100e3, 10e3, 3.3, 5.0), encoding="utf-8")
+    for tap, riso in TAPS_B:
+        for switch in ("pmos", "b2b"):
+            for rpu in RPU_LIST:
+                for rload in RLOAD_LIST:
+                    for rpd in RPD_LIST:
+                        for rail in RAILS_B:
+                            for va, vb in PAIRS:
+                                v = op_point(ng, board_netlist(tap, riso, switch, rpu, rload, rpd, va, vb, rail),
+                                             ["v(vcca)", "v(vccb)", "v(vafe)", "v(en)", "v(busa1)", "v(busb1)",
+                                              "i(vs1)", "i(vda)", "i(vdb)"])
+                                en, ba, bb = v["v(en)"], v["v(busa1)"], v["v(busb1)"]
+                                rows.append({
+                                    "tap": tap, "switch": switch, "rpu_ohm": rpu, "rail_load_ohm": rload,
+                                    "rp_dut_ohm": rpd, "afe_rail": rail[0], "va_V": va, "vb_V": vb,
+                                    "vcca_V": v["v(vcca)"], "vccb_V": v["v(vccb)"], "vafe_V": v["v(vafe)"],
+                                    "en_V": en, "vbus_a_V": ba, "vbus_b_V": bb,
+                                    "a_over_vdd": ba / va, "b_over_vdd": bb / vb,
+                                    # current drawn from each DUT supply, per line (2 lines per side)
+                                    "i_line_a_uA": -v["i(vda)"] / 2 * 1e6, "i_line_b_uA": -v["i(vdb)"] / 2 * 1e6,
+                                    "busa_minus_vcca_V": ba - v["v(vcca)"],
+                                    "vgs_pass_V": en - min(ba, bb),      # pass FET Vgs (source = lower side)
+                                    "i_pass_uA": -v["i(vs1)"] * 1e6,      # >0: B side feeds A side
+                                    "translator_on": en - min(ba, bb) > 0.6,
+                                })
+    write_csv(OUT / "sim4_board.csv", rows)
+    (HERE / "sim4_board_example.cir").write_text(
+        board_netlist("atten", math.nan, "b2b", 1e3, 100e3, 10e3, 3.3, 5.0, ("opamp", 5e-3)), encoding="utf-8")
     return rows
 
 
@@ -221,33 +251,38 @@ def write_csv(path: Path, rows: list[dict], fmt: str = "{:.4g}") -> None:
     print(f"wrote results/{path.name} ({len(rows)} rows)")
 
 
-def report(tap: list[dict], pu: list[dict]) -> None:
-    print("\n== Part A: worst bus high level per tap (over Rp, Iq, other lines), VDD 5.0 / 3.3 V ==")
-    for vdd in (5.0, 3.3):
-        for name in [f"riso {r:g}" for r in RISO_LIST] + ["atten"]:
-            sel = [r for r in tap if r["vdd_V"] == vdd and
-                   (r["tap"] == "atten" if name == "atten" else
-                    r["tap"] == "riso" and f"riso {r['riso_ohm']:g}" == name)]
-            w = min(sel, key=lambda r: r["vbus_over_vdd"])
-            print(f"  VDD {vdd}: {name:12s} worst Vbus {w['vbus_high_V']:.3f} V ({w['vbus_over_vdd']*100:5.1f} %), "
-                  f"Iinj {w['i_inj_uA']:8.1f} uA, rail {w['vrail_V']:.2f} V "
-                  f"(Rp {w['rp_dut_ohm']:.0f}, Iq {w['iq_opamp_mA']:g} mA, others {w['other_lines_high']})")
-    print("\n== Part A: max injection current per line, VDD 5.0 V ==")
-    for name in ["riso 1000", "riso 47000", "atten"]:
-        sel = [r for r in tap if r["vdd_V"] == 5.0 and
-               (r["tap"] == "atten" if name == "atten" else f"riso {r['riso_ohm']:g}" == name and r["tap"] == "riso")]
-        print(f"  {name}: {max(r['i_inj_uA'] for r in sel):.2f} uA")
+def report(tap: list[dict], board: list[dict]) -> None:
+    def worst(sel):
+        return min(sel, key=lambda r: r["vbus_over_vdd"])
 
-    print("\n== Part B: worst cases with the board off ==")
-    for sw in ("pmos", "b2b"):
-        sel = [r for r in pu if r["switch"] == sw]
-        on = [r for r in sel if r["translator_on"]]
-        wa = min(sel, key=lambda r: r["a_over_vdd"])
-        wb = min(sel, key=lambda r: r["b_over_vdd"])
-        print(f"  {sw}: translator on in {len(on)}/{len(sel)} cases; max VCCB {max(r['vccb_V'] for r in sel):.2f} V, "
-              f"max EN {max(r['en_V'] for r in sel):.2f} V, max |I pass| {max(abs(r['i_pass_uA']) for r in sel):.1f} uA")
-        print(f"     worst bus A {wa['vbus_a_V']:.3f} V of {wa['va_V']} ({wa['a_over_vdd']*100:.1f} %), "
-              f"worst bus B {wb['vbus_b_V']:.3f} V of {wb['vb_V']} ({wb['b_over_vdd']*100:.1f} %)")
+    print("\n== Part A: worst bus high level (% VDD) per tap and DUT pull-up ==")
+    for vdd in (5.0, 3.3, 1.8):
+        for railset, label in ((("opamp",), "op-amp rail"), (("short",), "rail 0 V")):
+            print(f"  VDD {vdd} V, {label}:")
+            for name, t, ri in [(f"riso {r:g}", "riso", r) for r in RISO_LIST] + [("atten", "atten", None)]:
+                cells, imax = [], 0.0
+                for rp in RP_DUT:
+                    sel = [r for r in tap if r["tap"] == t and (ri is None or r["riso_ohm"] == ri)
+                           and r["rp_dut_ohm"] == rp and r["vdd_V"] == vdd and r["rail_model"] in railset]
+                    cells.append(f"{worst(sel)['vbus_over_vdd']*100:5.1f}")
+                    imax = max(imax, max(r["i_inj_uA"] for r in sel))
+                rail = [r["vrail_V"] for r in tap if r["tap"] == t and (ri is None or r["riso_ohm"] == ri)
+                        and r["vdd_V"] == vdd and r["rail_model"] in railset]
+                print(f"    {name:12s} Rp 1k/2.2k/4.7k/10k: {' '.join(cells)} %, Iinj max {imax:8.1f} uA, "
+                      f"rail {min(rail):.2f}..{max(rail):.2f} V")
+
+    print("\n== Part B: whole board (13 pairs), worst per tap x switch ==")
+    for tap_ in ("riso", "atten"):
+        for sw in ("pmos", "b2b"):
+            sel = [r for r in board if r["tap"] == tap_ and r["switch"] == sw]
+            wa = min(sel, key=lambda r: r["a_over_vdd"])
+            wb = min(sel, key=lambda r: r["b_over_vdd"])
+            ia = max(max(r["i_line_a_uA"], r["i_line_b_uA"]) for r in sel)
+            print(f"  {tap_:5s} {sw:4s}: translator on {sum(r['translator_on'] for r in sel)}/{len(sel)}, "
+                  f"max Vgs(pass) {max(r['vgs_pass_V'] for r in sel):.3f} V, "
+                  f"min busA-VCCA {min(r['busa_minus_vcca_V'] for r in sel):.3f} V, max VCCB {max(r['vccb_V'] for r in sel):.2f} V; "
+                  f"worst A {wa['a_over_vdd']*100:.1f} % ({wa['va_V']}/{wa['vb_V']}), "
+                  f"worst B {wb['b_over_vdd']*100:.1f} % ({wb['va_V']}/{wb['vb_V']}), max I/line {ia:.1f} uA")
 
 
 def plot(tap: list[dict]) -> None:
@@ -260,16 +295,15 @@ def plot(tap: list[dict]) -> None:
                          "axes.edgecolor": "#666666", "axes.labelcolor": "#191919",
                          "xtick.color": "#666666", "ytick.color": "#666666"})
     cols = {2.2e3: "#257de0", 4.7e3: "#f47230", 10e3: "#00b894"}
-    fig, ax = plt.subplots(figsize=(7.5, 4), dpi=150)
+    fig, ax = plt.subplots(figsize=(7.5, 4.2), dpi=150)
     vdd = 5.0
     for rp, col in cols.items():
-        # worst case over Iq and other lines (rail held lowest)
-        ys = []
-        for r_iso in RISO_LIST:
-            sel = [r for r in tap if r["tap"] == "riso" and r["riso_ohm"] == r_iso and r["rp_dut_ohm"] == rp
-                   and r["vdd_V"] == vdd]
-            ys.append(min(r["vbus_over_vdd"] for r in sel) * 100)
-        ax.plot(RISO_LIST, ys, color=col, lw=2, marker="o", ms=5, label=f"DUT 上拉 {rp/1e3:g} kΩ")
+        for railset, ls, lw, lab in ((("opamp",), "-", 2, ""), (("short",), "--", 1.2, "，電源軌 0 V")):
+            ys = [min(r["vbus_over_vdd"] for r in tap if r["tap"] == "riso" and r["riso_ohm"] == ri
+                      and r["rp_dut_ohm"] == rp and r["vdd_V"] == vdd and r["rail_model"] in railset) * 100
+                  for ri in RISO_LIST]
+            ax.plot(RISO_LIST, ys, color=col, lw=lw, ls=ls, marker="o" if ls == "-" else None, ms=5,
+                    label=f"DUT 上拉 {rp/1e3:g} kΩ{lab}")
         at = min(r["vbus_over_vdd"] for r in tap if r["tap"] == "atten" and r["rp_dut_ohm"] == rp
                  and r["vdd_V"] == vdd) * 100
         ax.plot([3e5], [at], color=col, marker="D", ms=7, ls="none")
@@ -284,9 +318,9 @@ def plot(tap: list[dict]) -> None:
     ax.set_xlabel("R_iso（Ω）")
     ax.set_ylabel("板子斷電時匯流排高電位 ÷ VDD（%）")
     ax.grid(axis="y", color="#e6e6e6", lw=0.8)
-    ax.legend(frameon=False, loc="lower right", fontsize=8)
-    ax.set_title("SIM-4：板子斷電、DUT 5.0 V 時的匯流排高電位（最差：運放電源軌被拉住）",
-                 fontsize=10, loc="left", color="#191919")
+    ax.legend(frameon=False, loc="lower right", fontsize=7, ncol=2)
+    ax.set_title("SIM-4：板子斷電、DUT 5.0 V 時的匯流排高電位（實線：運放電源軌模型；虛線：電源軌 0 V）",
+                 fontsize=9, loc="left", color="#191919")
     fig.tight_layout()
     fig.savefig(OUT / "fig_sim4_tap.png")
     plt.close(fig)
@@ -300,8 +334,8 @@ def main() -> None:
     OUT.mkdir(exist_ok=True)
     ng = NgSpice(args.ngspice)
     tap = sweep_tap(ng)
-    pu = sweep_pullup(ng)
-    report(tap, pu)
+    board = sweep_board(ng)
+    report(tap, board)
     plot(tap)
 
 
