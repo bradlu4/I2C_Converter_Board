@@ -45,7 +45,7 @@ SIM3A_CSV = HERE.parent / "SIM-3" / "results" / "sim3a_timing.csv"
 
 # ---------------------------------------------------------------- parameters
 K = 0.5                                   # attenuator ratio x post-stage ratio (Q-16)
-VCC_LIST = [1.2, 1.8, 3.3, 5.0]           # V
+VCC_LIST = [1.2, 1.8, 2.5, 3.3, 5.0]           # V
 TR_LIST = [30, 50, 100, 300, 1000]        # ns, 30-70 % edge time on the bus
 SHAPES = ["exp_rise", "exp_fall", "lin_rise", "lin_fall"]
 VOS_LIST = [0.5, 1.0, 2.0, 3.0, 5.0, 7.0]  # mV, max |Vos| per comparator
@@ -63,7 +63,7 @@ FULL_PCT, FULL_NS = 5.0, 10.0
 HALF_PCT, HALF_NS = 2.5, 5.0
 
 # Monte Carlo (part B)
-MC_VCC = [1.2, 3.3, 5.0]
+MC_VCC = [1.2, 1.8, 2.5, 3.3, 5.0]
 MC_TR = [50, 300, 1000]
 MC_SIGMA = [0.5, 1.0, 2.0, 5.0]           # mV rms at the comparator input
 MC_HYS = [0.0, 2.0, 5.0, 10.0, 20.0]      # mV
