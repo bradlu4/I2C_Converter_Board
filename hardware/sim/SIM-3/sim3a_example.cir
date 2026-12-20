@@ -1,0 +1,61 @@
+* SIM-3A: compensated attenuator + generic buffer; m=0.05, tr=3e-07, duty=0.5
+* bus: ideal source with exponential edges (switches charge / discharge Cs)
+Vcc vcc 0 3.3
+Vctl ctl 0 PULSE(0 1 6e-05 1n 1n 1.25e-06 2.5e-06)
+Sup vcc nr 0 ctl swlo
+Rr nr src 3540.658562492623
+Sdn src nf ctl 0 swhi
+Rf nf 0 1770.3292812463114
+Cs src 0 100p
+Ebus bus 0 src 0 1
+.model swhi SW(VT=0.5 VH=0.01 RON=1m ROFF=1e12)
+.model swlo SW(VT=-0.5 VH=0.01 RON=1m ROFF=1e12)
+* compensated attenuator (ADR-003)
+R1 bus node 5100000.0
+C1 bus node 4e-12
+R2 node 0 5100000.0
+C2 node 0 3.80952380952381e-12
+X1 node out buf
+* loads: two comparators, ADC driver RC
+Ccmp out 0 4p
+Radc out adc 100
+Cadc adc 0 330p
+* generic unity-gain buffer: single pole, slew-limited, 20 ohm output
+.subckt buf inp out
+Bg 0 x I=0.007957747154594767*tanh(0.1*(V(inp)-V(out))/0.007957747154594767)
+Rx x 0 1000000.0
+Cx x 0 1.5915494309189535e-10
+Eo o1 0 x 0 1
+Ro o1 out 20
+.ends
+* start from the DC operating point: bus idle high, attenuator settled
+.tran 1.9999999999999997e-09 0.00026000000000000003 0 1.9999999999999997e-09
+.meas tran br30f WHEN v(bus)=0.9899999999999999 TD=5.9999e-05 RISE=1
+.meas tran or30f WHEN v(out)=0.49499999999999994 TD=5.9999e-05 RISE=1
+.meas tran br70f WHEN v(bus)=2.3099999999999996 TD=5.9999e-05 RISE=1
+.meas tran or70f WHEN v(out)=1.1549999999999998 TD=5.9999e-05 RISE=1
+.meas tran bd30f WHEN v(bus)=0.9899999999999999 TD=5.9999e-05 FALL=1
+.meas tran od30f WHEN v(out)=0.49499999999999994 TD=5.9999e-05 FALL=1
+.meas tran bd70f WHEN v(bus)=2.3099999999999996 TD=5.9999e-05 FALL=1
+.meas tran od70f WHEN v(out)=1.1549999999999998 TD=5.9999e-05 FALL=1
+.meas tran br30l WHEN v(bus)=0.9899999999999999 TD=5.9999e-05 RISE=79
+.meas tran or30l WHEN v(out)=0.49499999999999994 TD=5.9999e-05 RISE=79
+.meas tran br70l WHEN v(bus)=2.3099999999999996 TD=5.9999e-05 RISE=79
+.meas tran or70l WHEN v(out)=1.1549999999999998 TD=5.9999e-05 RISE=79
+.meas tran bd30l WHEN v(bus)=0.9899999999999999 TD=5.9999e-05 FALL=79
+.meas tran od30l WHEN v(out)=0.49499999999999994 TD=5.9999e-05 FALL=79
+.meas tran bd70l WHEN v(bus)=2.3099999999999996 TD=5.9999e-05 FALL=79
+.meas tran od70l WHEN v(out)=1.1549999999999998 TD=5.9999e-05 FALL=79
+.meas tran bus_hl FIND v(bus) AT=0.0002574375
+.meas tran out_hl FIND v(out) AT=0.0002574375
+.meas tran adc_hl FIND v(adc) AT=0.0002574375
+.meas tran bus_ll FIND v(bus) AT=0.0002561875
+.meas tran out_ll FIND v(out) AT=0.0002561875
+.meas tran adc_ll FIND v(adc) AT=0.0002561875
+.meas tran bus_lf FIND v(bus) AT=6.11875e-05
+.meas tran out_lf FIND v(out) AT=6.11875e-05
+.meas tran adc_lf FIND v(adc) AT=6.11875e-05
+.meas tran bus_hf FIND v(bus) AT=6.243749999999999e-05
+.meas tran out_hf FIND v(out) AT=6.243749999999999e-05
+.meas tran adc_hf FIND v(adc) AT=6.243749999999999e-05
+.end

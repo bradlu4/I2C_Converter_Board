@@ -1,0 +1,257 @@
+  tr    50 ns duty 0.25 m -20.0 %: tr err first   +0.50 ns ( +1.00 %), steady  +12.00 ns (+24.00 %); tf err steady  +6.00 %; level high/low steady -8.27/+2.68 %
+  tr    50 ns duty 0.25 m -10.0 %: tr err first   +0.00 ns ( +0.00 %), steady   +4.00 ns ( +8.00 %); tf err steady  +4.00 %; level high/low steady -3.92/+1.27 %
+  tr    50 ns duty 0.25 m  -5.0 %: tr err first   -0.20 ns ( -0.40 %), steady   +1.00 ns ( +2.00 %); tf err steady  +2.00 %; level high/low steady -1.91/+0.62 %
+  tr    50 ns duty 0.25 m  -4.0 %: tr err first   -0.20 ns ( -0.40 %), steady   +1.00 ns ( +2.00 %); tf err steady  -0.00 %; level high/low steady -1.52/+0.49 %
+  tr    50 ns duty 0.25 m  -3.0 %: tr err first   -0.30 ns ( -0.60 %), steady   -0.00 ns ( -0.00 %); tf err steady  -0.00 %; level high/low steady -1.14/+0.37 %
+  tr    50 ns duty 0.25 m  -2.0 %: tr err first   -0.30 ns ( -0.60 %), steady   +1.00 ns ( +2.00 %); tf err steady  -0.00 %; level high/low steady -0.76/+0.24 %
+  tr    50 ns duty 0.25 m  -1.0 %: tr err first   -0.40 ns ( -0.80 %), steady   +0.00 ns ( +0.00 %); tf err steady  -0.00 %; level high/low steady -0.38/+0.12 %
+  tr    50 ns duty 0.25 m  +0.0 %: tr err first   -0.50 ns ( -1.00 %), steady   +0.00 ns ( +0.00 %); tf err steady  -0.00 %; level high/low steady -0.01/+0.00 %
+  tr    50 ns duty 0.25 m  +1.0 %: tr err first   -0.50 ns ( -1.00 %), steady   +0.00 ns ( +0.00 %); tf err steady  -2.00 %; level high/low steady +0.36/-0.12 %
+  tr    50 ns duty 0.25 m  +2.0 %: tr err first   -0.60 ns ( -1.20 %), steady   -1.00 ns ( -2.00 %); tf err steady  -2.00 %; level high/low steady +0.73/-0.24 %
+  tr    50 ns duty 0.25 m  +3.0 %: tr err first   -0.60 ns ( -1.20 %), steady   -1.00 ns ( -2.00 %); tf err steady  -2.00 %; level high/low steady +1.09/-0.36 %
+  tr    50 ns duty 0.25 m  +4.0 %: tr err first   -0.60 ns ( -1.20 %), steady   -2.00 ns ( -4.00 %); tf err steady  -2.00 %; level high/low steady +1.45/-0.47 %
+  tr    50 ns duty 0.25 m  +5.0 %: tr err first   -0.70 ns ( -1.40 %), steady   -2.00 ns ( -4.00 %); tf err steady  -2.00 %; level high/low steady +1.81/-0.59 %
+  tr    50 ns duty 0.25 m +10.0 %: tr err first   -0.90 ns ( -1.80 %), steady   -4.00 ns ( -8.00 %); tf err steady  -4.00 %; level high/low steady +3.53/-1.14 %
+  tr    50 ns duty 0.25 m +20.0 %: tr err first   -1.30 ns ( -2.60 %), steady   -7.00 ns (-14.00 %); tf err steady  -6.00 %; level high/low steady +6.74/-2.18 %
+  tr    50 ns duty 0.50 m -20.0 %: tr err first   +0.30 ns ( +0.60 %), steady   +6.00 ns (+12.00 %); tf err steady +12.00 %; level high/low steady -5.45/+5.44 %
+  tr    50 ns duty 0.50 m -10.0 %: tr err first   -0.10 ns ( -0.20 %), steady   +2.00 ns ( +4.00 %); tf err steady  +4.00 %; level high/low steady -2.58/+2.57 %
+  tr    50 ns duty 0.50 m  -5.0 %: tr err first   -0.30 ns ( -0.60 %), steady   +1.00 ns ( +2.00 %); tf err steady  +2.00 %; level high/low steady -1.26/+1.25 %
+  tr    50 ns duty 0.50 m  -4.0 %: tr err first   -0.20 ns ( -0.40 %), steady   +1.00 ns ( +2.00 %); tf err steady  +2.00 %; level high/low steady -1.00/+1.00 %
+  tr    50 ns duty 0.50 m  -3.0 %: tr err first   -0.30 ns ( -0.60 %), steady   +1.00 ns ( +2.00 %); tf err steady  +2.00 %; level high/low steady -0.75/+0.74 %
+  tr    50 ns duty 0.50 m  -2.0 %: tr err first   -0.30 ns ( -0.60 %), steady   +0.00 ns ( +0.00 %); tf err steady  -0.00 %; level high/low steady -0.49/+0.49 %
+  tr    50 ns duty 0.50 m  -1.0 %: tr err first   -0.40 ns ( -0.80 %), steady   +0.00 ns ( +0.00 %); tf err steady  -0.00 %; level high/low steady -0.25/+0.25 %
+  tr    50 ns duty 0.50 m  +0.0 %: tr err first   -0.50 ns ( -1.00 %), steady   +0.00 ns ( +0.00 %); tf err steady  -0.00 %; level high/low steady -0.00/+0.00 %
+  tr    50 ns duty 0.50 m  +1.0 %: tr err first   -0.40 ns ( -0.80 %), steady   -1.00 ns ( -2.00 %); tf err steady  -2.00 %; level high/low steady +0.24/-0.24 %
+  tr    50 ns duty 0.50 m  +2.0 %: tr err first   -0.50 ns ( -1.00 %), steady   -1.00 ns ( -2.00 %); tf err steady  -2.00 %; level high/low steady +0.48/-0.48 %
+  tr    50 ns duty 0.50 m  +3.0 %: tr err first   -0.50 ns ( -1.00 %), steady   -2.00 ns ( -4.00 %); tf err steady  -4.00 %; level high/low steady +0.72/-0.72 %
+  tr    50 ns duty 0.50 m  +4.0 %: tr err first   -0.60 ns ( -1.20 %), steady   -2.00 ns ( -4.00 %); tf err steady  -4.00 %; level high/low steady +0.96/-0.96 %
+  tr    50 ns duty 0.50 m  +5.0 %: tr err first   -0.50 ns ( -1.00 %), steady   -2.00 ns ( -4.00 %); tf err steady  -4.00 %; level high/low steady +1.19/-1.19 %
+  tr    50 ns duty 0.50 m +10.0 %: tr err first   -0.70 ns ( -1.40 %), steady   -3.00 ns ( -6.00 %); tf err steady  -6.00 %; level high/low steady +2.32/-2.32 %
+  tr    50 ns duty 0.50 m +20.0 %: tr err first   -1.10 ns ( -2.20 %), steady   -5.00 ns (-10.00 %); tf err steady -10.00 %; level high/low steady +4.43/-4.43 %
+  tr    50 ns duty 0.75 m -20.0 %: tr err first   -0.10 ns ( -0.20 %), steady   +3.00 ns ( +6.00 %); tf err steady +22.00 %; level high/low steady -2.69/+8.26 %
+  tr    50 ns duty 0.75 m -10.0 %: tr err first   -0.30 ns ( -0.60 %), steady   +2.00 ns ( +4.00 %); tf err steady  +8.00 %; level high/low steady -1.27/+3.92 %
+  tr    50 ns duty 0.75 m  -5.0 %: tr err first   -0.30 ns ( -0.60 %), steady   +1.00 ns ( +2.00 %); tf err steady  +2.00 %; level high/low steady -0.62/+1.91 %
+  tr    50 ns duty 0.75 m  -4.0 %: tr err first   -0.40 ns ( -0.80 %), steady   +0.00 ns ( +0.00 %); tf err steady  +2.00 %; level high/low steady -0.49/+1.52 %
+  tr    50 ns duty 0.75 m  -3.0 %: tr err first   -0.40 ns ( -0.80 %), steady   +0.00 ns ( +0.00 %); tf err steady  -0.00 %; level high/low steady -0.37/+1.14 %
+  tr    50 ns duty 0.75 m  -2.0 %: tr err first   -0.40 ns ( -0.80 %), steady   +0.00 ns ( +0.00 %); tf err steady  -0.00 %; level high/low steady -0.24/+0.76 %
+  tr    50 ns duty 0.75 m  -1.0 %: tr err first   -0.40 ns ( -0.80 %), steady   +0.00 ns ( +0.00 %); tf err steady  -0.00 %; level high/low steady -0.12/+0.38 %
+  tr    50 ns duty 0.75 m  +0.0 %: tr err first   -0.50 ns ( -1.00 %), steady   +0.00 ns ( +0.00 %); tf err steady  -0.00 %; level high/low steady -0.00/+0.01 %
+  tr    50 ns duty 0.75 m  +1.0 %: tr err first   -0.40 ns ( -0.80 %), steady   -1.00 ns ( -2.00 %); tf err steady  -0.00 %; level high/low steady +0.12/-0.36 %
+  tr    50 ns duty 0.75 m  +2.0 %: tr err first   -0.40 ns ( -0.80 %), steady   -1.00 ns ( -2.00 %); tf err steady  -2.00 %; level high/low steady +0.24/-0.73 %
+  tr    50 ns duty 0.75 m  +3.0 %: tr err first   -0.50 ns ( -1.00 %), steady   -1.00 ns ( -2.00 %); tf err steady  -2.00 %; level high/low steady +0.36/-1.09 %
+  tr    50 ns duty 0.75 m  +4.0 %: tr err first   -0.40 ns ( -0.80 %), steady   -1.00 ns ( -2.00 %); tf err steady  -4.00 %; level high/low steady +0.47/-1.45 %
+  tr    50 ns duty 0.75 m  +5.0 %: tr err first   -0.50 ns ( -1.00 %), steady   -1.00 ns ( -2.00 %); tf err steady  -4.00 %; level high/low steady +0.59/-1.80 %
+  tr    50 ns duty 0.75 m +10.0 %: tr err first   -0.60 ns ( -1.20 %), steady   -2.00 ns ( -4.00 %); tf err steady  -8.00 %; level high/low steady +1.15/-3.53 %
+  tr    50 ns duty 0.75 m +20.0 %: tr err first   -0.70 ns ( -1.40 %), steady   -3.00 ns ( -6.00 %); tf err steady -14.00 %; level high/low steady +2.18/-6.74 %
+  tr   100 ns duty 0.25 m -20.0 %: tr err first   +1.80 ns ( +1.80 %), steady  +24.00 ns (+24.00 %); tf err steady  +6.00 %; level high/low steady -8.70/+2.43 %
+  tr   100 ns duty 0.25 m -10.0 %: tr err first   +0.90 ns ( +0.90 %), steady  +10.00 ns (+10.00 %); tf err steady  +2.00 %; level high/low steady -4.26/+1.15 %
+  tr   100 ns duty 0.25 m  -5.0 %: tr err first   +0.30 ns ( +0.30 %), steady   +4.00 ns ( +4.00 %); tf err steady  +0.00 %; level high/low steady -2.21/+0.56 %
+  tr   100 ns duty 0.25 m  -4.0 %: tr err first   +0.20 ns ( +0.20 %), steady   +3.00 ns ( +3.00 %); tf err steady  +0.00 %; level high/low steady -1.82/+0.45 %
+  tr   100 ns duty 0.25 m  -3.0 %: tr err first   +0.10 ns ( +0.10 %), steady   +3.00 ns ( +3.00 %); tf err steady  +0.00 %; level high/low steady -1.42/+0.33 %
+  tr   100 ns duty 0.25 m  -2.0 %: tr err first   +0.00 ns ( +0.00 %), steady   +2.00 ns ( +2.00 %); tf err steady  +0.00 %; level high/low steady -1.04/+0.22 %
+  tr   100 ns duty 0.25 m  -1.0 %: tr err first   -0.10 ns ( -0.10 %), steady   +1.00 ns ( +1.00 %); tf err steady  +0.00 %; level high/low steady -0.65/+0.11 %
+  tr   100 ns duty 0.25 m  +0.0 %: tr err first   -0.20 ns ( -0.20 %), steady   +0.00 ns ( +0.00 %); tf err steady  +0.00 %; level high/low steady -0.27/+0.00 %
+  tr   100 ns duty 0.25 m  +1.0 %: tr err first   -0.30 ns ( -0.30 %), steady   -1.00 ns ( -1.00 %); tf err steady  +0.00 %; level high/low steady +0.11/-0.11 %
+  tr   100 ns duty 0.25 m  +2.0 %: tr err first   -0.40 ns ( -0.40 %), steady   -2.00 ns ( -2.00 %); tf err steady  -2.00 %; level high/low steady +0.48/-0.22 %
+  tr   100 ns duty 0.25 m  +3.0 %: tr err first   -0.50 ns ( -0.50 %), steady   -3.00 ns ( -3.00 %); tf err steady  -2.00 %; level high/low steady +0.85/-0.32 %
+  tr   100 ns duty 0.25 m  +4.0 %: tr err first   -0.60 ns ( -0.60 %), steady   -4.00 ns ( -4.00 %); tf err steady  -2.00 %; level high/low steady +1.22/-0.43 %
+  tr   100 ns duty 0.25 m  +5.0 %: tr err first   -0.60 ns ( -0.60 %), steady   -4.00 ns ( -4.00 %); tf err steady  -2.00 %; level high/low steady +1.58/-0.53 %
+  tr   100 ns duty 0.25 m +10.0 %: tr err first   -1.20 ns ( -1.20 %), steady   -8.00 ns ( -8.00 %); tf err steady  -4.00 %; level high/low steady +3.34/-1.04 %
+  tr   100 ns duty 0.25 m +20.0 %: tr err first   -2.10 ns ( -2.10 %), steady  -14.00 ns (-14.00 %); tf err steady  -4.00 %; level high/low steady +6.62/-1.98 %
+  tr   100 ns duty 0.50 m -20.0 %: tr err first   +1.20 ns ( +1.20 %), steady  +15.00 ns (+15.00 %); tf err steady +14.00 %; level high/low steady -5.71/+5.19 %
+  tr   100 ns duty 0.50 m -10.0 %: tr err first   +0.50 ns ( +0.50 %), steady   +6.00 ns ( +6.00 %); tf err steady  +6.00 %; level high/low steady -2.70/+2.45 %
+  tr   100 ns duty 0.50 m  -5.0 %: tr err first   +0.10 ns ( +0.10 %), steady   +3.00 ns ( +3.00 %); tf err steady  +2.00 %; level high/low steady -1.32/+1.19 %
+  tr   100 ns duty 0.50 m  -4.0 %: tr err first   +0.10 ns ( +0.10 %), steady   +2.00 ns ( +2.00 %); tf err steady  +2.00 %; level high/low steady -1.05/+0.95 %
+  tr   100 ns duty 0.50 m  -3.0 %: tr err first   +0.00 ns ( +0.00 %), steady   +2.00 ns ( +2.00 %); tf err steady  +2.00 %; level high/low steady -0.78/+0.71 %
+  tr   100 ns duty 0.50 m  -2.0 %: tr err first   -0.10 ns ( -0.10 %), steady   +1.00 ns ( +1.00 %); tf err steady  -0.00 %; level high/low steady -0.52/+0.47 %
+  tr   100 ns duty 0.50 m  -1.0 %: tr err first   -0.10 ns ( -0.10 %), steady   +1.00 ns ( +1.00 %); tf err steady  -0.00 %; level high/low steady -0.26/+0.23 %
+  tr   100 ns duty 0.50 m  +0.0 %: tr err first   -0.20 ns ( -0.20 %), steady   -0.00 ns ( -0.00 %); tf err steady  -0.00 %; level high/low steady -0.00/+0.00 %
+  tr   100 ns duty 0.50 m  +1.0 %: tr err first   -0.20 ns ( -0.20 %), steady   -0.00 ns ( -0.00 %); tf err steady  -2.00 %; level high/low steady +0.25/-0.23 %
+  tr   100 ns duty 0.50 m  +2.0 %: tr err first   -0.30 ns ( -0.30 %), steady   -2.00 ns ( -2.00 %); tf err steady  -2.00 %; level high/low steady +0.50/-0.46 %
+  tr   100 ns duty 0.50 m  +3.0 %: tr err first   -0.30 ns ( -0.30 %), steady   -2.00 ns ( -2.00 %); tf err steady  -2.00 %; level high/low steady +0.75/-0.69 %
+  tr   100 ns duty 0.50 m  +4.0 %: tr err first   -0.50 ns ( -0.50 %), steady   -3.00 ns ( -3.00 %); tf err steady  -4.00 %; level high/low steady +1.00/-0.91 %
+  tr   100 ns duty 0.50 m  +5.0 %: tr err first   -0.60 ns ( -0.60 %), steady   -3.00 ns ( -3.00 %); tf err steady  -4.00 %; level high/low steady +1.25/-1.13 %
+  tr   100 ns duty 0.50 m +10.0 %: tr err first   -0.90 ns ( -0.90 %), steady   -6.00 ns ( -6.00 %); tf err steady  -6.00 %; level high/low steady +2.44/-2.21 %
+  tr   100 ns duty 0.50 m +20.0 %: tr err first   -1.50 ns ( -1.50 %), steady  -10.00 ns (-10.00 %); tf err steady -10.00 %; level high/low steady +4.65/-4.22 %
+  tr   100 ns duty 0.75 m -20.0 %: tr err first   +0.50 ns ( +0.50 %), steady   +7.00 ns ( +7.00 %); tf err steady +22.00 %; level high/low steady -2.95/+8.01 %
+  tr   100 ns duty 0.75 m -10.0 %: tr err first   +0.10 ns ( +0.10 %), steady   +4.00 ns ( +4.00 %); tf err steady  +8.00 %; level high/low steady -1.40/+3.80 %
+  tr   100 ns duty 0.75 m  -5.0 %: tr err first   -0.00 ns ( -0.00 %), steady   +2.00 ns ( +2.00 %); tf err steady  +2.00 %; level high/low steady -0.68/+1.85 %
+  tr   100 ns duty 0.75 m  -4.0 %: tr err first   -0.00 ns ( -0.00 %), steady   +1.00 ns ( +1.00 %); tf err steady  +2.00 %; level high/low steady -0.54/+1.48 %
+  tr   100 ns duty 0.75 m  -3.0 %: tr err first   +0.00 ns ( +0.00 %), steady   +1.00 ns ( +1.00 %); tf err steady  +2.00 %; level high/low steady -0.40/+1.10 %
+  tr   100 ns duty 0.75 m  -2.0 %: tr err first   -0.10 ns ( -0.10 %), steady   +0.00 ns ( +0.00 %); tf err steady  +2.00 %; level high/low steady -0.27/+0.73 %
+  tr   100 ns duty 0.75 m  -1.0 %: tr err first   -0.20 ns ( -0.20 %), steady   +0.00 ns ( +0.00 %); tf err steady  -0.00 %; level high/low steady -0.13/+0.37 %
+  tr   100 ns duty 0.75 m  +0.0 %: tr err first   -0.20 ns ( -0.20 %), steady   +0.00 ns ( +0.00 %); tf err steady  -0.00 %; level high/low steady -0.00/+0.01 %
+  tr   100 ns duty 0.75 m  +1.0 %: tr err first   -0.20 ns ( -0.20 %), steady   -1.00 ns ( -1.00 %); tf err steady  -0.00 %; level high/low steady +0.13/-0.35 %
+  tr   100 ns duty 0.75 m  +2.0 %: tr err first   -0.30 ns ( -0.30 %), steady   -1.00 ns ( -1.00 %); tf err steady  -2.00 %; level high/low steady +0.26/-0.71 %
+  tr   100 ns duty 0.75 m  +3.0 %: tr err first   -0.30 ns ( -0.30 %), steady   -1.00 ns ( -1.00 %); tf err steady  -2.00 %; level high/low steady +0.39/-1.06 %
+  tr   100 ns duty 0.75 m  +4.0 %: tr err first   -0.40 ns ( -0.40 %), steady   -2.00 ns ( -2.00 %); tf err steady  -4.00 %; level high/low steady +0.52/-1.41 %
+  tr   100 ns duty 0.75 m  +5.0 %: tr err first   -0.40 ns ( -0.40 %), steady   -2.00 ns ( -2.00 %); tf err steady  -4.00 %; level high/low steady +0.64/-1.75 %
+  tr   100 ns duty 0.75 m +10.0 %: tr err first   -0.50 ns ( -0.50 %), steady   -3.00 ns ( -3.00 %); tf err steady  -8.00 %; level high/low steady +1.26/-3.42 %
+  tr   100 ns duty 0.75 m +20.0 %: tr err first   -0.90 ns ( -0.90 %), steady   -5.00 ns ( -5.00 %); tf err steady -14.00 %; level high/low steady +2.40/-6.53 %
+  tr   300 ns duty 0.25 m -20.0 %: tr err first   +6.40 ns ( +2.13 %), steady  +77.00 ns (+25.67 %); tf err steady  +4.67 %; level high/low steady -8.68/+2.07 %
+  tr   300 ns duty 0.25 m -10.0 %: tr err first   +3.20 ns ( +1.07 %), steady  +31.00 ns (+10.33 %); tf err steady  +2.00 %; level high/low steady -5.18/+0.98 %
+  tr   300 ns duty 0.25 m  -5.0 %: tr err first   +1.60 ns ( +0.53 %), steady  +15.00 ns ( +5.00 %); tf err steady  +0.67 %; level high/low steady -3.56/+0.48 %
+  tr   300 ns duty 0.25 m  -4.0 %: tr err first   +1.30 ns ( +0.43 %), steady  +11.00 ns ( +3.67 %); tf err steady  +1.33 %; level high/low steady -3.24/+0.38 %
+  tr   300 ns duty 0.25 m  -3.0 %: tr err first   +0.90 ns ( +0.30 %), steady   +9.00 ns ( +3.00 %); tf err steady  +0.67 %; level high/low steady -2.93/+0.28 %
+  tr   300 ns duty 0.25 m  -2.0 %: tr err first   +0.60 ns ( +0.20 %), steady   +6.00 ns ( +2.00 %); tf err steady  +0.00 %; level high/low steady -2.63/+0.19 %
+  tr   300 ns duty 0.25 m  -1.0 %: tr err first   +0.30 ns ( +0.10 %), steady   +2.00 ns ( +0.67 %); tf err steady  +0.67 %; level high/low steady -2.32/+0.09 %
+  tr   300 ns duty 0.25 m  +0.0 %: tr err first   -0.00 ns ( -0.00 %), steady   -0.00 ns ( -0.00 %); tf err steady  +0.00 %; level high/low steady -2.02/+0.00 %
+  tr   300 ns duty 0.25 m  +1.0 %: tr err first   -0.30 ns ( -0.10 %), steady   -3.00 ns ( -1.00 %); tf err steady  -0.67 %; level high/low steady -1.72/-0.09 %
+  tr   300 ns duty 0.25 m  +2.0 %: tr err first   -0.60 ns ( -0.20 %), steady   -6.00 ns ( -2.00 %); tf err steady  -0.67 %; level high/low steady -1.43/-0.18 %
+  tr   300 ns duty 0.25 m  +3.0 %: tr err first   -1.00 ns ( -0.33 %), steady   -7.00 ns ( -2.33 %); tf err steady  -0.67 %; level high/low steady -1.14/-0.27 %
+  tr   300 ns duty 0.25 m  +4.0 %: tr err first   -1.30 ns ( -0.43 %), steady  -10.00 ns ( -3.33 %); tf err steady  -1.33 %; level high/low steady -0.85/-0.36 %
+  tr   300 ns duty 0.25 m  +5.0 %: tr err first   -1.60 ns ( -0.53 %), steady  -13.00 ns ( -4.33 %); tf err steady  -1.33 %; level high/low steady -0.56/-0.45 %
+  tr   300 ns duty 0.25 m +10.0 %: tr err first   -3.20 ns ( -1.07 %), steady  -24.00 ns ( -8.00 %); tf err steady  -2.00 %; level high/low steady +0.83/-0.88 %
+  tr   300 ns duty 0.25 m +20.0 %: tr err first   -6.10 ns ( -2.03 %), steady  -42.00 ns (-14.00 %); tf err steady  -4.00 %; level high/low steady +3.43/-1.68 %
+  tr   300 ns duty 0.50 m -20.0 %: tr err first   +4.50 ns ( +1.50 %), steady  +51.00 ns (+17.00 %); tf err steady +12.67 %; level high/low steady -6.20/+4.74 %
+  tr   300 ns duty 0.50 m -10.0 %: tr err first   +2.30 ns ( +0.77 %), steady  +22.00 ns ( +7.33 %); tf err steady  +6.00 %; level high/low steady -3.13/+2.26 %
+  tr   300 ns duty 0.50 m  -5.0 %: tr err first   +1.10 ns ( +0.37 %), steady  +11.00 ns ( +3.67 %); tf err steady  +2.67 %; level high/low steady -1.72/+1.11 %
+  tr   300 ns duty 0.50 m  -4.0 %: tr err first   +0.90 ns ( +0.30 %), steady   +8.00 ns ( +2.67 %); tf err steady  +2.00 %; level high/low steady -1.45/+0.89 %
+  tr   300 ns duty 0.50 m  -3.0 %: tr err first   +0.70 ns ( +0.23 %), steady   +6.00 ns ( +2.00 %); tf err steady  +1.33 %; level high/low steady -1.18/+0.67 %
+  tr   300 ns duty 0.50 m  -2.0 %: tr err first   +0.50 ns ( +0.17 %), steady   +4.00 ns ( +1.33 %); tf err steady  +1.33 %; level high/low steady -0.91/+0.46 %
+  tr   300 ns duty 0.50 m  -1.0 %: tr err first   +0.20 ns ( +0.07 %), steady   +2.00 ns ( +0.67 %); tf err steady  +0.00 %; level high/low steady -0.64/+0.24 %
+  tr   300 ns duty 0.50 m  +0.0 %: tr err first   -0.10 ns ( -0.03 %), steady   +0.00 ns ( +0.00 %); tf err steady  +0.00 %; level high/low steady -0.38/+0.03 %
+  tr   300 ns duty 0.50 m  +1.0 %: tr err first   -0.30 ns ( -0.10 %), steady   -2.00 ns ( -0.67 %); tf err steady  -0.67 %; level high/low steady -0.12/-0.18 %
+  tr   300 ns duty 0.50 m  +2.0 %: tr err first   -0.50 ns ( -0.17 %), steady   -4.00 ns ( -1.33 %); tf err steady  -1.33 %; level high/low steady +0.14/-0.39 %
+  tr   300 ns duty 0.50 m  +3.0 %: tr err first   -0.70 ns ( -0.23 %), steady   -6.00 ns ( -2.00 %); tf err steady  -1.33 %; level high/low steady +0.39/-0.60 %
+  tr   300 ns duty 0.50 m  +4.0 %: tr err first   -0.90 ns ( -0.30 %), steady   -7.00 ns ( -2.33 %); tf err steady  -2.00 %; level high/low steady +0.65/-0.80 %
+  tr   300 ns duty 0.50 m  +5.0 %: tr err first   -1.20 ns ( -0.40 %), steady  -10.00 ns ( -3.33 %); tf err steady  -2.67 %; level high/low steady +0.90/-1.00 %
+  tr   300 ns duty 0.50 m +10.0 %: tr err first   -2.20 ns ( -0.73 %), steady  -18.00 ns ( -6.00 %); tf err steady  -4.67 %; level high/low steady +2.11/-1.98 %
+  tr   300 ns duty 0.50 m +20.0 %: tr err first   -4.40 ns ( -1.47 %), steady  -31.00 ns (-10.33 %); tf err steady  -8.00 %; level high/low steady +4.37/-3.81 %
+  tr   300 ns duty 0.75 m -20.0 %: tr err first   +2.50 ns ( +0.83 %), steady  +27.00 ns ( +9.00 %); tf err steady +21.33 %; level high/low steady -3.46/+7.92 %
+  tr   300 ns duty 0.75 m -10.0 %: tr err first   +1.30 ns ( +0.43 %), steady  +12.00 ns ( +4.00 %); tf err steady  +9.33 %; level high/low steady -1.67/+4.19 %
+  tr   300 ns duty 0.75 m  -5.0 %: tr err first   +0.70 ns ( +0.23 %), steady   +6.00 ns ( +2.00 %); tf err steady  +4.00 %; level high/low steady -0.85/+2.47 %
+  tr   300 ns duty 0.75 m  -4.0 %: tr err first   +0.50 ns ( +0.17 %), steady   +5.00 ns ( +1.67 %); tf err steady  +3.33 %; level high/low steady -0.69/+2.14 %
+  tr   300 ns duty 0.75 m  -3.0 %: tr err first   +0.30 ns ( +0.10 %), steady   +3.00 ns ( +1.00 %); tf err steady  +2.67 %; level high/low steady -0.53/+1.81 %
+  tr   300 ns duty 0.75 m  -2.0 %: tr err first   +0.30 ns ( +0.10 %), steady   +2.00 ns ( +0.67 %); tf err steady  +2.00 %; level high/low steady -0.38/+1.48 %
+  tr   300 ns duty 0.75 m  -1.0 %: tr err first   +0.10 ns ( +0.03 %), steady   +1.00 ns ( +0.33 %); tf err steady  +0.67 %; level high/low steady -0.22/+1.16 %
+  tr   300 ns duty 0.75 m  +0.0 %: tr err first   +0.00 ns ( +0.00 %), steady   -0.00 ns ( -0.00 %); tf err steady  +0.00 %; level high/low steady -0.07/+0.84 %
+  tr   300 ns duty 0.75 m  +1.0 %: tr err first   -0.20 ns ( -0.07 %), steady   -1.00 ns ( -0.33 %); tf err steady  -0.67 %; level high/low steady +0.08/+0.52 %
+  tr   300 ns duty 0.75 m  +2.0 %: tr err first   -0.20 ns ( -0.07 %), steady   -2.00 ns ( -0.67 %); tf err steady  -1.33 %; level high/low steady +0.23/+0.21 %
+  tr   300 ns duty 0.75 m  +3.0 %: tr err first   -0.40 ns ( -0.13 %), steady   -4.00 ns ( -1.33 %); tf err steady  -2.00 %; level high/low steady +0.38/-0.11 %
+  tr   300 ns duty 0.75 m  +4.0 %: tr err first   -0.50 ns ( -0.17 %), steady   -5.00 ns ( -1.67 %); tf err steady  -2.67 %; level high/low steady +0.53/-0.41 %
+  tr   300 ns duty 0.75 m  +5.0 %: tr err first   -0.70 ns ( -0.23 %), steady   -5.00 ns ( -1.67 %); tf err steady  -3.33 %; level high/low steady +0.67/-0.72 %
+  tr   300 ns duty 0.75 m +10.0 %: tr err first   -1.30 ns ( -0.43 %), steady  -11.00 ns ( -3.67 %); tf err steady  -6.67 %; level high/low steady +1.38/-2.20 %
+  tr   300 ns duty 0.75 m +20.0 %: tr err first   -2.50 ns ( -0.83 %), steady  -19.00 ns ( -6.33 %); tf err steady -12.67 %; level high/low steady +2.69/-4.95 %
+  tr  1000 ns duty 0.25 m -20.0 %: tr err first  +77.30 ns ( +7.73 %), steady +253.00 ns (+25.30 %); tf err steady  +6.20 %; level high/low steady -7.64/+1.95 %
+  tr  1000 ns duty 0.25 m -10.0 %: tr err first  +37.00 ns ( +3.70 %), steady +105.00 ns (+10.50 %); tf err steady  +2.80 %; level high/low steady -3.83/+0.92 %
+  tr  1000 ns duty 0.25 m  -5.0 %: tr err first  +18.10 ns ( +1.81 %), steady  +48.00 ns ( +4.80 %); tf err steady  +1.40 %; level high/low steady -2.07/+0.44 %
+  tr  1000 ns duty 0.25 m  -4.0 %: tr err first  +14.40 ns ( +1.44 %), steady  +38.00 ns ( +3.80 %); tf err steady  +1.00 %; level high/low steady -1.73/+0.35 %
+  tr  1000 ns duty 0.25 m  -3.0 %: tr err first  +10.70 ns ( +1.07 %), steady  +29.00 ns ( +2.90 %); tf err steady  +0.80 %; level high/low steady -1.39/+0.26 %
+  tr  1000 ns duty 0.25 m  -2.0 %: tr err first   +7.10 ns ( +0.71 %), steady  +19.00 ns ( +1.90 %); tf err steady  +0.40 %; level high/low steady -1.06/+0.17 %
+  tr  1000 ns duty 0.25 m  -1.0 %: tr err first   +3.60 ns ( +0.36 %), steady   +9.00 ns ( +0.90 %); tf err steady  +0.20 %; level high/low steady -0.73/+0.09 %
+  tr  1000 ns duty 0.25 m  +0.0 %: tr err first   +0.00 ns ( +0.00 %), steady   -0.00 ns ( -0.00 %); tf err steady  +0.00 %; level high/low steady -0.40/+0.00 %
+  tr  1000 ns duty 0.25 m  +1.0 %: tr err first   -3.50 ns ( -0.35 %), steady   -9.00 ns ( -0.90 %); tf err steady  -0.20 %; level high/low steady -0.08/-0.09 %
+  tr  1000 ns duty 0.25 m  +2.0 %: tr err first   -6.90 ns ( -0.69 %), steady  -18.00 ns ( -1.80 %); tf err steady  -0.60 %; level high/low steady +0.24/-0.17 %
+  tr  1000 ns duty 0.25 m  +3.0 %: tr err first  -10.30 ns ( -1.03 %), steady  -26.00 ns ( -2.60 %); tf err steady  -0.80 %; level high/low steady +0.55/-0.25 %
+  tr  1000 ns duty 0.25 m  +4.0 %: tr err first  -13.80 ns ( -1.38 %), steady  -34.00 ns ( -3.40 %); tf err steady  -1.00 %; level high/low steady +0.87/-0.34 %
+  tr  1000 ns duty 0.25 m  +5.0 %: tr err first  -17.10 ns ( -1.71 %), steady  -42.00 ns ( -4.20 %); tf err steady  -1.40 %; level high/low steady +1.18/-0.42 %
+  tr  1000 ns duty 0.25 m +10.0 %: tr err first  -33.50 ns ( -3.35 %), steady  -79.00 ns ( -7.90 %); tf err steady  -2.40 %; level high/low steady +2.68/-0.82 %
+  tr  1000 ns duty 0.25 m +20.0 %: tr err first  -63.60 ns ( -6.36 %), steady -140.00 ns (-14.00 %); tf err steady  -4.60 %; level high/low steady +5.49/-1.55 %
+  tr  1000 ns duty 0.50 m -20.0 %: tr err first  +55.20 ns ( +5.52 %), steady +174.00 ns (+17.40 %); tf err steady +13.80 %; level high/low steady -5.69/+4.58 %
+  tr  1000 ns duty 0.50 m -10.0 %: tr err first  +26.80 ns ( +2.68 %), steady  +76.00 ns ( +7.60 %); tf err steady  +6.20 %; level high/low steady -2.71/+2.16 %
+  tr  1000 ns duty 0.50 m  -5.0 %: tr err first  +13.10 ns ( +1.31 %), steady  +36.00 ns ( +3.60 %); tf err steady  +3.00 %; level high/low steady -1.35/+1.05 %
+  tr  1000 ns duty 0.50 m  -4.0 %: tr err first  +10.40 ns ( +1.04 %), steady  +28.00 ns ( +2.80 %); tf err steady  +2.40 %; level high/low steady -1.08/+0.84 %
+  tr  1000 ns duty 0.50 m  -3.0 %: tr err first   +7.90 ns ( +0.79 %), steady  +21.00 ns ( +2.10 %); tf err steady  +1.80 %; level high/low steady -0.82/+0.62 %
+  tr  1000 ns duty 0.50 m  -2.0 %: tr err first   +5.20 ns ( +0.52 %), steady  +14.00 ns ( +1.40 %); tf err steady  +1.20 %; level high/low steady -0.56/+0.41 %
+  tr  1000 ns duty 0.50 m  -1.0 %: tr err first   +2.60 ns ( +0.26 %), steady   +7.00 ns ( +0.70 %); tf err steady  +0.60 %; level high/low steady -0.31/+0.21 %
+  tr  1000 ns duty 0.50 m  +0.0 %: tr err first   +0.00 ns ( +0.00 %), steady   +0.00 ns ( +0.00 %); tf err steady  +0.00 %; level high/low steady -0.05/+0.00 %
+  tr  1000 ns duty 0.50 m  +1.0 %: tr err first   -2.50 ns ( -0.25 %), steady   -7.00 ns ( -0.70 %); tf err steady  -0.60 %; level high/low steady +0.20/-0.20 %
+  tr  1000 ns duty 0.50 m  +2.0 %: tr err first   -5.10 ns ( -0.51 %), steady  -13.00 ns ( -1.30 %); tf err steady  -1.20 %; level high/low steady +0.44/-0.40 %
+  tr  1000 ns duty 0.50 m  +3.0 %: tr err first   -7.70 ns ( -0.77 %), steady  -19.00 ns ( -1.90 %); tf err steady  -1.60 %; level high/low steady +0.69/-0.60 %
+  tr  1000 ns duty 0.50 m  +4.0 %: tr err first  -10.10 ns ( -1.01 %), steady  -25.00 ns ( -2.50 %); tf err steady  -2.00 %; level high/low steady +0.93/-0.80 %
+  tr  1000 ns duty 0.50 m  +5.0 %: tr err first  -12.60 ns ( -1.26 %), steady  -32.00 ns ( -3.20 %); tf err steady  -2.60 %; level high/low steady +1.17/-0.99 %
+  tr  1000 ns duty 0.50 m +10.0 %: tr err first  -24.80 ns ( -2.48 %), steady  -59.00 ns ( -5.90 %); tf err steady  -5.00 %; level high/low steady +2.33/-1.93 %
+  tr  1000 ns duty 0.50 m +20.0 %: tr err first  -47.60 ns ( -4.76 %), steady -108.00 ns (-10.80 %); tf err steady  -9.20 %; level high/low steady +4.49/-3.68 %
+  tr  1000 ns duty 0.75 m -20.0 %: tr err first  +31.50 ns ( +3.15 %), steady  +94.00 ns ( +9.40 %); tf err steady +22.00 %; level high/low steady -3.06/+7.46 %
+  tr  1000 ns duty 0.75 m -10.0 %: tr err first  +15.50 ns ( +1.55 %), steady  +43.00 ns ( +4.30 %); tf err steady  +9.40 %; level high/low steady -1.44/+3.59 %
+  tr  1000 ns duty 0.75 m  -5.0 %: tr err first   +7.70 ns ( +0.77 %), steady  +20.00 ns ( +2.00 %); tf err steady  +4.40 %; level high/low steady -0.70/+1.80 %
+  tr  1000 ns duty 0.75 m  -4.0 %: tr err first   +6.20 ns ( +0.62 %), steady  +16.00 ns ( +1.60 %); tf err steady  +3.40 %; level high/low steady -0.56/+1.46 %
+  tr  1000 ns duty 0.75 m  -3.0 %: tr err first   +4.60 ns ( +0.46 %), steady  +12.00 ns ( +1.20 %); tf err steady  +2.60 %; level high/low steady -0.42/+1.12 %
+  tr  1000 ns duty 0.75 m  -2.0 %: tr err first   +3.10 ns ( +0.31 %), steady   +8.00 ns ( +0.80 %); tf err steady  +1.60 %; level high/low steady -0.28/+0.78 %
+  tr  1000 ns duty 0.75 m  -1.0 %: tr err first   +1.50 ns ( +0.15 %), steady   +4.00 ns ( +0.40 %); tf err steady  +0.80 %; level high/low steady -0.14/+0.44 %
+  tr  1000 ns duty 0.75 m  +0.0 %: tr err first   +0.00 ns ( +0.00 %), steady   +0.00 ns ( +0.00 %); tf err steady  +0.00 %; level high/low steady -0.01/+0.11 %
+  tr  1000 ns duty 0.75 m  +1.0 %: tr err first   -1.50 ns ( -0.15 %), steady   -4.00 ns ( -0.40 %); tf err steady  -0.80 %; level high/low steady +0.13/-0.22 %
+  tr  1000 ns duty 0.75 m  +2.0 %: tr err first   -2.90 ns ( -0.29 %), steady   -8.00 ns ( -0.80 %); tf err steady  -1.60 %; level high/low steady +0.26/-0.54 %
+  tr  1000 ns duty 0.75 m  +3.0 %: tr err first   -4.50 ns ( -0.45 %), steady  -12.00 ns ( -1.20 %); tf err steady  -2.40 %; level high/low steady +0.39/-0.86 %
+  tr  1000 ns duty 0.75 m  +4.0 %: tr err first   -6.00 ns ( -0.60 %), steady  -15.00 ns ( -1.50 %); tf err steady  -3.00 %; level high/low steady +0.52/-1.18 %
+  tr  1000 ns duty 0.75 m  +5.0 %: tr err first   -7.40 ns ( -0.74 %), steady  -19.00 ns ( -1.90 %); tf err steady  -3.80 %; level high/low steady +0.65/-1.50 %
+  tr  1000 ns duty 0.75 m +10.0 %: tr err first  -14.80 ns ( -1.48 %), steady  -36.00 ns ( -3.60 %); tf err steady  -7.20 %; level high/low steady +1.27/-3.03 %
+  tr  1000 ns duty 0.75 m +20.0 %: tr err first  -28.70 ns ( -2.87 %), steady  -67.00 ns ( -6.70 %); tf err steady -12.80 %; level high/low steady +2.42/-5.87 %
+wrote results/sim3a_timing.csv (180 rows)
+  GBW 50 MHz C1 2 pF m -10 %: f-3dB   38.7 MHz, gain@10 MHz -0.56 dB, peak -0.00 dB
+  GBW 50 MHz C1 2 pF m +0 %: f-3dB   43.2 MHz, gain@10 MHz -0.09 dB, peak +0.04 dB
+  GBW 50 MHz C1 2 pF m +10 %: f-3dB   47.1 MHz, gain@10 MHz +0.31 dB, peak +0.44 dB
+  GBW 50 MHz C1 4 pF m -10 %: f-3dB   38.7 MHz, gain@10 MHz -0.56 dB, peak -0.01 dB
+  GBW 50 MHz C1 4 pF m +0 %: f-3dB   43.2 MHz, gain@10 MHz -0.09 dB, peak +0.04 dB
+  GBW 50 MHz C1 4 pF m +10 %: f-3dB   47.1 MHz, gain@10 MHz +0.31 dB, peak +0.44 dB
+  GBW 100 MHz C1 2 pF m -10 %: f-3dB   77.7 MHz, gain@10 MHz -0.46 dB, peak -0.00 dB
+  GBW 100 MHz C1 2 pF m +0 %: f-3dB   87.0 MHz, gain@10 MHz +0.01 dB, peak +0.03 dB
+  GBW 100 MHz C1 2 pF m +10 %: f-3dB   94.9 MHz, gain@10 MHz +0.42 dB, peak +0.44 dB
+  GBW 100 MHz C1 4 pF m -10 %: f-3dB   77.7 MHz, gain@10 MHz -0.46 dB, peak -0.01 dB
+  GBW 100 MHz C1 4 pF m +0 %: f-3dB   87.0 MHz, gain@10 MHz +0.01 dB, peak +0.03 dB
+  GBW 100 MHz C1 4 pF m +10 %: f-3dB   94.9 MHz, gain@10 MHz +0.42 dB, peak +0.44 dB
+  GBW 200 MHz C1 2 pF m -10 %: f-3dB  160.3 MHz, gain@10 MHz -0.45 dB, peak -0.00 dB
+  GBW 200 MHz C1 2 pF m +0 %: f-3dB  179.5 MHz, gain@10 MHz +0.02 dB, peak +0.02 dB
+  GBW 200 MHz C1 2 pF m +10 %: f-3dB  196.0 MHz, gain@10 MHz +0.43 dB, peak +0.43 dB
+  GBW 200 MHz C1 4 pF m -10 %: f-3dB  160.3 MHz, gain@10 MHz -0.45 dB, peak -0.01 dB
+  GBW 200 MHz C1 4 pF m +0 %: f-3dB  179.5 MHz, gain@10 MHz +0.02 dB, peak +0.02 dB
+  GBW 200 MHz C1 4 pF m +10 %: f-3dB  196.0 MHz, gain@10 MHz +0.43 dB, peak +0.43 dB
+wrote results/sim3a_ac.csv (18 rows)
+wrote results/sim3a_tol.csv (24 rows)
+
+== Largest |m| meeting the budget +-(2.5 % + 5.0 ns) for tr AND tf, worst over traffic (first edge and steady state, all duties) ==
+  tr    50 ns: -20%:-- -10%:-- -5%:ok -4%:ok -3%:ok -2%:ok -1%:ok +0%:ok +1%:ok +2%:ok +3%:ok +4%:ok +5%:ok +10%:ok +20%:--
+  tr   100 ns: -20%:-- -10%:-- -5%:ok -4%:ok -3%:ok -2%:ok -1%:ok +0%:ok +1%:ok +2%:ok +3%:ok +4%:ok +5%:ok +10%:-- +20%:--
+  tr   300 ns: -20%:-- -10%:-- -5%:-- -4%:ok -3%:ok -2%:ok -1%:ok +0%:ok +1%:ok +2%:ok +3%:ok +4%:ok +5%:-- +10%:-- +20%:--
+  tr  1000 ns: -20%:-- -10%:-- -5%:-- -4%:-- -3%:ok -2%:ok -1%:ok +0%:ok +1%:ok +2%:ok +3%:ok +4%:-- +5%:-- +10%:-- +20%:--
+
+== Worst level error caused by the mismatch (ADC, % VCC; minus the m = 0 case, which only shows the buffer / ADC-RC lag at the sampling instant) ==
+  m -20.0 %: 10.87 % VCC
+  m -10.0 %: 5.14 % VCC
+  m  -5.0 %: 2.50 % VCC
+  m  -4.0 %: 1.99 % VCC
+  m  -3.0 %: 1.49 % VCC
+  m  -2.0 %: 0.99 % VCC
+  m  -1.0 %: 0.49 % VCC
+  m  +0.0 %: 0.00 % VCC
+  m  +1.0 %: 0.49 % VCC
+  m  +2.0 %: 0.97 % VCC
+  m  +3.0 %: 1.44 % VCC
+  m  +4.0 %: 1.91 % VCC
+  m  +5.0 %: 2.38 % VCC
+  m +10.0 %: 4.64 % VCC
+  m +20.0 %: 8.85 % VCC
+
+== Same with the full spec 3.7 budget +-(5 % + 10 ns) ==
+  tr    50 ns: -20%:-- -10%:ok -5%:ok -4%:ok -3%:ok -2%:ok -1%:ok +0%:ok +1%:ok +2%:ok +3%:ok +4%:ok +5%:ok +10%:ok +20%:ok
+  tr   100 ns: -20%:-- -10%:ok -5%:ok -4%:ok -3%:ok -2%:ok -1%:ok +0%:ok +1%:ok +2%:ok +3%:ok +4%:ok +5%:ok +10%:ok +20%:ok
+  tr   300 ns: -20%:-- -10%:-- -5%:ok -4%:ok -3%:ok -2%:ok -1%:ok +0%:ok +1%:ok +2%:ok +3%:ok +4%:ok +5%:ok +10%:ok +20%:--
+  tr  1000 ns: -20%:-- -10%:-- -5%:ok -4%:ok -3%:ok -2%:ok -1%:ok +0%:ok +1%:ok +2%:ok +3%:ok +4%:ok +5%:ok +10%:-- +20%:--
+
+== Tolerance -> worst m ==
+  C1 2 pF, cap +-0.05 pF, Cin +-0.25 pF: m -20.6 .. +39.0 %, tap 1.50 pF, tail 10.2 us
+  C1 2 pF, cap +-0.05 pF, Cin +-0.5 pF: m -27.9 .. +65.7 %, tap 1.50 pF, tail 10.2 us
+  C1 2 pF, cap +-0.1 pF, Cin +-0.25 pF: m -24.2 .. +47.0 %, tap 1.50 pF, tail 10.2 us
+  C1 2 pF, cap +-0.1 pF, Cin +-0.5 pF: m -31.0 .. +76.4 %, tap 1.50 pF, tail 10.2 us
+  C1 2 pF, cap +-0.25 pF, Cin +-0.25 pF: m -34.1 .. +74.4 %, tap 1.50 pF, tail 10.2 us
+  C1 2 pF, cap +-0.25 pF, Cin +-0.5 pF: m -39.8 .. +114.1 %, tap 1.50 pF, tail 10.2 us
+  C1 3 pF, cap +-0.05 pF, Cin +-0.25 pF: m -14.7 .. +23.8 %, tap 2.00 pF, tail 15.3 us
+  C1 3 pF, cap +-0.05 pF, Cin +-0.5 pF: m -20.4 .. +37.2 %, tap 2.00 pF, tail 15.3 us
+  C1 3 pF, cap +-0.1 pF, Cin +-0.25 pF: m -17.3 .. +28.3 %, tap 2.00 pF, tail 15.3 us
+  C1 3 pF, cap +-0.1 pF, Cin +-0.5 pF: m -22.8 .. +42.5 %, tap 2.00 pF, tail 15.3 us
+  C1 3 pF, cap +-0.25 pF, Cin +-0.25 pF: m -24.8 .. +42.8 %, tap 2.00 pF, tail 15.3 us
+  C1 3 pF, cap +-0.25 pF, Cin +-0.5 pF: m -29.6 .. +59.8 %, tap 2.00 pF, tail 15.3 us
+  C1 4 pF, cap +-0.05 pF, Cin +-0.25 pF: m -11.4 .. +17.1 %, tap 2.50 pF, tail 20.4 us
+  C1 4 pF, cap +-0.05 pF, Cin +-0.5 pF: m -16.1 .. +26.0 %, tap 2.50 pF, tail 20.4 us
+  C1 4 pF, cap +-0.1 pF, Cin +-0.25 pF: m -13.5 .. +20.2 %, tap 2.50 pF, tail 20.4 us
+  C1 4 pF, cap +-0.1 pF, Cin +-0.5 pF: m -18.1 .. +29.5 %, tap 2.50 pF, tail 20.4 us
+  C1 4 pF, cap +-0.25 pF, Cin +-0.25 pF: m -19.5 .. +30.1 %, tap 2.50 pF, tail 20.4 us
+  C1 4 pF, cap +-0.25 pF, Cin +-0.5 pF: m -23.6 .. +40.6 %, tap 2.50 pF, tail 20.4 us
+  C1 5 pF, cap +-0.05 pF, Cin +-0.25 pF: m -9.4 .. +13.4 %, tap 3.00 pF, tail 25.5 us
+  C1 5 pF, cap +-0.05 pF, Cin +-0.5 pF: m -13.3 .. +20.0 %, tap 3.00 pF, tail 25.5 us
+  C1 5 pF, cap +-0.1 pF, Cin +-0.25 pF: m -11.1 .. +15.8 %, tap 3.00 pF, tail 25.5 us
+  C1 5 pF, cap +-0.1 pF, Cin +-0.5 pF: m -15.0 .. +22.6 %, tap 3.00 pF, tail 25.5 us
+  C1 5 pF, cap +-0.25 pF, Cin +-0.25 pF: m -16.1 .. +23.2 %, tap 3.00 pF, tail 25.5 us
+  C1 5 pF, cap +-0.25 pF, Cin +-0.5 pF: m -19.7 .. +30.7 %, tap 3.00 pF, tail 25.5 us
+wrote results/fig_sim3a_tr.png
