@@ -32,6 +32,9 @@ TR_LIMIT = {"Sm": 1000e-9, "Fm": 300e-9}  # UM10204, 30 %..70 % VDD
 
 # Capacitance already on each pin besides Cext (matches the netlist):
 CBOARD = 5e-12          # AFE tap 3 pF (SIM-1, spec 3.2) + connector / traces 2 pF (assumed)
+# r3: the spec table (sweep_allowed) also deducts the spec 6 allocation for the pull-up
+# switch (off) + reserved TVS, <= 1 pF, so the board is 6 + 6.25 = 12.25 pF per side.
+CBOARD_SPEC = 6e-12
 CPIN = 6.25e-12         # PCA9306 Cio(off) 6 pF max + 0.25 pF overlap to EN
 
 # Voltage pairs allowed by spec 3.1: A 1.2..3.3 V, B 1.8..5.0 V,
@@ -67,19 +70,19 @@ def rdrv(vdd: float) -> float:
     return 0.4 / 3e-3 if vdd > 2.0 else 0.2 * vdd / 2e-3
 
 
-def netlist(vcca, vccb, rpa, rpb, cexta, cextb, drv, strong=False) -> str:
+def netlist(vcca, vccb, rpa, rpb, cexta, cextb, drv, strong=False, cboard=CBOARD) -> str:
     """Fill the template's .param lines and append the measurements.
 
     strong=True uses a 10 ohm driver so the bus starts the rising edge near 0 V;
     the timing bisection uses it so a high VOL cannot hide the 30 % crossing.
     """
     ra, rb = (10.0, 10.0) if strong else (rdrv(vcca), rdrv(vccb))
-    tau = max(rpa, rpb) * (cexta + cextb + 2 * (CBOARD + CPIN))
+    tau = max(rpa, rpb) * (cexta + cextb + 2 * (cboard + CPIN))
     t1 = 1e-6
     t2 = t1 + 2e-6                                   # low phase: long enough for VOL to settle
     tstop = t2 + max(12 * tau, 3e-6)
     params = (f".param vcca={vcca} vccb={vccb} rpa={rpa} rpb={rpb} cexta={cexta} cextb={cextb} "
-              f"cboard={CBOARD}\n.param drv={drv} rdrva={ra} rdrvb={rb} "
+              f"cboard={cboard}\n.param drv={drv} rdrva={ra} rdrvb={rb} "
               f"t1={t1} t2={t2} tstop={tstop}")
     out = re.sub(r"^\.param vcca=.*\n\.param drv=.*$", params, TEMPLATE, count=1, flags=re.M)
     assert out != TEMPLATE, "template .param lines not found"
@@ -104,10 +107,11 @@ def netlist(vcca, vccb, rpa, rpb, cexta, cextb, drv, strong=False) -> str:
     return out.replace(".end\n", meas + ".end\n")
 
 
-def run_case(ng: NgSpice, vcca, vccb, rp, cext, drv, rpb=None, cextb=None, strong=False) -> dict:
+def run_case(ng: NgSpice, vcca, vccb, rp, cext, drv, rpb=None, cextb=None, strong=False,
+             cboard=CBOARD) -> dict:
     rpb = rp if rpb is None else rpb
     cextb = cext if cextb is None else cextb
-    return ng.run(netlist(vcca, vccb, rp, rpb, cext, cextb, drv, strong))
+    return ng.run(netlist(vcca, vccb, rp, rpb, cext, cextb, drv, strong, cboard))
 
 
 def tr_iso(rp: float, cext: float) -> float:
@@ -212,6 +216,7 @@ def sweep_allowed(ng: NgSpice) -> list[dict]:
     VOL uses the just-compliant driver with 20 pF per side, each side driving in turn.
     Max Cext uses the equal layout (worst case under a per-side limit, SIM-2 section 4.4)
     and the strong driver, like sweep_maxc. Values are floor()ed for the spec.
+    Board capacitance is CBOARD_SPEC + CPIN = 12.25 pF per side (r3).
     """
     rows = []
     for vcca, vccb in PAIRS:
@@ -221,14 +226,16 @@ def sweep_allowed(ng: NgSpice) -> list[dict]:
                     continue
                 vol_ok = True
                 for drv in (0, 1):
-                    m = run_case(ng, vcca, vccb, rpa, 20e-12, drv, rpb=rpb, cextb=20e-12)
+                    m = run_case(ng, vcca, vccb, rpa, 20e-12, drv, rpb=rpb, cextb=20e-12,
+                                 cboard=CBOARD_SPEC)
                     far, vf = (m["vb_lo"], vccb) if drv == 0 else (m["va_lo"], vcca)
                     vol_ok &= far < 0.3 * vf
                 row = {"vcca_V": vcca, "vccb_V": vccb, "rpa_ohm": rpa, "rpb_ohm": rpb,
                        "sink_nom_mA": (vcca / rpa + vccb / rpb) * 1e3, "far_low_ok": vol_ok}
                 for mode, lim in TR_LIMIT.items():
                     def worst_tr(c):
-                        m = run_case(ng, vcca, vccb, rpa, c, 0, rpb=rpb, cextb=c, strong=True)
+                        m = run_case(ng, vcca, vccb, rpa, c, 0, rpb=rpb, cextb=c, strong=True,
+                                     cboard=CBOARD_SPEC)
                         return max(m["tr_a"], m["tr_b"]) - lim
                     hi = 100e-12
                     while worst_tr(hi) <= 0 and hi < 2000e-12:
