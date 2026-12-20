@@ -1,0 +1,37 @@
+
+== MAX962 (SO-8) + op-amp ideal: Vos 2.5 mV, hysteresis (2.0, 5.0) mV, Q (7.5, 20.0) mV*ns, op-amp Vos 0.0 mV ==
+  VCC 1.2 V (tier 10 %): tr50: -0.2/2.0  tr100: 3.8/-  tr300: 6.7/8.7  tr1000: 7.2/9.0  OK
+  VCC 1.8 V (tier 8 %): tr50: -2.4/-0.9  tr100: 1.9/-  tr300: 5.1/6.5  tr1000: 5.8/7.0  OK
+  VCC 2.5 V (tier 7 %): tr50: -3.6/-2.5  tr100: 0.8/-  tr300: 4.2/5.2  tr1000: 5.0/5.9  OK
+  VCC 3.3 V (tier 6 %): tr50: -4.5/-3.6  tr100: 0.1/-  tr300: 3.5/4.3  tr1000: 4.4/5.2  OK
+  VCC 5.0 V (tier 5 %): tr50: -5.4/-4.9  tr100: -0.7/-  tr300: 2.9/3.4  tr1000: 3.9/4.3  OK
+
+== MAX962 (SO-8) + op-amp OPA4354: Vos 2.5 mV, hysteresis (2.0, 5.0) mV, Q (7.5, 20.0) mV*ns, op-amp Vos 10.0 mV ==
+  VCC 1.2 V (tier 10 %): tr50: 4.1/6.3  tr100: 8.1/-  tr300: 10.9/12.9  tr1000: 11.4/13.1  OVER
+  VCC 1.8 V (tier 8 %): tr50: 0.4/1.9  tr100: 4.7/-  tr300: 7.8/9.2  tr1000: 8.5/9.7  OVER
+  VCC 2.5 V (tier 7 %): tr50: -1.7/-0.6  tr100: 2.8/-  tr300: 6.1/7.1  tr1000: 6.9/7.8  OVER
+  VCC 3.3 V (tier 6 %): tr50: -3.0/-2.2  tr100: 1.5/-  tr300: 5.0/5.7  tr1000: 5.9/6.6  OVER
+  VCC 5.0 V (tier 5 %): tr50: -3.2/-2.6  tr100: 1.6/-  tr300: 5.2/5.7  tr1000: 6.1/6.6  OVER
+
+== MAX962 (SO-8) + op-amp LTC6269: Vos 2.5 mV, hysteresis (2.0, 5.0) mV, Q (7.5, 20.0) mV*ns, op-amp Vos 1.0 mV ==
+  VCC 1.2 V (tier 10 %): tr50: 0.2/2.4  tr100: 4.2/-  tr300: 7.1/9.1  tr1000: 7.6/9.4  OK
+  VCC 1.8 V (tier 8 %): tr50: -2.1/-0.6  tr100: 2.2/-  tr300: 5.3/6.7  tr1000: 6.1/7.2  OK
+  VCC 2.5 V (tier 7 %): tr50: -3.4/-2.3  tr100: 1.0/-  tr300: 4.3/5.4  tr1000: 5.2/6.1  OK
+  VCC 3.3 V (tier 6 %): tr50: -4.3/-3.5  tr100: 0.2/-  tr300: 3.7/4.4  tr1000: 4.6/5.3  OK
+  VCC 5.0 V (tier 5 %): tr50: -5.2/-4.7  tr100: -0.5/-  tr300: 3.1/3.6  tr1000: 4.1/4.6  OK
+
+== TLV3602 + op-amp LTC6269: Vos 5.0 mV, hysteresis (1.5, 5.0) mV, Q (6.5, 13.0) mV*ns, op-amp Vos 1.0 mV ==
+  VCC 1.2 V (tier 10 %): tr50: 1.1/3.3  tr100: 5.6/-  tr300: 9.0/11.1  tr1000: 9.8/11.5  OVER
+  VCC 1.8 V (tier 8 %): tr50: -1.8/-0.4  tr100: 2.9/-  tr300: 6.5/7.9  tr1000: 7.5/8.6  OVER
+  VCC 2.5 V (tier 7 %): tr50: -3.5/-2.4  tr100: 1.4/-  tr300: 5.1/6.2  tr1000: 6.1/7.1  OVER
+  VCC 3.3 V (tier 6 %): tr50: -4.6/-3.8  tr100: 0.4/-  tr300: 4.2/5.0  tr1000: 5.3/6.0  OVER
+  VCC 5.0 V (tier 5 %): tr50: -5.6/-5.1  tr100: -0.5/-  tr300: 3.4/3.9  tr1000: 4.5/5.0  OVER
+
+== LT1720 + op-amp LTC6269: Vos 4.5 mV, hysteresis (2.0, 7.0) mV, Q (16.7, 23.3) mV*ns, op-amp Vos 1.0 mV ==
+  VCC 1.2 V (tier 10 %): tr50: 3.4/5.7  tr100: 7.0/-  tr300: 9.6/11.7  tr1000: 10.2/11.9  OVER
+  VCC 1.8 V (tier 8 %): tr50: 0.4/1.9  tr100: 4.2/-  tr300: 7.0/8.4  tr1000: 7.7/8.9  OVER
+  VCC 2.5 V (tier 7 %): tr50: -1.4/-0.3  tr100: 2.6/-  tr300: 5.6/6.7  tr1000: 6.3/7.3  OVER
+  VCC 3.3 V (tier 6 %): tr50: -2.5/-1.7  tr100: 1.5/-  tr300: 4.7/5.4  tr1000: 5.5/6.2  OVER
+  VCC 5.0 V (tier 5 %): tr50: -3.6/-3.1  tr100: 0.5/-  tr300: 3.8/4.3  tr1000: 4.7/5.2  OVER
+
+wrote results/sim8_candidates.csv (100 rows); cells = needed % deterministic / single-edge sigma 1 mV
