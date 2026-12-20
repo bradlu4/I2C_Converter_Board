@@ -5,9 +5,12 @@ Runs sim2_translator.cir in KiCad's ngspice (via ../common/ngspice_shared.py) an
   results/sim2_maxc.csv      largest Cext meeting the tr limit on both sides (bisection)
   results/fig_sim2_wave.png  example waveform, 1.2 V / 5.0 V, Fm, 2.2 kOhm, 50 pF
   results/fig_sim2_maxc.png  max Cext through the translator vs spec section 5.1
+  results/sim2_allowed.csv   every pull-up pair (A, B) the S2-4 interlock allows: far-side VOL
+                             and largest equal Cext per side (bisection), Sm and Fm
 
 Usage:  python run_sim2.py [--ngspice "C:/Program Files/KiCad/10.0/bin"] [--reuse]
         --reuse  read the matrix CSV instead of re-running it (bisection and figures still run)
+        --allowed-only  run only the interlock-allowed sweep (sim2_allowed.csv)
 """
 from __future__ import annotations
 
@@ -43,6 +46,17 @@ CEXTS = [20e-12, 50e-12, 100e-12, 150e-12]
 # Spec 5.1 table (single bus, tap already deducted): (mode, Rp) -> max Cext.
 SPEC51 = {("Sm", 4.7e3): 247, ("Sm", 2.2e3): 533, ("Fm", 4.7e3): 72, ("Fm", 2.2e3): 157, ("Fm", 1.0e3): 351}
 MAXC_PAIRS = [(1.2, 1.8), (1.2, 3.3), (1.2, 5.0), (1.8, 3.3), (3.3, 5.0), (1.8, 1.8), (3.3, 3.3)]
+
+
+def interlock_ok(vcca: float, vccb: float, rpa: float, rpb: float) -> bool:
+    """S2-4 firmware pull-up interlock (approved 2026-12-20, conservative form).
+
+    A driver on either side sinks both sides' board pull-ups through the translator.
+    I2C only guarantees VOL up to 3 mA (VDD > 2 V) or 2 mA (VDD <= 2 V), so the
+    nominal sum VCCA/RpA + VCCB/RpB must stay within the lower guarantee.
+    """
+    limit = 2e-3 if min(vcca, vccb) <= 2.0 else 3e-3
+    return vcca / rpa + vccb / rpb <= limit + 1e-9
 
 
 def rdrv(vdd: float) -> float:
@@ -192,6 +206,43 @@ def sweep_maxc(ng: NgSpice) -> list[dict]:
     return rows
 
 
+def sweep_allowed(ng: NgSpice) -> list[dict]:
+    """For every (RpA, RpB) the interlock allows: far-side VOL and max equal Cext.
+
+    VOL uses the just-compliant driver with 20 pF per side, each side driving in turn.
+    Max Cext uses the equal layout (worst case under a per-side limit, SIM-2 section 4.4)
+    and the strong driver, like sweep_maxc. Values are floor()ed for the spec.
+    """
+    rows = []
+    for vcca, vccb in PAIRS:
+        for rpa in RPS:
+            for rpb in RPS:
+                if not interlock_ok(vcca, vccb, rpa, rpb):
+                    continue
+                vol_ok = True
+                for drv in (0, 1):
+                    m = run_case(ng, vcca, vccb, rpa, 20e-12, drv, rpb=rpb, cextb=20e-12)
+                    far, vf = (m["vb_lo"], vccb) if drv == 0 else (m["va_lo"], vcca)
+                    vol_ok &= far < 0.3 * vf
+                row = {"vcca_V": vcca, "vccb_V": vccb, "rpa_ohm": rpa, "rpb_ohm": rpb,
+                       "sink_nom_mA": (vcca / rpa + vccb / rpb) * 1e3, "far_low_ok": vol_ok}
+                for mode, lim in TR_LIMIT.items():
+                    def worst_tr(c):
+                        m = run_case(ng, vcca, vccb, rpa, c, 0, rpb=rpb, cextb=c, strong=True)
+                        return max(m["tr_a"], m["tr_b"]) - lim
+                    hi = 100e-12
+                    while worst_tr(hi) <= 0 and hi < 2000e-12:
+                        hi *= 2
+                    c = math.inf if worst_tr(hi) <= 0 else bisect(worst_tr, 1e-12, hi, 0.05e-12) * 1e12
+                    row[f"{mode}_cmax_pF"] = c
+                    row[f"{mode}_cmax_spec_pF"] = math.floor(c) if c < math.inf else "inf"
+                rows.append(row)
+                print(f"  {vcca}/{vccb} Rp A {rpa/1e3:.1f}k B {rpb/1e3:.1f}k: sink {row['sink_nom_mA']:.2f} mA, "
+                      f"VOL ok {vol_ok}, Sm {row['Sm_cmax_pF']:.2f} pF, Fm {row['Fm_cmax_pF']:.2f} pF")
+    write_csv(OUT / "sim2_allowed.csv", rows, fmt="{:.3f}")
+    return rows
+
+
 def write_csv(path: Path, rows: list[dict], fmt: str = "{:.4g}") -> None:
     with path.open("w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
@@ -324,14 +375,21 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--ngspice", default=KICAD_BIN, help="folder holding ngspice.dll")
     ap.add_argument("--reuse", action="store_true", help="reuse the matrix CSV")
+    ap.add_argument("--allowed-only", action="store_true", help="run only the interlock-allowed sweep")
     args = ap.parse_args()
     OUT.mkdir(exist_ok=True)
     ng = NgSpice(args.ngspice)
+
+    if args.allowed_only:
+        sweep_allowed(ng)
+        return
 
     rows = read_csv(OUT / "sim2_matrix.csv") if args.reuse else sweep_matrix(ng)
     report(rows)
     print("\n== Max Cext (bisection) ==")
     maxc = sweep_maxc(ng)
+    print("\n== Interlock-allowed pull-up pairs (S2-4) ==")
+    sweep_allowed(ng)
     plot(ng, maxc)
 
 

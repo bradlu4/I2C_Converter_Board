@@ -22,17 +22,18 @@
 | # | 子電路 | 要驗證什麼 | 工具 | 通過條件 |
 |---|---|---|---|---|
 | SIM-1 | I2C 匯流排 + 取樣負載 | 加上 AFE（R_iso 100 Ω／470 Ω／1 kΩ，Cin 2 pF）前後的 tr 差異；Sm／Fm × 各上拉 × 匯流排電容 | LTspice／ngspice | tr 差異 < 10%（✅ 已完成 2026-12-19 r2，見 `hardware/sim/SIM-1/README.md`（r4）：門檻約 10 × 取樣點電容，小匯流排做不到；取樣點使最大 Cbus 減少約 3.1 pF → 驗收條件與 §5.1 表已改，規格變更 #20） |
-| SIM-2 | 電平轉換器 | PCA9306 等效電路（NMOS pass gate，閘極經 200 kΩ 接 VCCB）在 1.2／1.8／3.3／5.0 V 組合、A→B 與 B→A 兩個方向的波形 | LTspice／ngspice | 兩側 VOL < 0.3·VCC，符合 Fm 時序（✅ 已完成 2026-12-19，見 `hardware/sim/SIM-2/README.md`：發現 VREF2 接法錯誤、VCCA 需洩放電阻、經轉換器後 §5.1 表過於樂觀、1 kΩ 上拉 VOL 不合格 → 建議 S2-1～S2-6，待核准） |
+| SIM-2 | 電平轉換器 | PCA9306 等效電路（NMOS pass gate，閘極經 200 kΩ 接 VCCB）在 1.2／1.8／3.3／5.0 V 組合、A→B 與 B→A 兩個方向的波形 | LTspice／ngspice | 兩側 VOL < 0.3·VCC，符合 Fm 時序（✅ 已完成 2026-12-19，見 `hardware/sim/SIM-2/README.md`：發現 VREF2 接法錯誤、VCCA 需洩放電阻、經轉換器後 §5.1 表過於樂觀、1 kΩ 上拉 VOL 不合格 → S2-1～S2-6 於 2026-12-20 核准（r2 補跑互鎖允許的上拉組合），寫入規格變更 #22、Q-13） |
 | SIM-3 | AFE 緩衝 | 運放穩定度（相位邊限）、−3 dB 頻寬、步階響應、SAR kickback（開關 + 取樣電容模型）、ADC 驅動 RC 的 settling | LTspice | 頻寬 ≥ 20 MHz；200 ns 內 settle 到 ½ LSB |
 | SIM-4 | AFE 斷電 | 板子沒電、DUT 有電時，匯流排的漏電和被鉗位的情況 | LTspice | 不影響 DUT 通訊 |
 | SIM-5 | 電源 OR | VBUS／DCIN 插拔順序、不倒灌、切換暫態 | LTspice | VBUS 倒灌電流 ≈ 0；VSYS 不掉電 |
 | SIM-6 | VCC 設定 | DAC 注入回授的 LDO 輸出範圍、解析度、變更時的過衝 | LTspice／Python | 範圍涵蓋 1.2～5.0 V；過衝 < 5% |
-| SIM-7 | 取樣與解碼 | 合成的 Sm／Fm 波形 + 雜訊 → 2.5／10 MSPS 取樣（含 A／B 兩側 200 ns 偏移）→ 解碼與 tr 量測 | Python | 解碼零錯誤；tr 誤差符合 §3.5 |
+| SIM-7 | 取樣與解碼 | 合成的 Sm／Fm 波形 + 雜訊 → 比較器事件（30%／70%，含計時器量化）+ ADC 1 MSPS → 解碼、tr／tf、VOL／VOH 統計 | Python | 解碼零錯誤；tr 誤差符合 §3.7 |
+| SIM-8 | 比較器時序路徑（ADR-008） | AFE 緩衝（20 MHz）+ 比較器（延遲、偏移、遲滯）+ 門檻分壓（0.1%）；VCC 1.2～5.0 V × tr 30～1000 ns；慢邊緣加雜訊的多次翻轉 | LTspice／ngspice | tr／tf 誤差 ±(5% + 10 ns)（tr ≥ 50 ns） |
 
 ### 0.3 原理圖分頁建議（KiCad 階層式）
 1. 介面（連接器 ×2 組、TVS 預留）
 2. 電平轉換 + 上拉切換
-3. AFE ×4 + 比較器預留
+3. AFE ×4 + 比較器 ×8（30%／70% 門檻分壓）
 4. MCU（ADC、GPIO、時脈、除錯介面）
 5. USB Type-C（USB 2.0 HS、CC／UCPD）
 6. 電源（OR、升降壓 6 V、VCCA／VCCB LDO + DAC、3.3 V、核心）
@@ -56,11 +57,12 @@
 
 | PoC | 測試 | 通過標準 | 沒過時的處理 |
 |---|---|---|---|
-| PoC-1 USB 串流 | 4ch × 2.5 MSPS 連續傳到 PC，持續 30 分鐘 | ≥ 20 MB/s、序號零遺失 | 12-bit 打包降到 15 MB/s；仍不行再評估 RT1170 |
+| PoC-1 USB 串流 | 比較器事件 + ADC 4ch × 1 MSPS 連續傳到 PC，持續 30 分鐘（ADR-008） | ≥ 16 MB/s、序號零遺失 | 12-bit 打包降到 15 MB/s；仍不行再評估 RT1170 |
 | PoC-2 ADC 品質 | 訊號產生器輸入正弦波、方波 | ENOB ≥ 9 bit @ 5 MSPS；雙 ADC 同步模式無資料錯位（ES0596）；通道間 skew 已知可校正 | 改用外接 ADC |
 | PoC-3 10 MSPS 交錯 | 單通道 2 ADC 交錯 | 交錯雜散（spur）可以接受，校正後可用 | 拿掉這個模式 |
 | PoC-4 前端電容 | 取樣前端小板，用 LCR 量測 | 每個取樣點 ≤ 3 pF（2026-12-19 決議）；頻寬 ≥ 20 MHz | 換運放／改 R_iso |
 | PoC-5 轉換器 | PCA9306 在 1.2/1.8/3.3/5.0 V 組合，跑 100k/400k | 符合 Sm／Fm 的 I2C 時序 | 換分立 NMOS |
+| PoC-7 計時器捕捉 | 8 路計時器捕捉 + DMA，訊號產生器送 Fm 等級邊緣（合計 4.8 M 事件/s）與窄脈衝 | 連續不掉事件；量出可計時的最短脈寬 | 降低事件率（只捕捉單邊緣）或改 GPIO DMA 取樣 |
 | PoC-6 非干擾驗證 | 用示波器比較「有接取樣前端」和「沒接」 | (a) §5.1 表內組合 tr 仍合規；(b) 匯流排 ≥ 50 pF 時 tr 增加 < 10%（規格 §7） | 調整前端 |
 
 ## 3. 預定要寫的 ADR
@@ -73,7 +75,8 @@
 | ADR-004 | USB 連接器與電源輸入 | **已接受**：USB Type-C + DC jack（理想二極體 OR） |
 | ADR-005 | VCCA/VCCB 用途（只當參考 vs 也供電 DUT）與 VIO 量測腳 | 待 P0 裁定 |
 | ADR-006 | PC 軟體架構（自寫 vs sigrok） | 提議：MVP 自寫 + 匯出 sigrok 格式 |
-| ADR-007 | 觸發實作位置 | **已接受**：門檻／START 由韌體做；NACK／位址由 PC 軟體做；預留比較器 |
+| ADR-007 | 觸發實作位置 | **已接受**：門檻／START 由韌體做；NACK／位址由 PC 軟體做（比較器部分由 ADR-008 修訂） |
+| ADR-008 | 混合擷取架構 | **已接受**：比較器 30%／70% → 計時器捕捉量時序；ADC 只量電平，每通道 ≥ 1 MSPS |
 
 ## 4. DVT 測試計劃大綱（P6）
 
@@ -94,8 +97,9 @@
 main
  ├─ power_mgr   : VCCA/VCCB 設定、回讀、互鎖（VCCB ≥ VCCA+0.6 V 或相等）、EN 時序
  ├─ pullup_mgr  : 上拉選擇（關/4.7k/2.2k/1k）
- ├─ adc_stream  : 4ch × 2.5 MSPS（雙 ADC 同步）/ 1ch 交錯約 10 MSPS、DMA ping-pong、封包序號
- ├─ trigger     : 電平門檻、START 偵測（選用）
+ ├─ edge_capture: 8 路計時器捕捉（30%/70%）+ DMA、16-bit 差分時間戳、overcapture 旗標
+ ├─ adc_stream  : 4ch × 1 MSPS（最高 2.5）/ 1ch 交錯約 10 MSPS（選用）、與 edge_capture 共用時間基準、DMA ping-pong、封包序號
+ ├─ trigger     : START（比較器事件）、電壓門檻（ADC 類比看門狗）
  └─ usb_if      : EP0 控制命令（設定、狀態）、Bulk IN 資料串流
 ```
 USB 封包格式（草案）：`[magic 2B][seq 4B][timestamp 8B][flags 2B][N × sample]`
@@ -104,8 +108,8 @@ USB 封包格式（草案）：`[magic 2B][seq 4B][timestamp 8B][flags 2B][N × 
 
 ```
 capture (libusb, 執行緒) → ring buffer → ┬─ 波形顯示（pyqtgraph，抽樣後顯示）
-                                          ├─ 數位化（每通道可調門檻 + 遲滯）→ I2C 解碼器
-                                          ├─ 量測（VOL/VOH、tr、誰在拉低）
+                                          ├─ 比較器事件 → I2C 解碼器（ADC 門檻解碼為輔助）
+                                          ├─ 量測（VOL/VOH、tr/tf、轉換延遲、誰在拉低、突波）
                                           └─ 匯出（CSV、sigrok .sr）
 ```
 
