@@ -1,0 +1,27 @@
+* SIM-4 part B: board off, both DUTs powered; pull-up switch = pmos
+.subckt pu vd vrail bus
+Rd vd bus 10000.0
+Rpu bus sw 1000.0
+Dbody sw vrail desd
+.ends
+VDA vda 0 3.3
+VDB vdb 0 5.0
+XA1 vda vcca busa1 pu
+XA2 vda vcca busa2 pu
+XB1 vdb vccb busb1 pu
+XB2 vdb vccb busb2 pu
+* VCCA / VCCB rails with their LDOs off
+Rla vcca 0 100000.0
+Rbl vcca 0 47k
+Rlb vccb 0 100000.0
+* PCA9306 EN network (spec 5.1) and pass FETs; Vs* sense the current A <- B
+Rcc vccb en 200k
+Mref en en vcca 0 nfet W=1 L=1
+Vs1 busa1 na1 0
+Mp1 na1 en busb1 0 nfet W=1 L=1
+Vs2 busa2 na2 0
+Mp2 na2 en busb2 0 nfet W=1 L=1
+.model desd D(IS=1e-14 N=1 RS=5)
+.model nfet NMOS(LEVEL=1 VTO=0.6 KP=0.09 GAMMA=0 LAMBDA=0)
+.op
+.end

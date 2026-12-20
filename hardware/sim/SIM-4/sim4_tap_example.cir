@@ -1,0 +1,35 @@
+* SIM-4 part A: board off, DUT powered; tap = riso
+* line: DUT VDD --Rp-- bus --tap-- op-amp input (ESD diodes to V+ rail and GND)
+.subckt line vd vrail
+Rp vd bus 4700.0
+Rs bus in 1000.0
+Rb in 0 10meg
+Dp in vrail desd
+Dn 0 in desd
+.ends
+VDUT vdut 0 DC 5
+Eoth voth 0 vdut 0 0
+X1 vdut vrail line
+X2 voth vrail line
+X3 voth vrail line
+X4 voth vrail line
+* back-powered AFE rail (V+ of the four op-amps; board off)
+Brail vrail 0 I=0.02*0.5*(1+tanh((V(vrail)-1.8)/0.15)) + V(vrail)/100k
+.model desd D(IS=1e-14 N=1 RS=5)
+.dc VDUT 0 5.5 0.01
+.meas dc vbus_12 FIND v(x1.bus) AT=1.2
+.meas dc iinj_12 FIND i(VDUT) AT=1.2
+.meas dc vrail_12 FIND v(vrail) AT=1.2
+.meas dc vbus_18 FIND v(x1.bus) AT=1.8
+.meas dc iinj_18 FIND i(VDUT) AT=1.8
+.meas dc vrail_18 FIND v(vrail) AT=1.8
+.meas dc vbus_25 FIND v(x1.bus) AT=2.5
+.meas dc iinj_25 FIND i(VDUT) AT=2.5
+.meas dc vrail_25 FIND v(vrail) AT=2.5
+.meas dc vbus_33 FIND v(x1.bus) AT=3.3
+.meas dc iinj_33 FIND i(VDUT) AT=3.3
+.meas dc vrail_33 FIND v(vrail) AT=3.3
+.meas dc vbus_50 FIND v(x1.bus) AT=5.0
+.meas dc iinj_50 FIND i(VDUT) AT=5.0
+.meas dc vrail_50 FIND v(vrail) AT=5.0
+.end

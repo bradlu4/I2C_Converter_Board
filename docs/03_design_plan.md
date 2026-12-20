@@ -24,7 +24,7 @@
 | SIM-1 | I2C 匯流排 + 取樣負載 | 加上 AFE（R_iso 100 Ω／470 Ω／1 kΩ，Cin 2 pF）前後的 tr 差異；Sm／Fm × 各上拉 × 匯流排電容 | LTspice／ngspice | tr 差異 < 10%（✅ 已完成 2026-12-19 r2，見 `hardware/sim/SIM-1/README.md`（r4）：門檻約 10 × 取樣點電容，小匯流排做不到；取樣點使最大 Cbus 減少約 3.1 pF → 驗收條件與 §5.1 表已改，規格變更 #20） |
 | SIM-2 | 電平轉換器 | PCA9306 等效電路（NMOS pass gate，閘極經 200 kΩ 接 VCCB）在 1.2／1.8／3.3／5.0 V 組合、A→B 與 B→A 兩個方向的波形 | LTspice／ngspice | 兩側 VOL < 0.3·VCC，符合 Fm 時序（✅ 已完成 2026-12-19，見 `hardware/sim/SIM-2/README.md`：發現 VREF2 接法錯誤、VCCA 需洩放電阻、經轉換器後 §5.1 表過於樂觀、1 kΩ 上拉 VOL 不合格 → S2-1～S2-6 於 2026-12-20 核准（r2 補跑互鎖允許的上拉組合），寫入規格變更 #22、Q-13） |
 | SIM-3 | AFE 緩衝 | 運放穩定度（相位邊限）、−3 dB 頻寬、步階響應、SAR kickback（開關 + 取樣電容模型）、ADC 驅動 RC 的 settling | LTspice | 頻寬 ≥ 20 MHz；200 ns 內 settle 到 ½ LSB |
-| SIM-4 | AFE 斷電 | 板子沒電、DUT 有電時，匯流排的漏電和被鉗位的情況 | LTspice | 不影響 DUT 通訊 |
+| SIM-4 | AFE 斷電 | 板子沒電、DUT 有電時，匯流排的漏電和被鉗位的情況 | LTspice／ngspice | 不影響 DUT 通訊（✅ 已完成 2026-12-20，見 `hardware/sim/SIM-4/README.md`：現行 R_iso 1 kΩ 取樣點在板子斷電時把 5 V 匯流排拉到約 50% VDD，加大 R_iso 會犧牲頻寬 → 建議改補償式衰減器（ADR-003）、上拉用背對背 PMOS、§7 新增斷電驗收；S4-1～S4-5 待核准） |
 | SIM-5 | 電源 OR | VBUS／DCIN 插拔順序、不倒灌、切換暫態 | LTspice | VBUS 倒灌電流 ≈ 0；VSYS 不掉電 |
 | SIM-6 | VCC 設定 | DAC 注入回授的 LDO 輸出範圍、解析度、變更時的過衝 | LTspice／Python | 範圍涵蓋 1.2～5.0 V；過衝 < 5% |
 | SIM-7 | 取樣與解碼 | 合成的 Sm／Fm 波形 + 雜訊 → 比較器事件（30%／70%，含計時器量化）+ ADC 1 MSPS → 解碼、tr／tf、VOL／VOH 統計 | Python | 解碼零錯誤；tr 誤差符合 §3.7 |

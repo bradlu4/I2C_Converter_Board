@@ -1,0 +1,32 @@
+wrote results/sim4_tap.csv (640 rows)
+wrote results/sim4_pullup.csv (96 rows)
+
+== Part A: worst bus high level per tap (over Rp, Iq, other lines), VDD 5.0 / 3.3 V ==
+  VDD 5.0: riso 100     worst Vbus 2.132 V ( 42.6 %), Iinj    286.8 uA, rail 1.48 V (Rp 10000, Iq 5 mA, others False)
+  VDD 5.0: riso 470     worst Vbus 2.229 V ( 44.6 %), Iinj    277.1 uA, rail 1.48 V (Rp 10000, Iq 5 mA, others False)
+  VDD 5.0: riso 1000    worst Vbus 2.358 V ( 47.2 %), Iinj    264.2 uA, rail 1.47 V (Rp 10000, Iq 5 mA, others False)
+  VDD 5.0: riso 4700    worst Vbus 3.003 V ( 60.1 %), Iinj    199.7 uA, rail 1.45 V (Rp 10000, Iq 5 mA, others False)
+  VDD 5.0: riso 10000   worst Vbus 3.516 V ( 70.3 %), Iinj    148.4 uA, rail 1.43 V (Rp 10000, Iq 5 mA, others False)
+  VDD 5.0: riso 47000   worst Vbus 4.459 V ( 89.2 %), Iinj     54.1 uA, rail 1.34 V (Rp 10000, Iq 5 mA, others False)
+  VDD 5.0: riso 100000  worst Vbus 4.712 V ( 94.2 %), Iinj     28.8 uA, rail 1.27 V (Rp 10000, Iq 5 mA, others False)
+  VDD 5.0: atten        worst Vbus 4.991 V ( 99.8 %), Iinj      0.9 uA, rail 0.08 V (Rp 10000, Iq 1 mA, others False)
+  VDD 3.3: riso 100     worst Vbus 2.027 V ( 61.4 %), Iinj    127.3 uA, rail 1.41 V (Rp 10000, Iq 5 mA, others False)
+  VDD 3.3: riso 470     worst Vbus 2.069 V ( 62.7 %), Iinj    123.1 uA, rail 1.41 V (Rp 10000, Iq 5 mA, others False)
+  VDD 3.3: riso 1000    worst Vbus 2.123 V ( 64.3 %), Iinj    117.7 uA, rail 1.41 V (Rp 10000, Iq 5 mA, others False)
+  VDD 3.3: riso 4700    worst Vbus 2.399 V ( 72.7 %), Iinj     90.1 uA, rail 1.38 V (Rp 10000, Iq 5 mA, others False)
+  VDD 3.3: riso 10000   worst Vbus 2.621 V ( 79.4 %), Iinj     67.9 uA, rail 1.36 V (Rp 10000, Iq 5 mA, others False)
+  VDD 3.3: riso 47000   worst Vbus 3.039 V ( 92.1 %), Iinj     26.1 uA, rail 1.25 V (Rp 10000, Iq 5 mA, others False)
+  VDD 3.3: riso 100000  worst Vbus 3.153 V ( 95.6 %), Iinj     14.7 uA, rail 1.14 V (Rp 10000, Iq 5 mA, others False)
+  VDD 3.3: atten        worst Vbus 3.295 V ( 99.8 %), Iinj      0.5 uA, rail 0.04 V (Rp 10000, Iq 1 mA, others False)
+
+== Part A: max injection current per line, VDD 5.0 V ==
+  riso 1000: 1363.57 uA
+  riso 47000: 63.85 uA
+  atten: 0.87 uA
+
+== Part B: worst cases with the board off ==
+  pmos: translator on in 0/48 cases; max VCCB 4.46 V, max EN 3.27 V, max |I pass| 0.0 uA
+     worst bus A 2.316 V of 3.3 (70.2 %), worst bus B 3.559 V of 5.0 (71.2 %)
+  b2b: translator on in 0/48 cases; max VCCB 0.01 V, max EN 0.01 V, max |I pass| 0.0 uA
+     worst bus A 1.800 V of 1.8 (100.0 %), worst bus B 3.300 V of 3.3 (100.0 %)
+wrote results/fig_sim4_tap.png
