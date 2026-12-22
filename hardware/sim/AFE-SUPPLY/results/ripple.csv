@@ -1,0 +1,3 @@
+case,buck_mvpp,rail_mvpp,buffer_out_uvpp
+PWM 2.5 MHz,20.0,1.12,3.6
+"light load, about 300 kHz",50.0,0.28,0.2

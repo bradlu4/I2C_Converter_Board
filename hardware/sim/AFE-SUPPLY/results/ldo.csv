@@ -1,0 +1,4 @@
+part,nominal,vmin,vmax,ok,margin_mv,headroom_v,headroom_switch_v,dropout_max_v
+TPS7A90 (15.8k/4.99k),3.333,3.295,3.371,True,44.7,0.4,0.33,0.1
+TPS7A20 3.3 V,3.3,3.25,3.349,True,0.5,0.43,0.36,0.145
+LP5907 3.3 V,3.3,3.234,3.366,False,-16.0,0.43,0.36,0.25
