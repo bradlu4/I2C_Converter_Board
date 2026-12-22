@@ -27,7 +27,7 @@ T_RCB, T_REC, T_SWOV, T_AUX, T_LIM = 1e-6, 50e-6, 90e-6, 12e-6, 400e-6
 UV_DC = (4.6, 4.2)                      # V, DCIN UVLO rising / falling (divider)
 UV_BUS = (4.2, 3.8)                     # V, VBUS UVLO rising / falling
 OV_DC = 14.0                            # V, DCIN OVLO
-CABLE = dict(bus=(0.15, 1e-6, 10e-6), dc=(0.10, 1.5e-6, 10e-6))   # R, L, input capacitor
+CABLE = dict(bus=(0.15, 1e-6, 10e-6), dc=(0.10, 1.5e-6, 2.2e-6))  # R, L, pin capacitor (DCIN damper branch left out)
 P_LOAD = 2.93                           # W (power_budget.py, option A worst case)
 SLEW = 610.0                            # V/s, dV/dt pin 3300 pF at 12 V
 
