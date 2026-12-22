@@ -1,0 +1,115 @@
+== A/B: loop gain and closed loop ==
+  VCC 3.25 VCM 0.3 Ccmp 2 pF: UGF 245.3 MHz, PM 56.7 deg, GM nan dB, f-3dB 504.5 MHz, peak 1.22 dB
+  VCC 3.25 VCM 0.3 Ccmp 5 pF: UGF 234.3 MHz, PM 51.9 deg, GM nan dB, f-3dB 461.0 MHz, peak 1.85 dB
+  VCC 3.25 VCM 0.3 Ccmp 10 pF: UGF 217.9 MHz, PM 45.4 deg, GM nan dB, f-3dB 405.9 MHz, peak 2.81 dB
+  VCC 3.25 VCM 1.0 Ccmp 2 pF: UGF 245.3 MHz, PM 56.7 deg, GM nan dB, f-3dB 504.5 MHz, peak 1.22 dB
+  VCC 3.25 VCM 1.0 Ccmp 5 pF: UGF 234.3 MHz, PM 51.9 deg, GM nan dB, f-3dB 461.0 MHz, peak 1.85 dB
+  VCC 3.25 VCM 1.0 Ccmp 10 pF: UGF 217.8 MHz, PM 45.4 deg, GM nan dB, f-3dB 405.9 MHz, peak 2.82 dB
+  VCC 3.25 VCM 1.7 Ccmp 2 pF: UGF 245.3 MHz, PM 56.7 deg, GM nan dB, f-3dB 504.5 MHz, peak 1.22 dB
+  VCC 3.25 VCM 1.7 Ccmp 5 pF: UGF 234.3 MHz, PM 51.9 deg, GM nan dB, f-3dB 461.0 MHz, peak 1.85 dB
+  VCC 3.25 VCM 1.7 Ccmp 10 pF: UGF 217.8 MHz, PM 45.4 deg, GM nan dB, f-3dB 405.9 MHz, peak 2.82 dB
+  VCC 3.25 VCM 2.2 Ccmp 2 pF: UGF 245.3 MHz, PM 56.7 deg, GM nan dB, f-3dB 504.5 MHz, peak 1.22 dB
+  VCC 3.25 VCM 2.2 Ccmp 5 pF: UGF 234.3 MHz, PM 51.9 deg, GM nan dB, f-3dB 461.0 MHz, peak 1.85 dB
+  VCC 3.25 VCM 2.2 Ccmp 10 pF: UGF 217.8 MHz, PM 45.4 deg, GM nan dB, f-3dB 405.9 MHz, peak 2.82 dB
+  VCC 3.25 VCM 2.75 Ccmp 2 pF: UGF 245.3 MHz, PM 56.7 deg, GM nan dB, f-3dB 504.5 MHz, peak 1.22 dB
+  VCC 3.25 VCM 2.75 Ccmp 5 pF: UGF 234.3 MHz, PM 51.9 deg, GM nan dB, f-3dB 461.0 MHz, peak 1.85 dB
+  VCC 3.25 VCM 2.75 Ccmp 10 pF: UGF 217.8 MHz, PM 45.4 deg, GM nan dB, f-3dB 405.9 MHz, peak 2.82 dB
+  VCC 3.3 VCM 0.3 Ccmp 2 pF: UGF 245.3 MHz, PM 56.7 deg, GM nan dB, f-3dB 504.5 MHz, peak 1.22 dB
+  VCC 3.3 VCM 0.3 Ccmp 5 pF: UGF 234.3 MHz, PM 51.9 deg, GM nan dB, f-3dB 461.0 MHz, peak 1.85 dB
+  VCC 3.3 VCM 0.3 Ccmp 10 pF: UGF 217.9 MHz, PM 45.4 deg, GM nan dB, f-3dB 405.9 MHz, peak 2.81 dB
+  VCC 3.3 VCM 1.0 Ccmp 2 pF: UGF 245.3 MHz, PM 56.7 deg, GM nan dB, f-3dB 504.5 MHz, peak 1.22 dB
+  VCC 3.3 VCM 1.0 Ccmp 5 pF: UGF 234.3 MHz, PM 51.9 deg, GM nan dB, f-3dB 461.0 MHz, peak 1.85 dB
+  VCC 3.3 VCM 1.0 Ccmp 10 pF: UGF 217.8 MHz, PM 45.4 deg, GM nan dB, f-3dB 405.9 MHz, peak 2.82 dB
+  VCC 3.3 VCM 1.7 Ccmp 2 pF: UGF 245.3 MHz, PM 56.7 deg, GM nan dB, f-3dB 504.5 MHz, peak 1.22 dB
+  VCC 3.3 VCM 1.7 Ccmp 5 pF: UGF 234.3 MHz, PM 51.9 deg, GM nan dB, f-3dB 461.0 MHz, peak 1.85 dB
+  VCC 3.3 VCM 1.7 Ccmp 10 pF: UGF 217.8 MHz, PM 45.4 deg, GM nan dB, f-3dB 405.9 MHz, peak 2.82 dB
+  VCC 3.3 VCM 2.2 Ccmp 2 pF: UGF 245.3 MHz, PM 56.7 deg, GM nan dB, f-3dB 504.5 MHz, peak 1.22 dB
+  VCC 3.3 VCM 2.2 Ccmp 5 pF: UGF 234.3 MHz, PM 51.9 deg, GM nan dB, f-3dB 461.0 MHz, peak 1.85 dB
+  VCC 3.3 VCM 2.2 Ccmp 10 pF: UGF 217.8 MHz, PM 45.4 deg, GM nan dB, f-3dB 405.9 MHz, peak 2.82 dB
+  VCC 3.3 VCM 2.75 Ccmp 2 pF: UGF 245.3 MHz, PM 56.7 deg, GM nan dB, f-3dB 504.5 MHz, peak 1.22 dB
+  VCC 3.3 VCM 2.75 Ccmp 5 pF: UGF 234.3 MHz, PM 51.9 deg, GM nan dB, f-3dB 461.0 MHz, peak 1.85 dB
+  VCC 3.3 VCM 2.75 Ccmp 10 pF: UGF 217.8 MHz, PM 45.4 deg, GM nan dB, f-3dB 405.9 MHz, peak 2.82 dB
+wrote results/sim3b_ac.csv (30 rows)
+
+== C: DC transfer (out - bus/2) ==
+  VCC 3.25: max |error| 24.619 mV (bus 0..5.5 V); bus 0.0 V 24.619 mV, bus 0.1 V 0.244 mV, bus 0.36 V 0.196 mV, bus 1.0 V 0.079 mV, bus 5.0 V 0.098 mV, bus 5.5 V 0.089 mV
+  VCC 3.3: max |error| 24.619 mV (bus 0..5.5 V); bus 0.0 V 24.619 mV, bus 0.1 V 0.244 mV, bus 0.36 V 0.196 mV, bus 1.0 V 0.079 mV, bus 5.0 V 0.098 mV, bus 5.5 V 0.09 mV
+wrote results/sim3b_dc.csv (2 rows)
+
+== D: step response, bus 0 -> 5.5 V ==
+  VEE 0.0 VCC 3.25 Ccmp 2 pF tr 30 ns: overshoot 57.36 mV, settle +-5 mV 311.2 ns after edge end, final 2.7503 V, max |Vin+ - Vin-| 2691.9 mV
+  VEE 0.0 VCC 3.25 Ccmp 2 pF tr 50 ns: overshoot 57.47 mV, settle +-5 mV 262.6 ns after edge end, final 2.7503 V, max |Vin+ - Vin-| 2691.9 mV
+  VEE 0.0 VCC 3.25 Ccmp 5 pF tr 30 ns: overshoot 71.47 mV, settle +-5 mV 311.2 ns after edge end, final 2.7503 V, max |Vin+ - Vin-| 2691.9 mV
+  VEE 0.0 VCC 3.25 Ccmp 5 pF tr 50 ns: overshoot 71.74 mV, settle +-5 mV 262.7 ns after edge end, final 2.7503 V, max |Vin+ - Vin-| 2691.9 mV
+  VEE 0.0 VCC 3.25 Ccmp 10 pF tr 30 ns: overshoot 93.76 mV, settle +-5 mV 311.4 ns after edge end, final 2.7503 V, max |Vin+ - Vin-| 2691.9 mV
+  VEE 0.0 VCC 3.25 Ccmp 10 pF tr 50 ns: overshoot 92.05 mV, settle +-5 mV 262.8 ns after edge end, final 2.7503 V, max |Vin+ - Vin-| 2691.9 mV
+  VEE 0.0 VCC 3.3 Ccmp 2 pF tr 30 ns: overshoot 57.35 mV, settle +-5 mV 311.2 ns after edge end, final 2.7503 V, max |Vin+ - Vin-| 2691.9 mV
+  VEE 0.0 VCC 3.3 Ccmp 2 pF tr 50 ns: overshoot 57.47 mV, settle +-5 mV 262.6 ns after edge end, final 2.7503 V, max |Vin+ - Vin-| 2691.9 mV
+  VEE 0.0 VCC 3.3 Ccmp 5 pF tr 30 ns: overshoot 71.7 mV, settle +-5 mV 311.2 ns after edge end, final 2.7503 V, max |Vin+ - Vin-| 2691.9 mV
+  VEE 0.0 VCC 3.3 Ccmp 5 pF tr 50 ns: overshoot 71.86 mV, settle +-5 mV 262.7 ns after edge end, final 2.7503 V, max |Vin+ - Vin-| 2691.9 mV
+  VEE 0.0 VCC 3.3 Ccmp 10 pF tr 30 ns: overshoot 93.49 mV, settle +-5 mV 311.4 ns after edge end, final 2.7503 V, max |Vin+ - Vin-| 2691.9 mV
+  VEE 0.0 VCC 3.3 Ccmp 10 pF tr 50 ns: overshoot 92.23 mV, settle +-5 mV 262.8 ns after edge end, final 2.7503 V, max |Vin+ - Vin-| 2691.9 mV
+  VEE -0.23 VCC 3.25 Ccmp 2 pF tr 30 ns: overshoot 8.79 mV, settle +-5 mV 1.8 ns after edge end, final 2.7501 V, max |Vin+ - Vin-| 20.3 mV
+  VEE -0.23 VCC 3.25 Ccmp 2 pF tr 50 ns: overshoot 5.47 mV, settle +-5 mV 1.3 ns after edge end, final 2.7501 V, max |Vin+ - Vin-| 12.1 mV
+  VEE -0.23 VCC 3.25 Ccmp 5 pF tr 30 ns: overshoot 10.22 mV, settle +-5 mV 2.0 ns after edge end, final 2.7501 V, max |Vin+ - Vin-| 21.8 mV
+  VEE -0.23 VCC 3.25 Ccmp 5 pF tr 50 ns: overshoot 6.37 mV, settle +-5 mV 1.6 ns after edge end, final 2.7501 V, max |Vin+ - Vin-| 13.0 mV
+  VEE -0.23 VCC 3.25 Ccmp 10 pF tr 30 ns: overshoot 12.75 mV, settle +-5 mV 2.2 ns after edge end, final 2.7501 V, max |Vin+ - Vin-| 24.1 mV
+  VEE -0.23 VCC 3.25 Ccmp 10 pF tr 50 ns: overshoot 7.85 mV, settle +-5 mV 1.9 ns after edge end, final 2.7501 V, max |Vin+ - Vin-| 14.5 mV
+  VEE -0.23 VCC 3.3 Ccmp 2 pF tr 30 ns: overshoot 8.79 mV, settle +-5 mV 1.8 ns after edge end, final 2.7501 V, max |Vin+ - Vin-| 20.3 mV
+  VEE -0.23 VCC 3.3 Ccmp 2 pF tr 50 ns: overshoot 5.47 mV, settle +-5 mV 1.3 ns after edge end, final 2.7501 V, max |Vin+ - Vin-| 12.1 mV
+  VEE -0.23 VCC 3.3 Ccmp 5 pF tr 30 ns: overshoot 10.22 mV, settle +-5 mV 2.0 ns after edge end, final 2.7501 V, max |Vin+ - Vin-| 21.8 mV
+  VEE -0.23 VCC 3.3 Ccmp 5 pF tr 50 ns: overshoot 6.37 mV, settle +-5 mV 1.6 ns after edge end, final 2.7501 V, max |Vin+ - Vin-| 13.0 mV
+  VEE -0.23 VCC 3.3 Ccmp 10 pF tr 30 ns: overshoot 12.75 mV, settle +-5 mV 2.2 ns after edge end, final 2.7501 V, max |Vin+ - Vin-| 24.1 mV
+  VEE -0.23 VCC 3.3 Ccmp 10 pF tr 50 ns: overshoot 7.85 mV, settle +-5 mV 1.9 ns after edge end, final 2.7501 V, max |Vin+ - Vin-| 14.5 mV
+wrote results/sim3b_step.csv (24 rows)
+
+== E: ADC kickback (12-bit LSB = 0.806 mV) ==
+  VCM 0.3 R_ADC 100 ts 33.3 ns: sample error 10.53 LSB, comparator-node disturbance 3.29 mV
+  VCM 0.3 R_ADC 100 ts 86.7 ns: sample error 2.11 LSB, comparator-node disturbance 3.29 mV
+  VCM 0.3 R_ADC 100 ts 166.7 ns: sample error 0.19 LSB, comparator-node disturbance 3.29 mV
+  VCM 0.3 R_ADC 500 ts 33.3 ns: sample error 11.34 LSB, comparator-node disturbance 1.64 mV
+  VCM 0.3 R_ADC 500 ts 86.7 ns: sample error 2.27 LSB, comparator-node disturbance 1.64 mV
+  VCM 0.3 R_ADC 500 ts 166.7 ns: sample error 0.2 LSB, comparator-node disturbance 1.64 mV
+  VCM 2.75 R_ADC 100 ts 33.3 ns: sample error -11.82 LSB, comparator-node disturbance 3.7 mV
+  VCM 2.75 R_ADC 100 ts 86.7 ns: sample error -2.37 LSB, comparator-node disturbance 3.7 mV
+  VCM 2.75 R_ADC 100 ts 166.7 ns: sample error -0.21 LSB, comparator-node disturbance 3.7 mV
+  VCM 2.75 R_ADC 500 ts 33.3 ns: sample error -12.73 LSB, comparator-node disturbance 1.85 mV
+  VCM 2.75 R_ADC 500 ts 86.7 ns: sample error -2.55 LSB, comparator-node disturbance 1.85 mV
+  VCM 2.75 R_ADC 500 ts 166.7 ns: sample error -0.23 LSB, comparator-node disturbance 1.85 mV
+wrote results/sim3b_kick.csv (12 rows)
+
+== F: noise at the comparator node ==
+  VCM 1.0: 39.5 uV rms to 50 MHz, 203.5 uV rms to 500 MHz
+  VCM 2.2: 39.5 uV rms to 50 MHz, 203.5 uV rms to 500 MHz
+wrote results/sim3b_noise.csv (2 rows)
+
+== G: output saturation at the low rail (rising edge from bus low level) ==
+  VEE 0.0 V, bus low 0.0 V: output low 24.6 mV, delay at 0.18 V 354.3 ns, at 1.0 V 334.0 ns
+  VEE 0.0 V, bus low 0.02 V: output low 24.6 mV, delay at 0.18 V 353.6 ns, at 1.0 V 333.2 ns
+  VEE 0.0 V, bus low 0.04 V: output low 24.6 mV, delay at 0.18 V 352.0 ns, at 1.0 V 331.5 ns
+  VEE 0.0 V, bus low 0.06 V: output low 30.3 mV, delay at 0.18 V 0.4 ns, at 1.0 V 0.4 ns
+  VEE 0.0 V, bus low 0.1 V: output low 50.2 mV, delay at 0.18 V 0.4 ns, at 1.0 V 0.4 ns
+  VEE 0.0 V, bus low 0.2 V: output low 100.2 mV, delay at 0.18 V 0.4 ns, at 1.0 V 0.4 ns
+  VEE -0.23 V, bus low 0.0 V: output low 0.2 mV, delay at 0.18 V 0.4 ns, at 1.0 V 0.4 ns
+  VEE -0.23 V, bus low 0.02 V: output low 10.2 mV, delay at 0.18 V 0.4 ns, at 1.0 V 0.4 ns
+  VEE -0.23 V, bus low 0.04 V: output low 20.2 mV, delay at 0.18 V 0.4 ns, at 1.0 V 0.4 ns
+  VEE -0.23 V, bus low 0.06 V: output low 30.2 mV, delay at 0.18 V 0.4 ns, at 1.0 V 0.4 ns
+  VEE -0.23 V, bus low 0.1 V: output low 50.2 mV, delay at 0.18 V 0.4 ns, at 1.0 V 0.4 ns
+  VEE -0.23 V, bus low 0.2 V: output low 100.1 mV, delay at 0.18 V 0.4 ns, at 1.0 V 0.4 ns
+wrote results/sim3b_sat.csv (12 rows)
+
+== H: ADC driver RC options (2.5-clock sampling, opposite-end precharge, R_ADC 100 ohm) ==
+  100 ohm / 330 pF (fc 4.82 MHz): PM 51.9 deg, sample error 11.82 LSB @2.5 clk, 2.37 LSB @6.5 clk, comparator node 3.7 mV
+  100 ohm / 1000 pF (fc 1.59 MHz): PM 52.0 deg, sample error 7.44 LSB @2.5 clk, 4.37 LSB @6.5 clk, comparator node 1.24 mV
+  47 ohm / 1000 pF (fc 3.39 MHz): PM 62.3 deg, sample error 5.2 LSB @2.5 clk, 1.67 LSB @6.5 clk, comparator node 2.23 mV
+  47 ohm / 2200 pF (fc 1.54 MHz): PM 62.6 deg, sample error 3.42 LSB @2.5 clk, 2.04 LSB @6.5 clk, comparator node 1.02 mV
+  22 ohm / 2200 pF (fc 3.29 MHz): PM 70.2 deg, sample error 2.42 LSB @2.5 clk, 0.79 LSB @6.5 clk, comparator node 1.63 mV
+wrote results/sim3b_rc.csv (5 rows)
+
+== I: 2 x MAX962 macromodel on the buffer output (VEE -0.23 V, 5 V system) ==
+  loop: UGF 249.1 MHz, PM 58.5 deg (vs lumped 5 pF: 51.9 deg)
+  reference (lumped 5 pF): max |out - node| 20.05 mV
+  R_TH 100 ohm: max |out - node| 18.12 mV; threshold DC shift -2.309 / -2.309 mV, transient 2.027 / 2.01 mV; tr measured 29.75 ns vs true 30.0 ns
+  R_TH 1000 ohm: max |out - node| 18.12 mV; threshold DC shift -23.095 / -23.095 mV, transient 4.385 / 4.273 mV; tr measured 29.9 ns vs true 30.0 ns
+  R_TH 10000 ohm: max |out - node| 18.12 mV; threshold DC shift -230.947 / -230.947 mV, transient 4.841 / 4.706 mV; tr measured 29.89 ns vs true 30.0 ns
+wrote results/sim3b_cmp.csv (3 rows)
