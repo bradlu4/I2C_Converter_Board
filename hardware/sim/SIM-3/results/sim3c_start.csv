@@ -1,0 +1,3 @@
+clamp,vee_max_mv,vee_min_mv,vee_end_mv,out_max_mv,t_vee_ok_ms
+False,1509.92,-231.82,-231.81,610.09,3.043
+True,229.58,-231.82,-231.81,3274.07,3.043

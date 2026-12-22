@@ -1,0 +1,27 @@
+wrote results/sim6_static.csv (2 rows)
+  {'rail': 'VCCA', 'r1': 30100.0, 'r2': 13300.0, 'r3': 23200.0, 'nom_min': 0.991, 'nom_max': 3.648, 'worst_min': 1.117, 'worst_max': 3.58, 'hw_limit_max': 3.691, 'need_min': 1.14, 'need_max': 3.465, 'ok': True, 'step_mv': 0.649}
+  {'rail': 'VCCB', 'r1': 30100.0, 'r2': 7870.0, 'r3': 15800.0, 'nom_min': 1.482, 'nom_max': 5.384, 'worst_min': 1.668, 'worst_max': 5.283, 'hw_limit_max': 5.447, 'need_min': 1.71, 'need_max': 5.25, 'ok': True, 'step_mv': 0.953}
+wrote results/sim6_mismatch.csv (5 rows)
+  {'vcc': 1.2, 'margin_pct': 2.0, 'max_mismatch_pct': 0.879, 'max_mismatch_mv': 10.5, 'tr_err_at_1pct': 2.28, 'tr_err_at_interlock_pct': 21.2}
+  {'vcc': 1.8, 'margin_pct': 1.8, 'max_mismatch_pct': 0.792, 'max_mismatch_mv': 14.3, 'tr_err_at_1pct': 2.28, 'tr_err_at_interlock_pct': 13.5}
+  {'vcc': 2.5, 'margin_pct': 1.7, 'max_mismatch_pct': 0.748, 'max_mismatch_mv': 18.7, 'tr_err_at_1pct': 2.28, 'tr_err_at_interlock_pct': 12.1}
+  {'vcc': 3.3, 'margin_pct': 1.4, 'max_mismatch_pct': 0.617, 'max_mismatch_mv': 20.4, 'tr_err_at_1pct': 2.28, 'tr_err_at_interlock_pct': 12.1}
+  {'vcc': 5.0, 'margin_pct': 0.9, 'max_mismatch_pct': 0.398, 'max_mismatch_mv': 19.9, 'tr_err_at_1pct': 2.28, 'tr_err_at_interlock_pct': 12.1}
+  {'case': 'start_VCCA_1.2', 'v0_v': '', 'vmax_v': 1.19961, 'vmin_v': '', 'vend_v': 1.19961, 'settle_ms': 4.321}
+  {'case': 'start_VCCA_3.3', 'v0_v': '', 'vmax_v': 3.2996, 'vmin_v': '', 'vend_v': 3.2996, 'settle_ms': 3.301}
+  {'case': 'up_VCCA', 'v0_v': '', 'vmax_v': 3.2996, 'vmin_v': '', 'vend_v': 3.2996, 'settle_ms': 3.136}
+  {'case': 'down_VCCA_4700', 'v0_v': '', 'vmax_v': '', 'vmin_v': 1.16676, 'vend_v': 1.19961, 'settle_ms': 9.499}
+  {'case': 'down_VCCA_47000', 'v0_v': '', 'vmax_v': '', 'vmin_v': 1.19289, 'vend_v': 1.19962, 'settle_ms': 52.863}
+  {'case': 'load_VCCA_1.2', 'v0_v': 1.19961, 'vmax_v': 1.20105, 'vmin_v': 1.19454, 'vend_v': '', 'settle_ms': ''}
+  {'case': 'load_VCCA_3.3', 'v0_v': 3.2996, 'vmax_v': 3.30052, 'vmin_v': 3.29635, 'vend_v': '', 'settle_ms': ''}
+  {'case': 'start_VCCB_1.8', 'v0_v': '', 'vmax_v': 1.79942, 'vmin_v': '', 'vend_v': 1.79942, 'settle_ms': 4.464}
+  {'case': 'start_VCCB_5.0', 'v0_v': '', 'vmax_v': 4.9994, 'vmin_v': '', 'vend_v': 4.9994, 'settle_ms': 3.436}
+  {'case': 'up_VCCB', 'v0_v': '', 'vmax_v': 4.9994, 'vmin_v': '', 'vend_v': 4.9994, 'settle_ms': 2.139}
+  {'case': 'down_VCCB_4700', 'v0_v': '', 'vmax_v': '', 'vmin_v': 1.75709, 'vend_v': 1.79942, 'settle_ms': 9.429}
+  {'case': 'down_VCCB_47000', 'v0_v': '', 'vmax_v': '', 'vmin_v': 1.78956, 'vend_v': 1.79942, 'settle_ms': 48.537}
+  {'case': 'load_VCCB_1.8', 'v0_v': 1.79942, 'vmax_v': 1.80112, 'vmin_v': 1.79423, 'vend_v': '', 'settle_ms': ''}
+  {'case': 'load_VCCB_5.0', 'v0_v': 4.9994, 'vmax_v': 5.00045, 'vmin_v': 4.99609, 'vend_v': '', 'settle_ms': ''}
+  {'case': 'sink_4700', 'v0_v': '', 'vmax_v': '', 'vmin_v': '', 'vend_v': 1.19961, 'settle_ms': ''}
+  {'case': 'sink_47000', 'v0_v': '', 'vmax_v': '', 'vmin_v': '', 'vend_v': 1.19962, 'settle_ms': ''}
+  {'case': 'sink_1e+09', 'v0_v': '', 'vmax_v': '', 'vmin_v': '', 'vend_v': 1.19933, 'settle_ms': ''}
+wrote results/sim6_dynamic.csv (17 rows)

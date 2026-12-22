@@ -1,0 +1,7 @@
+option,ugf_khz,pm_deg,err_400khz_max_mv,err_400khz_min_mv,err_slow_max_mv,err_slow_min_mv
+direct 10 nF,759.9,5.2,1.014,-1.168,1.166,-1.168
+Rs 10 ohm + 10 nF (Rs outside loop),776.5,30.3,0.662,-1.35,0.748,-1.35
+Rs 10 ohm + 1 uF (Rs outside loop),344.0,86.2,-0.001,-0.32,-0.001,-0.601
+Rs 2.2 ohm + 2.2 uF (Rs outside loop),85.2,68.9,-0.001,-0.077,0.003,-0.137
+Rs 2.2 ohm + 4.7 uF (Rs outside loop),80.9,79.1,-0.001,-0.071,-0.001,-0.133
+"dual feedback 2.2 ohm / 4.7 uF, 10k / 2.2 nF",79.3,83.9,0.006,-0.056,0.101,-0.103
