@@ -1,0 +1,29 @@
+== A: needed % vs tracking error ==
+   {'vcc': 1.2, 'tier_pct': 10.0, 'need_e0_pct': 9.36, 'need_e03_pct': 10.07, 'need_e10_pct': 11.76, 'emax_pct': 0.272, 'emax_mv': 3.3, 'emax_tier_plus1_pct': 0.689, 'emax_tier_plus1_mv': 8.3}
+   {'vcc': 1.8, 'tier_pct': 8.0, 'need_e0_pct': 7.25, 'need_e03_pct': 7.95, 'need_e10_pct': 9.61, 'emax_pct': 0.323, 'emax_mv': 5.8, 'emax_tier_plus1_pct': 0.746, 'emax_tier_plus1_mv': 13.4}
+   {'vcc': 2.5, 'tier_pct': 7.0, 'need_e0_pct': 6.09, 'need_e03_pct': 6.79, 'need_e10_pct': 8.44, 'emax_pct': 0.39, 'emax_mv': 9.8, 'emax_tier_plus1_pct': 0.818, 'emax_tier_plus1_mv': 20.4}
+   {'vcc': 3.3, 'tier_pct': 6.0, 'need_e0_pct': 5.3, 'need_e03_pct': 5.99, 'need_e10_pct': 7.64, 'emax_pct': 0.303, 'emax_mv': 10.0, 'emax_tier_plus1_pct': 0.733, 'emax_tier_plus1_mv': 24.2}
+   {'vcc': 5.0, 'tier_pct': 5.0, 'need_e0_pct': 4.57, 'need_e03_pct': 5.26, 'need_e10_pct': 6.89, 'emax_pct': 0.184, 'emax_mv': 9.2, 'emax_tier_plus1_pct': 0.621, 'emax_tier_plus1_mv': 31.1}
+wrote results/sim8_track.csv (5 rows)
+== B: tracking error budget ==
+   {'vcc': 1.2, 'trim_mv': 1.94, 'divider_tol_mv': 2.4, 'drift25_mv': 2.1, 'drift10_mv': 0.84, 'load_mv': 5.2, 'uncal_mv': 11.6, 'cal_mv': 8.0, 'cal_filtered_mv': 3.3}
+   {'vcc': 1.8, 'trim_mv': 2.09, 'divider_tol_mv': 3.6, 'drift25_mv': 3.15, 'drift10_mv': 1.26, 'load_mv': 5.2, 'uncal_mv': 14.0, 'cal_mv': 8.5, 'cal_filtered_mv': 3.8}
+   {'vcc': 2.5, 'trim_mv': 2.09, 'divider_tol_mv': 5.0, 'drift25_mv': 4.37, 'drift10_mv': 1.75, 'load_mv': 5.2, 'uncal_mv': 16.7, 'cal_mv': 9.0, 'cal_filtered_mv': 4.3}
+   {'vcc': 3.3, 'trim_mv': 2.09, 'divider_tol_mv': 6.6, 'drift25_mv': 5.77, 'drift10_mv': 2.31, 'load_mv': 5.2, 'uncal_mv': 19.7, 'cal_mv': 9.6, 'cal_filtered_mv': 4.9}
+   {'vcc': 5.0, 'trim_mv': 2.09, 'divider_tol_mv': 10.0, 'drift25_mv': 8.75, 'drift10_mv': 3.5, 'load_mv': 5.2, 'uncal_mv': 26.0, 'cal_mv': 10.8, 'cal_filtered_mv': 6.1}
+wrote results/sim8_track_budget.csv (5 rows)
+== C: level budget ==
+   {'v_bus': 0.4, 'uncal_mv': 25.7, 'cal_stream_mv': 13.3, 'cal_trigger_mv': 32.3, 'proposal_stream_mv': 16.0}
+   {'v_bus': 1.2, 'uncal_mv': 34.5, 'cal_stream_mv': 14.9, 'cal_trigger_mv': 33.9, 'proposal_stream_mv': 18.0}
+   {'v_bus': 1.8, 'uncal_mv': 41.1, 'cal_stream_mv': 16.1, 'cal_trigger_mv': 35.1, 'proposal_stream_mv': 19.5}
+   {'v_bus': 2.5, 'uncal_mv': 48.8, 'cal_stream_mv': 17.5, 'cal_trigger_mv': 36.5, 'proposal_stream_mv': 21.2}
+   {'v_bus': 3.3, 'uncal_mv': 57.6, 'cal_stream_mv': 19.1, 'cal_trigger_mv': 38.1, 'proposal_stream_mv': 23.2}
+   {'v_bus': 5.0, 'uncal_mv': 76.3, 'cal_stream_mv': 22.5, 'cal_trigger_mv': 41.5, 'proposal_stream_mv': 27.5}
+wrote results/sim8_level_budget.csv (6 rows)
+== D: thresholds from VIO_x ==
+   {'vcc': 1.2, 'tier_pct': 10.0, 'need_buf0.0_pct': 9.36, 'need_buf0.22_pct': 9.57, 'need_buf0.5_pct': 9.84}
+   {'vcc': 1.8, 'tier_pct': 8.0, 'need_buf0.0_pct': 7.25, 'need_buf0.22_pct': 7.39, 'need_buf0.5_pct': 7.56}
+   {'vcc': 2.5, 'tier_pct': 7.0, 'need_buf0.0_pct': 6.09, 'need_buf0.22_pct': 6.19, 'need_buf0.5_pct': 6.32}
+   {'vcc': 3.3, 'tier_pct': 6.0, 'need_buf0.0_pct': 5.3, 'need_buf0.22_pct': 5.37, 'need_buf0.5_pct': 5.48}
+   {'vcc': 5.0, 'tier_pct': 5.0, 'need_buf0.0_pct': 4.57, 'need_buf0.22_pct': 4.62, 'need_buf0.5_pct': 4.69}
+wrote results/sim8_track_vio.csv (5 rows)
