@@ -1,0 +1,2514 @@
+(kicad_sch (version 20250610) (generator "eeschema") (generator_version "10.0") (uuid "71568ded-27f6-5a2d-bb8f-b81610e9f740") (paper "A3") (title_block (title "6a 電源輸入與合併") (date "2026-12-22") (rev "A-draft") (comment 1 "I2C Converter Board"))
+(lib_symbols
+(symbol "Connector:Barrel_Jack_Switch"
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 5.334 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Barrel_Jack_Switch"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 1.27 -1.016 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1.27 -1.016 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DC Barrel Jack with an internal switch"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "DC power barrel jack connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "BarrelJack*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Barrel_Jack_Switch_0_1"
+			(rectangle
+				(start -5.08 3.81)
+				(end 5.08 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 -2.54)
+					(xy -2.54 -2.54)
+					(xy -1.27 -1.27)
+					(xy 0 -2.54)
+					(xy 2.54 -2.54)
+					(xy 5.08 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -3.302 1.905)
+				(mid -3.9343 2.54)
+				(end -3.302 3.175)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -3.302 1.905)
+				(mid -3.9343 2.54)
+				(end -3.302 3.175)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -2.286)
+					(xy 1.905 -1.651)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.683 3.175)
+				(end -3.302 1.905)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 2.54)
+					(xy 3.81 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 0)
+					(xy 1.27 0)
+					(xy 1.27 -2.286)
+					(xy 0.635 -1.651)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Barrel_Jack_Switch_1_1"
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "power:GND"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "GND_0_1"
+			(polyline
+				(pts
+					(xy 0 0)
+					(xy 0 -1.27)
+					(xy 1.27 -1.27)
+					(xy 0 -2.54)
+					(xy -1.27 -1.27)
+					(xy 0 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0)
+					(xy 0 1.27)
+					(xy -1.016 1.905)
+					(xy 0 2.54)
+					(xy 1.016 1.905)
+					(xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Diode:SMAJ13CA"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SMAJ13CA"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "400W bidirectional Transient Voltage Suppressor, 13.0Vr, SMA(DO-214AC)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "bidirectional diode TVS voltage suppressor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "D*SMA*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SMAJ13CA_0_1"
+			(polyline
+				(pts
+					(xy -2.54 -1.27)
+					(xy 0 0)
+					(xy -2.54 1.27)
+					(xy -2.54 -1.27)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 1.27)
+					(xy 0 1.27)
+					(xy 0 -1.27)
+					(xy -0.508 -1.27)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0)
+					(xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27)
+					(xy 2.54 -1.27)
+					(xy 0 0)
+					(xy 2.54 1.27)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SMAJ13CA_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "A1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762)
+					(xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762)
+					(xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "I2C_Board:TPS259470A"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 0 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS259470A"
+			(at 0 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "I2C_Board:Texas_RPW0010A_VQFN-HR-10_2x2mm"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps25947.pdf"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "eFuse 2.7-23 V, reverse polarity and reverse current blocking, OVLO, AUXOFF, auto-retry"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TPS259470A_0_1"
+			(rectangle
+				(start -17.78 15.24)
+				(end 17.78 -10.16)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TPS259470A_1_1"
+			(pin power_in line
+				(at -22.86 10.16 0)
+				(length 5.08)
+				(name "IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -22.86 2.54 0)
+				(length 5.08)
+				(name "EN/UVLO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -22.86 -5.08 0)
+				(length 5.08)
+				(name "OVLO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 22.86 10.16 180)
+				(length 5.08)
+				(name "OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at 22.86 2.54 180)
+				(length 5.08)
+				(name "AUXOFF"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at 22.86 -5.08 180)
+				(length 5.08)
+				(name "~{FLT}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -10.16 -15.24 90)
+				(length 5.08)
+				(name "ITIMER"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -3.81 -15.24 90)
+				(length 5.08)
+				(name "DVDT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -15.24 90)
+				(length 5.08)
+				(name "ILM"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 10.16 -15.24 90)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+(symbol "power:+3V3"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "+3V3_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27)
+					(xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54)
+					(xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0)
+					(xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+3V3_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C_Polarized"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Polarized"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "CP_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_Polarized_0_1"
+			(rectangle
+				(start -2.286 0.508)
+				(end 2.286 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 2.286)
+					(xy -0.762 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 2.794)
+					(xy -1.27 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.286 -0.508)
+				(end -2.286 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "C_Polarized_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Mechanical:MountingHole_Pad"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 0 4.445 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*Pad*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MountingHole_Pad_0_1"
+			(circle
+				(center 0 1.27)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "MountingHole_Pad_1_1"
+			(pin input line
+				(at 0 -2.54 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
+(wire (pts (xy 43.18 71.12) (xy 45.72 71.12)) (stroke (width 0) (type default)) (uuid "3c478dbf-1883-5a0c-8a86-3396f70b0e8a"))
+(wire (pts (xy 45.72 71.12) (xy 45.72 73.66)) (stroke (width 0) (type default)) (uuid "403f8a76-910d-527a-afdd-1f4b2dcde300"))
+(wire (pts (xy 43.18 66.04) (xy 180.34 66.04)) (stroke (width 0) (type default)) (uuid "bb8041d6-8715-5fb3-bb00-95a89f369c5c"))
+(wire (pts (xy 53.34 60.96) (xy 53.34 66.04)) (stroke (width 0) (type default)) (uuid "8300eece-7620-5539-9090-6883d0b15983"))
+(wire (pts (xy 114.3 73.66) (xy 114.3 76.2)) (stroke (width 0) (type default)) (uuid "2d805df8-1147-5e00-9c86-f5c5857b4fc1"))
+(wire (pts (xy 114.3 76.2) (xy 132.08 76.2)) (stroke (width 0) (type default)) (uuid "9b06c046-b67a-51e6-ba1a-01442b53d58f"))
+(wire (pts (xy 154.94 73.66) (xy 180.34 73.66)) (stroke (width 0) (type default)) (uuid "10de9057-b413-5bee-97a4-0f9977ce4532"))
+(wire (pts (xy 154.94 81.28) (xy 180.34 81.28)) (stroke (width 0) (type default)) (uuid "443b3814-2990-5f0c-8226-17c419a0da4a"))
+(wire (pts (xy 213.36 91.44) (xy 218.44 91.44)) (stroke (width 0) (type default)) (uuid "8de2e118-d172-50a9-8932-21f3885bc092"))
+(wire (pts (xy 226.06 73.66) (xy 236.22 73.66)) (stroke (width 0) (type default)) (uuid "36124815-5154-5ee9-be2d-e05cc36e7b60"))
+(wire (pts (xy 226.06 81.28) (xy 236.22 81.28)) (stroke (width 0) (type default)) (uuid "0b461b34-edc4-505a-a339-4fd8e2093d93"))
+(wire (pts (xy 35.56 172.72) (xy 180.34 172.72)) (stroke (width 0) (type default)) (uuid "23f01a5a-b34b-5876-b75e-e61ba28de2dc"))
+(wire (pts (xy 114.3 180.34) (xy 180.34 180.34)) (stroke (width 0) (type default)) (uuid "3ef656d2-36b0-5b90-baed-927f67f56c6f"))
+(wire (pts (xy 213.36 198.12) (xy 218.44 198.12)) (stroke (width 0) (type default)) (uuid "5c0840e5-477e-50f9-97f6-80e9349427d1"))
+(wire (pts (xy 180.34 187.96) (xy 172.72 187.96)) (stroke (width 0) (type default)) (uuid "9351f911-97a9-5a0b-a0fb-9775de9af06c"))
+(wire (pts (xy 172.72 187.96) (xy 172.72 203.2)) (stroke (width 0) (type default)) (uuid "b96fd36a-13ee-5525-8bb9-a7367b7f4a6a"))
+(wire (pts (xy 172.72 203.2) (xy 152.4 203.2)) (stroke (width 0) (type default)) (uuid "0abe9679-22a4-5b4a-9a10-0f12f62cd3e2"))
+(wire (pts (xy 124.46 203.2) (xy 144.78 203.2)) (stroke (width 0) (type default)) (uuid "85c32a92-0567-50da-996e-580e358bfd32"))
+(wire (pts (xy 114.3 203.2) (xy 124.46 203.2)) (stroke (width 0) (type default)) (uuid "f2960c96-2faa-5639-b069-1c60b30f8918"))
+(wire (pts (xy 226.06 180.34) (xy 236.22 180.34)) (stroke (width 0) (type default)) (uuid "2c199ac8-bce9-504e-b997-4aec14b22e3a"))
+(wire (pts (xy 226.06 187.96) (xy 236.22 187.96)) (stroke (width 0) (type default)) (uuid "b8359874-584d-5a24-a15b-11b1968f17ac"))
+(wire (pts (xy 226.06 66.04) (xy 381 66.04)) (stroke (width 0) (type default)) (uuid "81f5f9cb-84fb-5a21-80c0-8883eb433df6"))
+(wire (pts (xy 226.06 172.72) (xy 279.4 172.72)) (stroke (width 0) (type default)) (uuid "5deeff91-f717-5e12-a262-646db2539213"))
+(wire (pts (xy 279.4 172.72) (xy 279.4 66.04)) (stroke (width 0) (type default)) (uuid "acfdd601-dc01-584f-be02-98f0429fd3c6"))
+(junction (at 45.72 71.12) (diameter 0) (color 0 0 0 0) (uuid "021f1e7c-2246-5734-99b7-373142c7e21c"))
+(junction (at 45.72 172.72) (diameter 0) (color 0 0 0 0) (uuid "66399cc8-58f9-595f-9831-ae1842ac5126"))
+(junction (at 53.34 66.04) (diameter 0) (color 0 0 0 0) (uuid "a13f14e1-95ae-5512-8893-f2daecb42f12"))
+(junction (at 60.96 66.04) (diameter 0) (color 0 0 0 0) (uuid "977c693b-bf53-5732-8f2f-8c85ee746209"))
+(junction (at 63.5 172.72) (diameter 0) (color 0 0 0 0) (uuid "af4d36dd-00a0-5034-99f2-91d8e34d8a3a"))
+(junction (at 71.12 66.04) (diameter 0) (color 0 0 0 0) (uuid "7940c598-4a40-5e4d-9029-afc7a79a2f34"))
+(junction (at 83.82 172.72) (diameter 0) (color 0 0 0 0) (uuid "72e23355-b861-5904-bcd7-f23da5e26ad2"))
+(junction (at 93.98 66.04) (diameter 0) (color 0 0 0 0) (uuid "d632a4bc-ed57-58d7-8687-7b06fce8d386"))
+(junction (at 114.3 66.04) (diameter 0) (color 0 0 0 0) (uuid "549beec2-c4b0-5c37-a156-0297552b9c4e"))
+(junction (at 114.3 76.2) (diameter 0) (color 0 0 0 0) (uuid "384863d1-8de4-50af-b879-5ece08a769da"))
+(junction (at 114.3 172.72) (diameter 0) (color 0 0 0 0) (uuid "020a2d0b-d5f1-5ac3-aa4a-9920b685a220"))
+(junction (at 114.3 180.34) (diameter 0) (color 0 0 0 0) (uuid "3e557a6c-3f54-562e-96eb-c3e2c0702eed"))
+(junction (at 124.46 203.2) (diameter 0) (color 0 0 0 0) (uuid "7d3d4aff-f5fc-5deb-bd50-46f26ffa789e"))
+(junction (at 142.24 66.04) (diameter 0) (color 0 0 0 0) (uuid "ed9fae79-4043-517b-9a7e-0def99358356"))
+(junction (at 154.94 66.04) (diameter 0) (color 0 0 0 0) (uuid "9c49f3fa-d784-5f69-85c1-d46a0490e22b"))
+(junction (at 154.94 73.66) (diameter 0) (color 0 0 0 0) (uuid "d77b8759-370f-58ca-aca9-094f0f7bafac"))
+(junction (at 154.94 81.28) (diameter 0) (color 0 0 0 0) (uuid "c2dcd80c-d7f5-55d6-8a9b-354c265ee7d6"))
+(junction (at 157.48 203.2) (diameter 0) (color 0 0 0 0) (uuid "ab1ec5a0-2bd7-5ea8-9375-f920c69ab572"))
+(junction (at 279.4 66.04) (diameter 0) (color 0 0 0 0) (uuid "33bbf09d-32fa-5b2a-8a56-96a5a7cdf1fb"))
+(junction (at 299.72 66.04) (diameter 0) (color 0 0 0 0) (uuid "689ac337-8072-5565-a3d4-5dcbf19f2578"))
+(junction (at 325.12 66.04) (diameter 0) (color 0 0 0 0) (uuid "786bc2c4-46b5-5661-b366-8c1230380a24"))
+(junction (at 337.82 66.04) (diameter 0) (color 0 0 0 0) (uuid "450c9403-2ab6-5d85-9875-a51b89a9477e"))
+(junction (at 347.98 66.04) (diameter 0) (color 0 0 0 0) (uuid "47f1349c-44c4-5cb4-8760-5ff3928969a9"))
+(junction (at 370.84 66.04) (diameter 0) (color 0 0 0 0) (uuid "6b7f41fe-492a-5acd-b068-a3c78d428e01"))
+(text "DC jack 通道（優先）" (exclude_from_sim no) (at 20.32 25.4 0) (effects (font (size 2.5 2.5) (bold yes)) (justify left top)) (uuid "5e49e8ad-db4b-575a-b795-9c446428fcd1"))
+(symbol (lib_id "Connector:Barrel_Jack_Switch") (at 35.56 68.58 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6c895a8c-6a29-53f7-bb31-19e874e7ea4b")
+(property "Reference" "J101" (at 35.56 60.198 0) (effects (font (size 1.27 1.27))))
+(property "Value" "5.5x2.1mm 中心正極" (at 35.56 62.484 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_BarrelJack:BarrelJack_Wuerth_6941xx301002" (at 35.56 68.58 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 35.56 68.58 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Manufacturer" "Wuerth Elektronik" (at 35.56 68.58 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "MPN" "694106301002" (at 35.56 68.58 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Note" "中心針 2.0 mm，配 5.5x2.1 mm 插頭；30 V／5 A；第 3 腳只供插入偵測" (at 35.56 68.58 0) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "53ac9390-5e22-561d-87b9-bdc1938e98b7"))
+(pin "2" (uuid "e3d885d6-2fa0-5ded-b416-3a6bccf9eb2f"))
+(pin "3" (uuid "0189acce-7425-5821-8b90-5b074792611a"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "J101") (unit 1)))))
+(symbol (lib_id "power:GND") (at 45.72 73.66 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "edcf930a-2a2b-5bfc-aca8-51ac6b5e7e90")
+(property "Reference" "#PWR201" (at 45.72 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 45.72 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 45.72 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 45.72 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "eccecb55-9899-581d-b544-4b23ca02e746"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR201") (unit 1)))))
+(symbol (lib_id "power:PWR_FLAG") (at 45.72 71.12 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "4e4d5a91-074e-552e-8afa-b5fcc5515dcd")
+(property "Reference" "#FLG201" (at 45.72 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "PWR_FLAG" (at 45.72 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 45.72 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 45.72 71.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "bf310832-ff1d-5ec3-9640-2b4ad81cc352"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#FLG201") (unit 1)))))
+(no_connect (at 43.18 68.58) (uuid "1149a782-65b2-5329-8f1b-6e9bcd89b433"))
+(global_label "DCIN" (shape passive) (at 53.34 60.96 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ffe95f2e-ee2b-5ba2-a43d-7646aadf763e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 53.34 60.96 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(symbol (lib_id "power:PWR_FLAG") (at 60.96 66.04 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "01f853cd-5126-5bdb-a88f-31aedf463fe2")
+(property "Reference" "#FLG202" (at 60.96 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "PWR_FLAG" (at 60.96 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 60.96 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 60.96 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "cbf7d05e-9dc0-5934-ab1e-44ffc621a0f6"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#FLG202") (unit 1)))))
+(symbol (lib_id "Diode:SMAJ13CA") (at 71.12 69.85 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "42083106-8cbb-5051-b7ac-3db44913207e")
+(property "Reference" "D101" (at 73.66 68.58 90) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Value" "SMAJ13CA" (at 73.66 71.12 90) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Footprint" "Diode_SMD:D_SMA" (at 71.12 69.85 90) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet" (at 71.12 69.85 90) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(property "MPN" "SMAJ13CA" (at 71.12 69.85 90) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(property "LCSC" "C501890" (at 71.12 69.85 90) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Note" "必須雙向" (at 71.12 69.85 90) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(pin "1" (uuid "9e4fd892-0d07-542d-acec-c48a11132abb"))
+(pin "2" (uuid "989b8df5-4638-5583-a0ae-38b1d591e344"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "D101") (unit 1)))))
+(symbol (lib_id "power:GND") (at 71.12 73.66 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "3254996f-d3ef-54d3-8fbf-77d3a6b6edc3")
+(property "Reference" "#PWR202" (at 71.12 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 71.12 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 71.12 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 71.12 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "4871b3d6-a6b8-58de-849e-cea7a1529075"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR202") (unit 1)))))
+(symbol (lib_id "Device:C") (at 93.98 69.85 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e202a954-8e1a-51fb-8c90-4445b5ce9e75")
+(property "Reference" "C101" (at 96.52 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "4.7uF/50V" (at 96.52 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 93.98 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 93.98 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Dielectric" "X7R" (at 93.98 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Note" "偏壓後有效值約 2.2uF（規格 5.4）" (at 93.98 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "CL31B475KBHNNNE" (at 93.98 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C51205" (at 93.98 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Voltage" "50V" (at 93.98 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "6535fe2a-a43a-5332-b35a-e3ddbba2f1fd"))
+(pin "2" (uuid "80548edb-b95a-55ef-b81c-57be4d4e81ad"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "C101") (unit 1)))))
+(symbol (lib_id "power:GND") (at 93.98 73.66 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "f42d29a3-e601-5694-8eb9-580a9d87d1d8")
+(property "Reference" "#PWR203" (at 93.98 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 93.98 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 93.98 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 93.98 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "1c8e3d5c-8173-5b64-bbbd-4b119ef92451"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR203") (unit 1)))))
+(symbol (lib_id "Device:R") (at 114.3 69.85 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c461cb89-4444-5c35-9ce1-48e7b03d2feb")
+(property "Reference" "R101" (at 116.84 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "0.68R" (at 116.84 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 114.3 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 114.3 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Tolerance" "1%" (at 114.3 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Note" "耐脈衝型；反接阻尼，不串在電源路徑；脈衝能力待向原廠確認" (at 114.3 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "HoLRT2512-2W-680mR-1%" (at 114.3 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C5127855" (at 114.3 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "16b7a179-94c2-5dbe-8dca-a1b1045a6a6d"))
+(pin "2" (uuid "6d7502a0-5c5d-5794-a43d-76a2e50af507"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "R101") (unit 1)))))
+(symbol (lib_id "Device:C") (at 114.3 80.01 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "57bb3857-1359-564d-ba56-4304e9f998f0")
+(property "Reference" "C102" (at 116.84 78.74 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "22uF/25V" (at 116.84 81.28 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Capacitor_SMD:C_1210_3225Metric" (at 114.3 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 114.3 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Dielectric" "X7R" (at 114.3 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Note" "無極性陶瓷；兩顆合計偏壓後有效值約 22uF（待核對偏壓曲線）" (at 114.3 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "CC1210KKX7R8BB226" (at 114.3 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C5341638" (at 114.3 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Voltage" "25V" (at 114.3 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "c8bf68eb-111b-50de-b1bb-c2424af87e51"))
+(pin "2" (uuid "ee01d869-f7ad-5890-a0b1-fef1cd65502c"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "C102") (unit 1)))))
+(symbol (lib_id "power:GND") (at 114.3 83.82 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "3f994cfe-381f-52a1-818c-6ca482527d56")
+(property "Reference" "#PWR204" (at 114.3 83.82 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 114.3 83.82 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 114.3 83.82 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 114.3 83.82 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "9b98dd7e-91ae-57d6-8b6f-f1a845c8fbcb"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR204") (unit 1)))))
+(symbol (lib_id "Device:C") (at 132.08 80.01 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "941c2074-f414-56bf-98f1-66aaaed7ff32")
+(property "Reference" "C103" (at 134.62 78.74 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "22uF/25V" (at 134.62 81.28 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Capacitor_SMD:C_1210_3225Metric" (at 132.08 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 132.08 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Dielectric" "X7R" (at 132.08 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Note" "無極性陶瓷；兩顆合計偏壓後有效值約 22uF（待核對偏壓曲線）" (at 132.08 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "CC1210KKX7R8BB226" (at 132.08 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C5341638" (at 132.08 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Voltage" "25V" (at 132.08 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "909735f7-56a7-5399-b801-8e4f832c45a1"))
+(pin "2" (uuid "47dc441e-8749-5beb-a353-10aa75fd9225"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "C103") (unit 1)))))
+(symbol (lib_id "power:GND") (at 132.08 83.82 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "ce457aa0-ba33-542d-b83e-fdc139427cf7")
+(property "Reference" "#PWR205" (at 132.08 83.82 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 132.08 83.82 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 132.08 83.82 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 132.08 83.82 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "751d8d63-157d-5c1d-a23a-a9a2a6bcf5fd"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR205") (unit 1)))))
+(symbol (lib_id "Device:R") (at 154.94 69.85 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4e8d67e3-c132-5f95-a36d-92366d0712c7")
+(property "Reference" "R102" (at 157.48 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "475k" (at 157.48 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 154.94 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 154.94 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Tolerance" "1%" (at 154.94 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "0402WGF4753TCE" (at 154.94 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C25791" (at 154.94 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "61f611ab-4c13-5d58-a6ee-48b078b4b003"))
+(pin "2" (uuid "fd23caa0-5e4e-5b6a-a89c-876352c73095"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "R102") (unit 1)))))
+(symbol (lib_id "Device:R") (at 154.94 77.47 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b8a62967-1f9f-5f78-9adb-9809db300c47")
+(property "Reference" "R103" (at 157.48 76.2 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "115k" (at 157.48 78.74 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 154.94 77.47 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 154.94 77.47 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Tolerance" "1%" (at 154.94 77.47 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "0402WGF1153TCE" (at 154.94 77.47 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C25747" (at 154.94 77.47 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "66d2579a-8052-579b-9e2b-538d3eb47910"))
+(pin "2" (uuid "b2864a78-d0f9-5487-987b-a4037b77a421"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "R103") (unit 1)))))
+(symbol (lib_id "Device:R") (at 154.94 85.09 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1e7d3276-b908-5060-9fcf-9ee5e541940a")
+(property "Reference" "R104" (at 157.48 83.82 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "52.3k" (at 157.48 86.36 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 154.94 85.09 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 154.94 85.09 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Tolerance" "1%" (at 154.94 85.09 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "0402WGF5232TCE" (at 154.94 85.09 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C26982" (at 154.94 85.09 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "5cf43d43-b6d4-53dd-9211-9d42199bf976"))
+(pin "2" (uuid "24c1b742-768d-5b71-8ed6-beb9729aed34"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "R104") (unit 1)))))
+(symbol (lib_id "power:GND") (at 154.94 88.9 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "2d2bb12a-b942-5e48-9b22-91523eab6f6f")
+(property "Reference" "#PWR206" (at 154.94 88.9 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 154.94 88.9 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 154.94 88.9 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 154.94 88.9 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "ee660ac8-c382-50b5-b998-bb6e05cf9d5f"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR206") (unit 1)))))
+(symbol (lib_id "Connector:TestPoint") (at 142.24 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fbb9f885-6546-5cd9-9921-c7c9ca7d552a")
+(property "Reference" "TP102" (at 143.764 61.468 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "DCIN" (at 143.764 63.5 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 142.24 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 142.24 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Note" "測試點" (at 142.24 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "179b1648-09a3-55df-972a-66d7a94d7f8f"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "TP102") (unit 1)))))
+(symbol (lib_id "I2C_Board:TPS259470A") (at 203.2 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9c145267-c7a3-5941-8fb6-f0049feb4ee6")
+(property "Reference" "U101" (at 203.2 56.896 0) (effects (font (size 1.27 1.27))))
+(property "Value" "TPS259470A" (at 203.2 59.182 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "I2C_Board:Texas_RPW0010A_VQFN-HR-10_2x2mm" (at 203.2 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps25947.pdf" (at 203.2 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "MPN" "TPS259470ARPWR" (at 203.2 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C3662799" (at 203.2 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "5" (uuid "170202c2-3ffc-589f-8ce6-7c2a2f560eb2"))
+(pin "1" (uuid "89d64fb3-f8fb-5254-a4ec-73a94512540c"))
+(pin "2" (uuid "2aaeb956-8950-5928-be11-db5e60543a32"))
+(pin "6" (uuid "6a38ab39-1409-5ba5-b86d-d4403d5cca2b"))
+(pin "3" (uuid "fb71a338-92a5-56fd-8461-b462848ca2e8"))
+(pin "4" (uuid "1fa57bbf-91af-53a1-bd15-c7fc5c2314a2"))
+(pin "10" (uuid "789e4677-061e-5f3d-9ffb-9988e043eb10"))
+(pin "7" (uuid "b0e38299-de12-59ca-b793-5ec2d49a57f8"))
+(pin "9" (uuid "25287baa-5870-5074-b666-822e2fad3922"))
+(pin "8" (uuid "1f3c7525-46ee-5afc-9bc4-d03326d39ef1"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "U101") (unit 1)))))
+(no_connect (at 193.04 91.44) (uuid "4355a1ba-c5e6-5d5c-844e-e5b2fef07c8e"))
+(symbol (lib_id "Device:C") (at 199.39 95.25 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "235d94ba-a5ca-53ab-83d0-9ef5f24b8bf6")
+(property "Reference" "C104" (at 196.85 93.98 0) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Value" "3.3nF/50V" (at 196.85 96.52 0) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 199.39 95.25 0) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Datasheet" "" (at 199.39 95.25 0) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Dielectric" "X7R" (at 199.39 95.25 0) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(property "MPN" "CL05B332KB5NNNC" (at 199.39 95.25 0) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(property "LCSC" "C26404" (at 199.39 95.25 0) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Voltage" "50V" (at 199.39 95.25 0) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(pin "1" (uuid "f5f35bd0-80fe-5190-9c3c-da38bc9e8947"))
+(pin "2" (uuid "42a59a74-a383-5702-9160-d3e96123d9fb"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "C104") (unit 1)))))
+(symbol (lib_id "power:GND") (at 199.39 99.06 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "ca905930-053c-5e12-b489-54cf370408b0")
+(property "Reference" "#PWR207" (at 199.39 99.06 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 199.39 99.06 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 199.39 99.06 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 199.39 99.06 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "ce26b2cd-a248-5a1f-8467-554e3611e0ba"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR207") (unit 1)))))
+(symbol (lib_id "Device:R") (at 205.74 95.25 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1db022b7-1688-5174-a8a2-5480eaa649b1")
+(property "Reference" "R105" (at 208.28 93.98 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "3.32k" (at 208.28 96.52 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 205.74 95.25 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 205.74 95.25 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Tolerance" "1%" (at 205.74 95.25 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "0402WGF3321TCE" (at 205.74 95.25 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C60075" (at 205.74 95.25 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "e5093f64-6404-554d-9d2d-e567fccbe899"))
+(pin "2" (uuid "8b30a3fd-a3af-5324-9bf7-58d2fe0a389d"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "R105") (unit 1)))))
+(symbol (lib_id "power:GND") (at 205.74 99.06 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "fcf25b4d-032a-5574-b26b-df5cda550b9a")
+(property "Reference" "#PWR208" (at 205.74 99.06 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 205.74 99.06 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 205.74 99.06 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 205.74 99.06 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "3e4c16d0-3594-528f-a9f9-bd345f309a6a"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR208") (unit 1)))))
+(symbol (lib_id "power:GND") (at 218.44 91.44 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "1dbae784-94cd-559f-b9d8-aef684eb4f04")
+(property "Reference" "#PWR209" (at 218.44 91.44 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 218.44 91.44 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 218.44 91.44 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 218.44 91.44 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "215bce59-bea0-5377-9f9d-ddda39914b0d"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR209") (unit 1)))))
+(global_label "DCIN_ACTIVE" (shape passive) (at 236.22 73.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a49644f6-74c5-5ce5-91d7-b1447490f5fb") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 236.22 73.66 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(global_label "nFLT_DCIN" (shape passive) (at 236.22 81.28 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f3ac7392-b0b3-5dec-95da-788f9444c9bd") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 236.22 81.28 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(text "USB VBUS 通道" (exclude_from_sim no) (at 20.32 137.16 0) (effects (font (size 2.5 2.5) (bold yes)) (justify left top)) (uuid "5e34e590-2a07-55e4-b8b3-70cc20c72295"))
+(global_label "VBUS" (shape passive) (at 35.56 172.72 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "df7ce7d7-ac9d-5ba3-a66c-3f8fcf781caf") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 35.56 172.72 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(symbol (lib_id "power:PWR_FLAG") (at 45.72 172.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "96fb1a3e-8e1f-58dc-b147-9e31ed4e247c")
+(property "Reference" "#FLG203" (at 45.72 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "PWR_FLAG" (at 45.72 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 45.72 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 45.72 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "a52f1ba9-0e3d-5adc-8ac5-953af35196cd"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#FLG203") (unit 1)))))
+(symbol (lib_id "Device:C") (at 63.5 176.53 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "32e3732c-f575-59c0-891c-29826dafd77c")
+(property "Reference" "C105" (at 66.04 175.26 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "4.7uF/25V" (at 66.04 177.8 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 63.5 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 63.5 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Dielectric" "X7R" (at 63.5 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "CL21B475KAFNNNE" (at 63.5 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C98195" (at 63.5 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Voltage" "25V" (at 63.5 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "0003ab88-0560-517c-989d-64c8cd46b1a3"))
+(pin "2" (uuid "9a6d358b-d50e-5e3b-86ed-d37934da222d"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "C105") (unit 1)))))
+(symbol (lib_id "power:GND") (at 63.5 180.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "1039293d-9325-5c44-9c0b-142fedaff3d8")
+(property "Reference" "#PWR210" (at 63.5 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 63.5 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 63.5 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 63.5 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "4d77effc-0446-56f5-b5cc-1576e07757cf"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR210") (unit 1)))))
+(symbol (lib_id "Device:C") (at 83.82 176.53 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "62cdb4e2-0b0e-58c0-9de0-a73f4b724dc9")
+(property "Reference" "C106" (at 86.36 175.26 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "100nF/50V" (at 86.36 177.8 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 83.82 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 83.82 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Dielectric" "X7R" (at 83.82 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "CL05B104KB54PNC" (at 83.82 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C307331" (at 83.82 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Voltage" "50V" (at 83.82 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "3dd60dda-7411-57be-a50b-a8d8c423a2ed"))
+(pin "2" (uuid "6a9a221e-5ab3-5275-8d21-0d174697515a"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "C106") (unit 1)))))
+(symbol (lib_id "power:GND") (at 83.82 180.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "df9b9d9c-7ec9-5603-a3ea-705dbb444af8")
+(property "Reference" "#PWR211" (at 83.82 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 83.82 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 83.82 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 83.82 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "aafe8cfc-7f9a-5b04-a31d-2c56ea09cfa0"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR211") (unit 1)))))
+(symbol (lib_id "Device:R") (at 114.3 176.53 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0edd62de-040b-572a-b0a5-235f47f52f6f")
+(property "Reference" "R106" (at 116.84 175.26 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "357k" (at 116.84 177.8 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 114.3 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 114.3 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Tolerance" "1%" (at 114.3 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "0402WGF3573TCE" (at 114.3 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C27005" (at 114.3 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "85819a80-3e52-5cd7-9876-48d1908df21b"))
+(pin "2" (uuid "5022375c-fb82-57f3-908b-80e1e1de29e0"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "R106") (unit 1)))))
+(symbol (lib_id "Device:R") (at 114.3 184.15 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a9b226ef-7ad5-527c-ae20-dcdb1d872966")
+(property "Reference" "R107" (at 116.84 182.88 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "143k" (at 116.84 185.42 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 114.3 184.15 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 114.3 184.15 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Tolerance" "1%" (at 114.3 184.15 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "0402WGF1433TCE" (at 114.3 184.15 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C82292" (at 114.3 184.15 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "e318fc20-9401-5b96-b89c-59d619ac4c51"))
+(pin "2" (uuid "743a9c30-94ca-58c2-9b0e-0904fc809447"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "R107") (unit 1)))))
+(symbol (lib_id "power:GND") (at 114.3 187.96 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "e23205e0-6c12-5e94-9871-319b781b1ce1")
+(property "Reference" "#PWR212" (at 114.3 187.96 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 114.3 187.96 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 114.3 187.96 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 114.3 187.96 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "69f020a3-fbc4-5012-8321-f6fcda1e13b2"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR212") (unit 1)))))
+(symbol (lib_id "I2C_Board:TPS259470A") (at 203.2 182.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2e029142-6fce-5181-b304-686bcaa005fd")
+(property "Reference" "U102" (at 203.2 163.576 0) (effects (font (size 1.27 1.27))))
+(property "Value" "TPS259470A" (at 203.2 165.862 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "I2C_Board:Texas_RPW0010A_VQFN-HR-10_2x2mm" (at 203.2 182.88 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps25947.pdf" (at 203.2 182.88 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "MPN" "TPS259470ARPWR" (at 203.2 182.88 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C3662799" (at 203.2 182.88 0) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "5" (uuid "5c355d38-35c5-5b9f-aa77-de58e1dc1bee"))
+(pin "1" (uuid "3e33c127-c74c-5c79-9fd4-e005c9fc1b8d"))
+(pin "2" (uuid "fb06c311-6bd6-5214-a662-22c40bb2b5a9"))
+(pin "6" (uuid "57fc30a8-8700-5ae6-911a-c4b632a36e52"))
+(pin "3" (uuid "e3ef0a9b-6a43-55a4-9195-af234364951f"))
+(pin "4" (uuid "8ab7bb77-07ee-5560-823a-d910abc0d97c"))
+(pin "10" (uuid "e53b0811-d8a8-59d7-bbc3-d254891efbd9"))
+(pin "7" (uuid "49d8e60f-333d-5b69-9a7a-66a92371505c"))
+(pin "9" (uuid "64f2c702-da68-5b33-986d-71d834cca4dd"))
+(pin "8" (uuid "be484f2a-61ab-5df3-9606-bf35693b16cc"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "U102") (unit 1)))))
+(no_connect (at 193.04 198.12) (uuid "9e22497a-d255-5a6c-a8c9-2023607c2576"))
+(symbol (lib_id "Device:C") (at 199.39 201.93 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "db1b620c-ad25-5085-8f1f-bf771f51134e")
+(property "Reference" "C107" (at 196.85 200.66 0) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Value" "3.3nF/50V" (at 196.85 203.2 0) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 199.39 201.93 0) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Datasheet" "" (at 199.39 201.93 0) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Dielectric" "X7R" (at 199.39 201.93 0) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(property "MPN" "CL05B332KB5NNNC" (at 199.39 201.93 0) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(property "LCSC" "C26404" (at 199.39 201.93 0) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Voltage" "50V" (at 199.39 201.93 0) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+(pin "1" (uuid "1bdd8fb3-3604-5287-9fc4-ee21e6249b86"))
+(pin "2" (uuid "e4e63235-ea8d-5c13-8d3c-b35c89de0fca"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "C107") (unit 1)))))
+(symbol (lib_id "power:GND") (at 199.39 205.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "5795d01d-7592-5bae-bbc2-7b7e8c8db824")
+(property "Reference" "#PWR213" (at 199.39 205.74 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 199.39 205.74 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 199.39 205.74 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 199.39 205.74 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "d047a660-b0b0-52c8-ae5c-6dd715520e07"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR213") (unit 1)))))
+(symbol (lib_id "Device:R") (at 205.74 201.93 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ad4921a6-0681-5318-8ead-d6aa2ef373f0")
+(property "Reference" "R108" (at 208.28 200.66 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "4.42k" (at 208.28 203.2 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 205.74 201.93 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 205.74 201.93 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Tolerance" "1%" (at 205.74 201.93 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "0402WGF4421TCE" (at 205.74 201.93 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C52269" (at 205.74 201.93 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "97aea8cb-e33c-58e3-855c-31de324d1cbf"))
+(pin "2" (uuid "e6704a65-cdf4-51cf-a319-313476f54405"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "R108") (unit 1)))))
+(symbol (lib_id "power:GND") (at 205.74 205.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "1b1fe082-ea5b-5d84-8099-e9cc53c034d3")
+(property "Reference" "#PWR214" (at 205.74 205.74 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 205.74 205.74 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 205.74 205.74 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 205.74 205.74 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "3041bca0-b65b-5aaa-83a9-0e6f3b427517"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR214") (unit 1)))))
+(symbol (lib_id "power:GND") (at 218.44 198.12 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "59703d11-0039-5c80-a0d9-70f5570c7548")
+(property "Reference" "#PWR215" (at 218.44 198.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 218.44 198.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 218.44 198.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 218.44 198.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "34b9c422-571d-59ee-baf6-37efbc3f2b91"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR215") (unit 1)))))
+(symbol (lib_id "power:+3V3") (at 124.46 195.58 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "04ffc741-93a2-55cb-bac6-a49907c18a58")
+(property "Reference" "#PWR216" (at 124.46 195.58 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Value" "+3V3" (at 124.46 191.516 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 124.46 195.58 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 124.46 195.58 0) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "134c2efa-e2a9-5916-aad1-367531c22942"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR216") (unit 1)))))
+(symbol (lib_id "Device:R") (at 124.46 199.39 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2683fecc-437e-5934-b463-d0acb1dc58ec")
+(property "Reference" "R109" (at 127 198.12 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "36.5k" (at 127 200.66 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 124.46 199.39 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 124.46 199.39 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Tolerance" "1%" (at 124.46 199.39 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "0402WGF3652TCE" (at 124.46 199.39 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C25887" (at 124.46 199.39 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "5d3141a9-7fab-5e38-8b0c-07be4599a771"))
+(pin "2" (uuid "12134d15-b5a2-5366-b121-ca066ad93203"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "R109") (unit 1)))))
+(global_label "DCIN_ACTIVE" (shape passive) (at 114.3 203.2 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "26c6b2e1-b31d-5163-812c-05a1432bc0af") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 114.3 203.2 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(symbol (lib_id "Device:R") (at 148.59 203.2 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "383eb9b2-8c72-5165-9af9-0eb7922e50ed")
+(property "Reference" "R110" (at 148.59 200.66 90) (effects (font (size 1.27 1.27))))
+(property "Value" "100k" (at 148.59 205.74 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 148.59 203.2 90) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 148.59 203.2 90) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Tolerance" "1%" (at 148.59 203.2 90) (hide yes) (effects (font (size 1.27 1.27))))
+(property "MPN" "0402WGF1003TCE" (at 148.59 203.2 90) (hide yes) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C25741" (at 148.59 203.2 90) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "def0fa1e-e95e-58eb-8d19-d72cc62faadf"))
+(pin "2" (uuid "2543e7b2-2a1f-55cd-9721-c5887ba65e16"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "R110") (unit 1)))))
+(symbol (lib_id "Device:R") (at 157.48 207.01 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2029c2c7-3aa9-52b5-babf-22ed07927ab1")
+(property "Reference" "R111" (at 160.02 205.74 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "100k" (at 160.02 208.28 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 157.48 207.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 157.48 207.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Tolerance" "1%" (at 157.48 207.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "0402WGF1003TCE" (at 157.48 207.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C25741" (at 157.48 207.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "cfa61602-f218-52ad-b293-7f535665ca96"))
+(pin "2" (uuid "5c9fefd4-0070-54ac-925d-ba8659a1cc01"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "R111") (unit 1)))))
+(symbol (lib_id "power:GND") (at 157.48 210.82 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "900d22ad-8c4e-5ef1-bf62-d9bdd1dbafe7")
+(property "Reference" "#PWR217" (at 157.48 210.82 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 157.48 210.82 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 157.48 210.82 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 157.48 210.82 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "662ad2bd-61bf-584f-8b2f-91fdf0648981"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR217") (unit 1)))))
+(global_label "VBUS_ACTIVE" (shape passive) (at 236.22 180.34 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c2de291e-8e95-59c6-a891-4ee7d8373ad7") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 236.22 180.34 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(global_label "nFLT_VBUS" (shape passive) (at 236.22 187.96 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8515fecf-a086-5ef8-988f-ac144aea6bf9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 236.22 187.96 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(text "VSYS（約 4.4～12 V）" (exclude_from_sim no) (at 284.48 50.8 0) (effects (font (size 2.5 2.5) (bold yes)) (justify left top)) (uuid "0440ed7c-89b7-5b4d-bc1c-eef61781c1c3"))
+(symbol (lib_id "Device:C_Polarized") (at 299.72 69.85 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "cb29f93e-1bb8-5cce-a389-23340e70e579")
+(property "Reference" "C108" (at 302.895 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "220uF/25V" (at 302.895 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Capacitor_SMD:CP_Elec_8x10" (at 299.72 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 299.72 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Note" "Q-26 未定：有效值 >= 150uF，待 PoC-9；定料時要寫明 ESR 上限" (at 299.72 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "9b471dcb-ff53-5049-bdc8-1dae2cb2a69e"))
+(pin "2" (uuid "7672bd43-8b43-50bb-bec2-16126bae06a9"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "C108") (unit 1)))))
+(symbol (lib_id "power:GND") (at 299.72 73.66 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "bda7378b-75ce-51b6-b277-0d073cca5af6")
+(property "Reference" "#PWR218" (at 299.72 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 299.72 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 299.72 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 299.72 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "859e03a1-623b-5737-96de-da3db3f0f673"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR218") (unit 1)))))
+(symbol (lib_id "Device:C") (at 325.12 69.85 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "50933a8d-771e-5330-8bc6-02f88724b63a")
+(property "Reference" "C109" (at 327.66 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "10uF/25V" (at 327.66 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 325.12 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 325.12 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Dielectric" "X7R" (at 325.12 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "CL31B106KAHNNNE" (at 325.12 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C14860" (at 325.12 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Voltage" "25V" (at 325.12 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "bed1955e-5f09-5464-967b-7a50baef6819"))
+(pin "2" (uuid "bf460f51-6e63-545f-8493-1142ee2db91e"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "C109") (unit 1)))))
+(symbol (lib_id "power:GND") (at 325.12 73.66 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "1d06f39e-8605-57f4-8df0-e4cfee372ec0")
+(property "Reference" "#PWR219" (at 325.12 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 325.12 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 325.12 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 325.12 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "fbbf1d0f-7025-5780-bd08-17f31f78e088"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR219") (unit 1)))))
+(symbol (lib_id "Device:C") (at 347.98 69.85 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b348d6ab-d771-5fef-9742-563d7144a539")
+(property "Reference" "C110" (at 350.52 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "100nF/50V" (at 350.52 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 347.98 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 347.98 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Dielectric" "X7R" (at 347.98 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "CL05B104KB54PNC" (at 347.98 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C307331" (at 347.98 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Voltage" "50V" (at 347.98 69.85 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "e25f1f1d-bf87-5122-ba08-8b3f4ef7426f"))
+(pin "2" (uuid "cb51c668-23e7-59c3-8768-063e5dbb10a4"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "C110") (unit 1)))))
+(symbol (lib_id "power:GND") (at 347.98 73.66 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "2af62574-f37e-53ea-98b2-47ad2111b6ae")
+(property "Reference" "#PWR220" (at 347.98 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 347.98 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 347.98 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 347.98 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "884bba3e-129f-5fec-bd20-eb46cf45943a"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR220") (unit 1)))))
+(symbol (lib_id "power:PWR_FLAG") (at 337.82 66.04 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "fe79e0d3-0e0f-5d9d-84e2-0d771e32fd69")
+(property "Reference" "#FLG204" (at 337.82 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "PWR_FLAG" (at 337.82 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 337.82 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 337.82 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "d16e7512-cddf-598c-a524-bfc2b5432371"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#FLG204") (unit 1)))))
+(symbol (lib_id "Connector:TestPoint") (at 370.84 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "672c9de5-60e2-5180-a1ce-e2a0ea2482c4")
+(property "Reference" "TP101" (at 372.364 61.468 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "VSYS" (at 372.364 63.5 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 370.84 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 370.84 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Note" "測試點" (at 370.84 66.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "30eb6739-cf9d-57e7-9069-861ce12e8ca5"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "TP101") (unit 1)))))
+(global_label "VSYS" (shape passive) (at 381 66.04 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "729a887d-2c3c-5bce-8314-5c545944d394") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 381 66.04 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(text "狀態訊號上拉（到 MCU）" (exclude_from_sim no) (at 294.64 116.84 0) (effects (font (size 2 2) (bold yes)) (justify left top)) (uuid "1e6d2612-3fd3-5b49-aa0f-48a04e34f2f7"))
+(symbol (lib_id "power:+3V3") (at 304.8 132.08 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "4bbc4980-1d69-5986-8003-35d3a3950334")
+(property "Reference" "#PWR221" (at 304.8 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Value" "+3V3" (at 304.8 128.016 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 304.8 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 304.8 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "99cdecd1-3c38-5930-844b-6f200ac5e2dc"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR221") (unit 1)))))
+(symbol (lib_id "Device:R") (at 304.8 135.89 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a5800d8c-f973-52b2-8015-5e461d906bc4")
+(property "Reference" "R112" (at 307.34 134.62 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "10k" (at 307.34 137.16 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 304.8 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 304.8 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Tolerance" "1%" (at 304.8 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "0402WGF1002TCE" (at 304.8 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C25744" (at 304.8 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "b9f9dff1-79d0-56e2-a9db-5d68fc6b9828"))
+(pin "2" (uuid "4369e1fd-fedf-506a-9f36-9002c09a34df"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "R112") (unit 1)))))
+(global_label "nFLT_DCIN" (shape passive) (at 304.8 139.7 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e73c5bf6-d8de-5363-8083-c1c99ce55d99") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 304.8 139.7 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(symbol (lib_id "power:+3V3") (at 322.58 132.08 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "6e093bd3-fcb5-5321-9ac2-112090449c4f")
+(property "Reference" "#PWR222" (at 322.58 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Value" "+3V3" (at 322.58 128.016 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 322.58 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 322.58 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "ea5dff81-4226-502e-8883-97bd6209accd"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR222") (unit 1)))))
+(symbol (lib_id "Device:R") (at 322.58 135.89 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fdc3ed07-4376-58fa-97b1-c61670351565")
+(property "Reference" "R113" (at 325.12 134.62 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "10k" (at 325.12 137.16 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 322.58 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 322.58 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Tolerance" "1%" (at 322.58 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "0402WGF1002TCE" (at 322.58 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C25744" (at 322.58 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "0e082b09-ca91-5c2a-a365-c55f86b8e896"))
+(pin "2" (uuid "166ffb5b-aacd-5308-972d-6317183f9f96"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "R113") (unit 1)))))
+(global_label "nFLT_VBUS" (shape passive) (at 322.58 139.7 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "071b1c74-d902-5a48-aa4c-9ae92da13aa6") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 322.58 139.7 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(symbol (lib_id "power:+3V3") (at 340.36 132.08 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "2453799f-dcec-503d-be58-0a89c51f45f5")
+(property "Reference" "#PWR223" (at 340.36 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Value" "+3V3" (at 340.36 128.016 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 340.36 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 340.36 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "b5ca9921-28fd-5338-a6d8-36d5c4196ffc"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR223") (unit 1)))))
+(symbol (lib_id "Device:R") (at 340.36 135.89 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "459bd1c8-962a-5e8f-aebd-bba88d437cfd")
+(property "Reference" "R114" (at 342.9 134.62 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "100k" (at 342.9 137.16 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 340.36 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 340.36 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Tolerance" "1%" (at 340.36 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "MPN" "0402WGF1003TCE" (at 340.36 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "LCSC" "C25741" (at 340.36 135.89 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "cfcdc437-92bc-59eb-b8ae-aedcd179d17c"))
+(pin "2" (uuid "efd154af-af6b-595e-9ef5-47ef0bcc211c"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "R114") (unit 1)))))
+(global_label "VBUS_ACTIVE" (shape passive) (at 340.36 139.7 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8e4e994c-4635-56d0-aec5-dee6f65d30f5") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 340.36 139.7 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(text "接地測試點與固定孔" (exclude_from_sim no) (at 294.64 162.56 0) (effects (font (size 2 2) (bold yes)) (justify left top)) (uuid "d5fbb361-36dd-5cdc-b42e-44fa107994af"))
+(symbol (lib_id "Connector:TestPoint") (at 304.8 180.34 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "48215a18-aca8-56e7-a6a6-6ee9837b24d2")
+(property "Reference" "TP103" (at 306.324 175.768 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 306.324 177.8 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 304.8 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 304.8 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Note" "測試點" (at 304.8 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "ede0a413-c2c4-5e71-b925-b98812e3bac9"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "TP103") (unit 1)))))
+(symbol (lib_id "power:GND") (at 304.8 180.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "09963df3-d552-5092-90ac-d2682c778fa7")
+(property "Reference" "#PWR224" (at 304.8 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 304.8 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 304.8 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 304.8 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "cbbf1c85-62cb-5bf4-a795-a90a01a03ee9"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR224") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole_Pad") (at 304.8 198.12 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "c359131a-86cf-533e-a15e-1e0f85522bff")
+(property "Reference" "H101" (at 307.848 196.596 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "M3" (at 307.848 198.882 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad" (at 304.8 198.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 304.8 198.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "19b3818e-d6f6-5f3d-a2d5-98ae56f8275d"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "H101") (unit 1)))))
+(symbol (lib_id "power:GND") (at 304.8 200.66 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "3bbeeb06-e7d4-5e58-8470-3cc07c03964a")
+(property "Reference" "#PWR225" (at 304.8 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 304.8 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 304.8 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 304.8 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "327af026-fade-579d-afe5-5ed8a9f1cef9"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR225") (unit 1)))))
+(symbol (lib_id "Connector:TestPoint") (at 330.2 180.34 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e98bc4d1-6652-5ac5-b375-d096dfb4f066")
+(property "Reference" "TP104" (at 331.724 175.768 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 331.724 177.8 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 330.2 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 330.2 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Note" "測試點" (at 330.2 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "c60e6663-fa0a-576d-8acc-880306b746cb"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "TP104") (unit 1)))))
+(symbol (lib_id "power:GND") (at 330.2 180.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "189eeb54-cb79-5755-b34e-c5ad0c56d321")
+(property "Reference" "#PWR226" (at 330.2 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 330.2 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 330.2 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 330.2 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "2f46640b-a39a-571a-b23d-1fa74c4882f9"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR226") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole_Pad") (at 330.2 198.12 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "d60561dd-4a33-531c-96fc-feaa3fd48a46")
+(property "Reference" "H102" (at 333.248 196.596 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "M3" (at 333.248 198.882 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad" (at 330.2 198.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 330.2 198.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "bc12638e-b3e2-56c7-9b3c-4873fe0d9e7f"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "H102") (unit 1)))))
+(symbol (lib_id "power:GND") (at 330.2 200.66 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "64f0258d-6c33-58af-a4de-4ee9a2e8e310")
+(property "Reference" "#PWR227" (at 330.2 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 330.2 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 330.2 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 330.2 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "c116055a-d378-5299-8129-e467963b5e98"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR227") (unit 1)))))
+(symbol (lib_id "Connector:TestPoint") (at 355.6 180.34 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0d07e479-b11b-5dbd-a23f-d2c9b1c145ac")
+(property "Reference" "TP105" (at 357.124 175.768 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 357.124 177.8 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 355.6 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 355.6 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Note" "測試點" (at 355.6 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "ac1b0b73-6ef6-5330-b23d-78e5d0cc2c24"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "TP105") (unit 1)))))
+(symbol (lib_id "power:GND") (at 355.6 180.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "44779ae3-33e5-5522-bfec-81bb2e2f2a1f")
+(property "Reference" "#PWR228" (at 355.6 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 355.6 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 355.6 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 355.6 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "3155f66a-05cd-5544-b066-386b387a5a3b"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR228") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole_Pad") (at 355.6 198.12 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "5708e171-ff39-5a96-9c32-80f998f857ad")
+(property "Reference" "H103" (at 358.648 196.596 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "M3" (at 358.648 198.882 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad" (at 355.6 198.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 355.6 198.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "ce3d03a2-ed58-576f-8185-f7e28eb28a62"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "H103") (unit 1)))))
+(symbol (lib_id "power:GND") (at 355.6 200.66 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "60984784-94ce-5f16-af18-79f96986abf4")
+(property "Reference" "#PWR229" (at 355.6 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 355.6 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 355.6 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 355.6 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "21af289f-6e1f-5f95-85db-c2680faf0517"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR229") (unit 1)))))
+(symbol (lib_id "Connector:TestPoint") (at 381 180.34 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "afeaa182-c546-58fa-b40c-205e22e1f6d5")
+(property "Reference" "TP106" (at 382.524 175.768 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 382.524 177.8 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 381 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 381 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Note" "測試點" (at 381 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "adb85150-998e-5044-8d8f-d6a06142695a"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "TP106") (unit 1)))))
+(symbol (lib_id "power:GND") (at 381 180.34 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "80c6d938-0abc-5951-89d0-9a58450ac9fb")
+(property "Reference" "#PWR230" (at 381 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 381 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 381 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 381 180.34 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "e63b99cc-549f-5917-b089-6b23860cc783"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR230") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole_Pad") (at 381 198.12 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "d2487c31-24c5-5402-a164-a16a3a0bd4f3")
+(property "Reference" "H104" (at 384.048 196.596 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "M3" (at 384.048 198.882 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad" (at 381 198.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 381 198.12 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "f16ef377-6d89-57f3-a863-384b5050fe82"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "H104") (unit 1)))))
+(symbol (lib_id "power:GND") (at 381 200.66 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "069ba5c1-c43c-5287-ac50-9cea62da1ce5")
+(property "Reference" "#PWR231" (at 381 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "GND" (at 381 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 381 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Datasheet" "" (at 381 200.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1" (uuid "b8805286-3cb3-5375-8812-92d44a218ce3"))
+(instances (project "I2C_Converter_Board" (path "/379b7d8d-58d2-5392-80f3-12f165fcecdb/094b799d-90c1-5f46-a29c-78ebf6bb7ab2" (reference "#PWR231") (unit 1)))))
+(text "設計說明\n1. DCIN：欠壓 4.6／4.2 V、過壓約 14.7 V（14.3～15.3 V）、限流 1.0 A。\n   過壓後降到約 13.4 V（最差 13.0 V）以下會恢復，高於 12 V +5%（RV-4）。\n2. VBUS：欠壓 4.2／3.8 V、限流 0.75 A，沒有過壓鎖定（OVLO 用於優先權切換）。\n3. 接輸入端的分壓上臂 >= 350k，限制反接時流出 EN／OVLO 的電流。\n4. 切換：DCIN_ACTIVE 高時 VBUS 通道 OVLO 約 1.32～1.42 V（門檻最大 1.223 V）；\n   低時最高約 0.5 V。3V3 消失時 VBUS 通道自動開啟。\n   DCIN 沒電時 DCIN_ACTIVE 可能殘留到 1 V，剛好在 MCU 低電位上限，MCU 要以 VBUS_ACTIVE 互相確認。\n5. dVdt 電容要用 50 V 耐壓。ITIMER 不接，過電流立即限流。\n6. 反接峰值、限流與切換時間由 PoC-9 實測；不足時 DCIN 前加 PMOS。" (exclude_from_sim no) (at 20.32 228.6 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "1cbacde7-2105-5679-b8ae-a530b5fc5ef9"))
+
+(embedded_fonts no))

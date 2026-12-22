@@ -43,18 +43,18 @@ box(1, 44, 16, 26, "Device A", "低壓側\n1.2～3.3 V\n\n接腳\nSDA_A · SCL_A
 box(103, 44, 16, 26, "Device B", "高壓側\n1.8～5.0 V\n\n接腳\nSDA_B · SCL_B\nVIO_B · GND")
 
 # I2C bus path through the level shifter
-box(45, 55, 30, 14, "雙向電平轉換器", "PCA9306\nA = 低壓側 / B = 高壓側\nEN：open-drain 控制", fs=11.5)
+box(45, 55, 30, 14, "雙向電平轉換器", "PCA9306\nA = 低壓側 / B = 高壓側\nEN：低電位啟用", fs=11.5)
 arrow(17.2, 62, 44.8, 62, both=True); label(31, 63.8, "SDA_A / SCL_A")
 arrow(75.2, 62, 102.8, 62, both=True); label(89, 63.8, "SDA_B / SCL_B")
 
 # Switchable pull-ups hang below the bus
-box(22, 47, 16, 8, "上拉切換 A", "關/4.7k/2.2k/1k", fs=9.5)
-box(82, 47, 16, 8, "上拉切換 B", "關/4.7k/2.2k/1k", fs=9.5)
+box(22, 47, 16, 8, "上拉切換 A", "關/4.7k/2.2k", fs=9.5)
+box(82, 47, 16, 8, "上拉切換 B", "關/4.7k/2.2k", fs=9.5)
 arrow(30, 55.2, 30, 62); arrow(90, 55.2, 90, 62)
 
 # High-impedance taps down to the AFEs
-box(22, 29, 20, 13, "AFE + 比較器（A 側）", "衰減器 + 運放緩衝 ×2\n≤ 3 pF／點 · 0～5.5 V\n比較器 ×4：30%／70% VCCA", fs=9.5, sfs=8)
-box(78, 29, 20, 13, "AFE + 比較器（B 側）", "衰減器 + 運放緩衝 ×2\n≤ 3 pF／點 · 0～5.5 V\n比較器 ×4：30%／70% VCCB", fs=9.5, sfs=8)
+box(22, 29, 20, 13, "AFE + 比較器（A 側）", "衰減器 + 運放緩衝 ×2\n≤ 3 pF／點 · 0～5.5 V\n比較器 ×4：30%／70% VIO_A", fs=9.5, sfs=8)
+box(78, 29, 20, 13, "AFE + 比較器（B 側）", "衰減器 + 運放緩衝 ×2\n≤ 3 pF／點 · 0～5.5 V\n比較器 ×4：30%／70% VIO_B", fs=9.5, sfs=8)
 arrow(40, 62, 40, 42.2, ls="--"); label(40.8, 46, "高阻抗\n取樣", ha="left")
 arrow(80, 62, 80, 42.2, ls="--"); label(79.2, 46, "高阻抗\n取樣", ha="right")
 

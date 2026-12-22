@@ -1,0 +1,41 @@
+case,vcc,tier_pct,need_pct,ok
+"SO-8, op-amp 1.0 mV (old assumption)",1.2,10.0,9.35,True
+"SO-8, op-amp 1.0 mV (old assumption)",1.8,8.0,7.24,True
+"SO-8, op-amp 1.0 mV (old assumption)",2.5,7.0,6.09,True
+"SO-8, op-amp 1.0 mV (old assumption)",3.3,6.0,5.3,True
+"SO-8, op-amp 1.0 mV (old assumption)",5.0,5.0,4.57,True
+"SO-8, 25 C limits",1.2,10.0,8.75,True
+"SO-8, 25 C limits",1.8,8.0,6.85,True
+"SO-8, 25 C limits",2.5,7.0,5.81,True
+"SO-8, 25 C limits",3.3,6.0,5.08,True
+"SO-8, 25 C limits",5.0,5.0,4.44,True
+"SO-8, 25 C limits + typ drift x 60 C",1.2,10.0,9.33,True
+"SO-8, 25 C limits + typ drift x 60 C",1.8,8.0,7.23,True
+"SO-8, 25 C limits + typ drift x 60 C",2.5,7.0,6.08,True
+"SO-8, 25 C limits + typ drift x 60 C",3.3,6.0,5.29,True
+"SO-8, 25 C limits + typ drift x 60 C",5.0,5.0,4.61,True
+"SO-8, full-temperature limits",1.2,10.0,9.96,True
+"SO-8, full-temperature limits",1.8,8.0,7.64,True
+"SO-8, full-temperature limits",2.5,7.0,6.37,True
+"SO-8, full-temperature limits",3.3,6.0,5.51,True
+"SO-8, full-temperature limits",5.0,5.0,5.23,False
+"SO-8 + buffer 0.5 mV, 25 C limits + typ drift to 50 C",1.2,10.0,9.76,True
+"SO-8 + buffer 0.5 mV, 25 C limits + typ drift to 50 C",1.8,8.0,7.51,True
+"SO-8 + buffer 0.5 mV, 25 C limits + typ drift to 50 C",2.5,7.0,6.28,True
+"SO-8 + buffer 0.5 mV, 25 C limits + typ drift to 50 C",3.3,6.0,5.44,True
+"SO-8 + buffer 0.5 mV, 25 C limits + typ drift to 50 C",5.0,5.0,4.69,True
+"SO-8 + buffer 0.5 mV, full-temperature limits",1.2,10.0,10.45,False
+"SO-8 + buffer 0.5 mV, full-temperature limits",1.8,8.0,7.96,True
+"SO-8 + buffer 0.5 mV, full-temperature limits",2.5,7.0,6.6,True
+"SO-8 + buffer 0.5 mV, full-temperature limits",3.3,6.0,5.68,True
+"SO-8 + buffer 0.5 mV, full-temperature limits",5.0,5.0,5.35,False
+"uMAX, op-amp 1.0 mV",1.2,10.0,11.78,False
+"uMAX, op-amp 1.0 mV",1.8,8.0,8.84,False
+"uMAX, op-amp 1.0 mV",2.5,7.0,7.24,False
+"uMAX, op-amp 1.0 mV",3.3,6.0,6.16,False
+"uMAX, op-amp 1.0 mV",5.0,5.0,5.14,False
+"uMAX, full-temperature limits",1.2,10.0,12.4,False
+"uMAX, full-temperature limits",1.8,8.0,9.25,False
+"uMAX, full-temperature limits",2.5,7.0,7.52,False
+"uMAX, full-temperature limits",3.3,6.0,6.37,False
+"uMAX, full-temperature limits",5.0,5.0,5.8,False

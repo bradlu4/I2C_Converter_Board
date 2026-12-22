@@ -16,7 +16,7 @@ v1.0 只說要用 USB 3 SuperSpeed 連到 PC，接頭形式沒有定，板子也
 | **USB + DC jack** | 有替代電源 | 要做電源 OR，並防止倒灌 VBUS |
 
 ## 決策
-- 用 **USB Type-C**，板子是 UFP（sink）：CC1／CC2 各接 5.1 kΩ Rd，不做 PD。
+- 用 **USB Type-C**，板子是 UFP（sink）：CC1／CC2 各接 5.1 kΩ Rd，不做 PD。（2026-12-22 更新：Rd 改由 MCU 內部提供，外接電阻不上件，規格 #42／Q-34）
 - ~~SuperSpeed 正反插：先查 CH32X315 的 USB3 PHY 是否支援翻轉；不支援就加 SuperSpeed 2:1 mux。~~ → 2026-12-19 依 ADR-002 改走 USB 2.0 HS，兩組 D+／D− 並接即可，**不需要 mux**。CC 可只用 Rd，或接 STM32H7R/S 內建的 UCPD。
 - 加 **DC jack** 當替代電源，**輸入範圍 5～12 V**（2026-12-19 裁定 Q-7）。接頭用 **5.5×2.1 mm 標準圓形 DC jack**（中心正極、PCB 通孔直角型、3 pin、額定 ≥ 2 A／≥ 16 V）。原本指定的「J0303」查不到 PCB 型零件（Kobiconn 163-0303 是接線材用的線上型、2.5 mm），所以改用常見規格（Q-9）。
 - VBUS 與 DCIN 用**理想二極體 OR** 合併成 VSYS，DC jack 優先；任何情況下都**不可以倒灌 VBUS**。

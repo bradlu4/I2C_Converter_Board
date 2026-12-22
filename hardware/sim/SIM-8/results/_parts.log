@@ -1,0 +1,58 @@
+
+== MAX962 SO-8, op-amp 1.0 mV (old assumption): comparator 2.5 mV, op-amp 1.0/1.0 mV ==
+  VCC 1.2 V: need 9.4 %, tier 10 %  OK
+  VCC 1.8 V: need 7.2 %, tier 8 %  OK
+  VCC 2.5 V: need 6.1 %, tier 7 %  OK
+  VCC 3.3 V: need 5.3 %, tier 6 %  OK
+  VCC 5.0 V: need 4.6 %, tier 5 %  OK
+
+== MAX962 SO-8, 25 C limits: comparator 2.0 mV, op-amp 0.7/1.0 mV ==
+  VCC 1.2 V: need 8.8 %, tier 10 %  OK
+  VCC 1.8 V: need 6.8 %, tier 8 %  OK
+  VCC 2.5 V: need 5.8 %, tier 7 %  OK
+  VCC 3.3 V: need 5.1 %, tier 6 %  OK
+  VCC 5.0 V: need 4.4 %, tier 5 %  OK
+
+== MAX962 SO-8, 25 C limits + typ drift x 60 C: comparator 2.5 mV, op-amp 0.94/1.24 mV ==
+  VCC 1.2 V: need 9.3 %, tier 10 %  OK
+  VCC 1.8 V: need 7.2 %, tier 8 %  OK
+  VCC 2.5 V: need 6.1 %, tier 7 %  OK
+  VCC 3.3 V: need 5.3 %, tier 6 %  OK
+  VCC 5.0 V: need 4.6 %, tier 5 %  OK
+
+== MAX962 SO-8, full-temperature limits: comparator 2.5 mV, op-amp 2.5/4.5 mV ==
+  VCC 1.2 V: need 10.0 %, tier 10 %  OK
+  VCC 1.8 V: need 7.6 %, tier 8 %  OK
+  VCC 2.5 V: need 6.4 %, tier 7 %  OK
+  VCC 3.3 V: need 5.5 %, tier 6 %  OK
+  VCC 5.0 V: need 5.2 %, tier 5 %  OVER
+
+== MAX962 SO-8 + buffer 0.5 mV, 25 C limits + typ drift to 50 C: comparator 3.0 mV, op-amp 0.8/1.1 mV ==
+  VCC 1.2 V: need 9.8 %, tier 10 %  OK
+  VCC 1.8 V: need 7.5 %, tier 8 %  OK
+  VCC 2.5 V: need 6.3 %, tier 7 %  OK
+  VCC 3.3 V: need 5.4 %, tier 6 %  OK
+  VCC 5.0 V: need 4.7 %, tier 5 %  OK
+
+== MAX962 SO-8 + buffer 0.5 mV, full-temperature limits: comparator 3.0 mV, op-amp 2.5/4.5 mV ==
+  VCC 1.2 V: need 10.4 %, tier 10 %  OVER
+  VCC 1.8 V: need 8.0 %, tier 8 %  OK
+  VCC 2.5 V: need 6.6 %, tier 7 %  OK
+  VCC 3.3 V: need 5.7 %, tier 6 %  OK
+  VCC 5.0 V: need 5.3 %, tier 5 %  OVER
+
+== MAX962 uMAX, op-amp 1.0 mV: comparator 5.0 mV, op-amp 1.0/1.0 mV ==
+  VCC 1.2 V: need 11.8 %, tier 10 %  OVER
+  VCC 1.8 V: need 8.8 %, tier 8 %  OVER
+  VCC 2.5 V: need 7.2 %, tier 7 %  OVER
+  VCC 3.3 V: need 6.2 %, tier 6 %  OVER
+  VCC 5.0 V: need 5.1 %, tier 5 %  OVER
+
+== MAX962 uMAX, full-temperature limits: comparator 5.0 mV, op-amp 2.5/4.5 mV ==
+  VCC 1.2 V: need 12.4 %, tier 10 %  OVER
+  VCC 1.8 V: need 9.2 %, tier 8 %  OVER
+  VCC 2.5 V: need 7.5 %, tier 7 %  OVER
+  VCC 3.3 V: need 6.4 %, tier 6 %  OVER
+  VCC 5.0 V: need 5.8 %, tier 5 %  OVER
+
+wrote results/sim8_parts.csv

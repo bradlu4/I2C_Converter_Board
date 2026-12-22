@@ -10,7 +10,7 @@ from pathlib import Path
 
 OUT = Path(__file__).resolve().parent / "results"
 V_MIN = 3.25                        # V, lowest AFE supply (Q-19)
-V38 = 3.8 * (1 - 0.016 - 0.002)     # V, TPS62130 minimum: 1.6 % feedback + 0.1 % resistors
+V38 = 3.8 * (1 - 0.023 - 0.002)     # V, TPS62130 minimum: -2.3 % (power save mode) + 0.1 % resistors
 V38_SW = 3.66                       # V, estimate during the VBUS / DCIN hand-over (SIM-5 report)
 
 

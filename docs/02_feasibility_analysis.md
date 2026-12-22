@@ -43,7 +43,7 @@ I2C 的 rise time 上限（依 I2C 規範）與 ADC 在一次上升沿內能取�
 ### 2.1 PCA9306（TI）的限制（待查證：SCPS113O）
 - VREF1：1.2～3.3 V；VREF2：1.8～5.5 V；而且 **VREF2 ≥ VREF1 + 0.6 V**。
 - VREF1 = VREF2 時，晶片會變成單純的開關（switch mode），一樣可以用。
-- EN 腳是內部 NMOS 的閘極偏壓，標準用法是透過 200 kΩ 接到 VREF2。**MCU 不能用推挽 3.3 V 驅動 EN**，要用 open-drain 拉低來關閉，否則閘極偏壓會錯。
+- EN 腳是內部 NMOS 的閘極偏壓，標準用法是透過 200 kΩ 接到 VREF2。**MCU 不能用推挽 3.3 V 驅動 EN**，要用 open-drain 拉低來關閉，否則閘極偏壓會錯。（2026-12-23 更新：改由 NMOS 拉低，規格 #43／Q-35）
 - 不同廠牌的 PCA9306（TI、onsemi、NXP）規格不完全一樣，不能混用當 second source。
 
 ### 2.2 選項比較

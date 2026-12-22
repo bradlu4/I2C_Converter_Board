@@ -108,3 +108,4 @@ DUT 5.0 V，各 DUT 上拉下的最差高電位（% VDD；取「其他線」與�
 | `results/sim4_board.csv` | B 部分 1248 組：取樣點、開關、本板上拉、VCCx 負載、DUT 上拉、運放電源軌、VA、VB → VCCA、VCCB、運放電源軌、EN、兩側高電位、每條線注入、通道 FET Vgs |
 | `results/fig_sim4_tap.png` | DUT 5.0 V 時高電位對 R_iso 的關係（兩種電源軌），含衰減器 |
 | `results/_run.log` | 最近一次執行的輸出 |
+| `run_sim4c.py`、`results/sim4c_*.csv`、`results/_run_c.log` | C 部分（2026-12-22，Q-15）：板子有電、DUT 沒電時的反灌與探測；結論見 `docs/research/Q-15_手動模式上拉.md` |
