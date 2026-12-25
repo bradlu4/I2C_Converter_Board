@@ -1,0 +1,51 @@
+{
+ "_about": "rotation = degrees added to our placement angle so that the LCSC catalogue footprint lies on our pads. checked = compared pad by pad with the catalogue footprint of that part number (2026-12-25: library shipped with EasyEDA Pro 4.1.140, or the public EasyEDA record); likely = same package or same part in another reel size; assumed = no catalogue footprint seen, must be looked at in the JLCPCB preview. Parts not listed are not polarised (0).",
+ "rotation": {
+  "C123752":  [270, "checked", "PCA9306DCTR"],
+  "C109322":  [270, "checked", "TPS63070RNMR"],
+  "C43590":   [0,   "checked", "TPS62130RGTR"],
+  "C129351":  [270, "checked", "LM27761DSGR"],
+  "C2156866": [180, "checked", "REF3430IDBVR"],
+  "C82045":   [180, "checked", "BSS138LT1G"],
+  "C23848":   [0,   "checked", "MBR0520LT1G"],
+  "C2286":    [0,   "checked", "KT-0603R (catalogue pad 1 = anode, ours = cathode: compared by function)"],
+  "C160404":  [0,   "checked", "SM04B-SRSS-TB"],
+  "C284163":  [0,   "checked", "TXM24M0004252BBCEO00T"],
+  "C318884":  [0,   "checked", "TS-1187A-B-A-B"],
+  "C2986030": [0,   "likely",  "19-217/G7C-AN1P2/6T: seen for the /3T reel (pad 1 = anode)"],
+  "C478093":  [0,   "likely",  "MCP4728T-E/UN: seen for MCP4728-E/UN"],
+  "C81563":   [0,   "likely",  "TPS62132RGTR: seen for TPS62130RGTR"],
+  "C2653302": [270, "likely",  "SN74CB3Q3125PWR: every TSSOP-14 in the library"],
+  "C529552":  [270, "likely",  "OPA4376AIPWR: every TSSOP-14 in the library"],
+  "C2673443": [270, "likely",  "TMUX1574PWR: every TSSOP-16 in the library"],
+  "C3662799": [270, "assumed", "TPS259470ARPWR"],
+  "C840111":  [270, "assumed", "TPS7A9001DSKR"],
+  "C2863998": [270, "assumed", "TLV76701DRVR: least certain, the only 2x2 mm 6-pin part in the library has 0"],
+  "C580037":  [270, "assumed", "LT3090EDD#TRPBF"],
+  "C448647":  [270, "assumed", "FTSH-105-01-L-DV-K-TR: all seven 1.27 mm two-row SMD headers in the library"],
+  "C5184243": [0,   "assumed", "USB4105-GF-A-120"],
+  "C5454540": [0,   "assumed", "JZ030 trimmer: the rotor side must be on GND"]
+ },
+ "like": {
+  "_about": "Parts missing in the local library: LCSC number or footprint title to compare with instead.",
+  "C2986030": "C72042", "C478093": "C108207", "C81563": "C43590", "C2653302": "TSSOP-14_L5.0-W4.4-P0.65-LS6.4-BL",
+  "C529552": "TSSOP-14_L5.0-W4.4-P0.65-LS6.4-BL", "C2673443": "TSSOP-16_L5.0-W4.4-P0.65-LS6.4-BL"
+ },
+ "pads": {
+  "_about": "Catalogue pad -> our pad with the same function, where the numbers differ.",
+  "C2286": {"1": "2", "2": "1"}, "C2986030": {"1": "2", "2": "1"},
+  "C318884": {"1": "1", "2": "1", "3": "2", "4": "2"}
+ },
+ "lcsc_by_mpn": {
+  "_about": "Approved part numbers that had no LCSC number in the schematic; found in stock 2026-12-25 with exactly the same manufacturer part number.",
+  "MCU0805MD5104BP500": "C4139821",
+  "ERA-3ARB202V": "C2073438",
+  "ERA-3ARB302V": "C2088761"
+ },
+ "maker_by_mpn": {"ES1D": "onsemi"},
+ "optional": {
+  "_about": "Hand-soldered ICs that JLCPCB can place when the parts are bought through its global sourcing or sent in. [rotation, why]",
+  "STM32H7S3Z8T6": [270, "the only LQFP-144 in the library"], "LTC6269IMS8E#PBF": [270, "the only MSOP-8 with thermal pad in the library"],
+  "MAX962ESA+T": [270, "every 3.9 mm SOIC-8 in the library"]
+ }
+}

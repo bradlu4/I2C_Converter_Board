@@ -1,0 +1,18 @@
+Gerber files: 12, plated holes and slots: 995
+placed by JLCPCB: 297 parts, 88 part numbers
+  LCSC number added by manufacturer part number: 20
+  R601, R602, R611, R612, R621, R622, R631, R632, R702, R703, R704, R706, R707, R708, R722, R723, R724, R726, R727, R728
+solder by hand: 17
+  C108, D412, J101, J501, J503, J802, R701, R705, R721, R725, U601, U602, U603, U604, U605, U606, U801
+do not fit: 9
+  C844, D501, D503, D901, R831, R832, R901, R902, U802
+test points and mounting holes (nothing to fit): 33
+rotation checked: 14
+  D401, D411, D803, J502, J504, Q501, SW801, SW802, U201, U203, U401, U402, U501, Y801
+rotation likely: 9
+  D801, D802, U202, U303, U502, U503, U701, U702, U703
+rotation assumed: 12
+  C603, C613, C623, C633, J801, J901, U101, U102, U204, U301, U302, U403
+MORE THAN TWO PADS BUT NO ROTATION ENTRY: 0
+  
+total 356 of 356

@@ -1,0 +1,10 @@
+﻿位號,每板數量,數值,原廠料號,廠牌,封裝,核准替代料,備註
+C108,1,220uF/25V,,,CP_Elec_8x10,,Q-26 未定：有效值 >= 150uF，待 PoC-9；定料時要寫明 ESR 上限
+D412,1,ES1D,ES1D,onsemi,D_SMA,,SET 開路保護（陰極 AFE_VEE）；矽二極體，承受 >= 150 mA
+J101,1,5.5x2.1mm 中心正極,694106301002,Wuerth Elektronik,BarrelJack_Wuerth_6941xx301002,,中心針 2.0 mm，配 5.5x2.1 mm 插頭；30 V／5 A；第 3 腳只供插入偵測
+"J501,J503",2,排針 1x4 2.54mm,,,PinHeader_1x04_P2.54mm_Vertical,,通用排針，1x4 直插
+J802,1,排針 1x3 2.54mm,,,PinHeader_1x03_P2.54mm_Vertical,,通用排針，1x3 直插
+"R701,R705,R721,R725",4,13k 0.1%,ERA-3ARB133V,Panasonic,R_0603_1608Metric,,
+"U601,U602",2,LTC6269IMS8E,LTC6269IMS8E#PBF,,MSOP-8-1EP_3x3mm_P0.65mm_EP1.68x1.88mm,,或 LTC6269HMS8E#PBF；不可用 -10 版（增益 1 不穩定）
+"U603,U604,U605,U606",4,MAX962ESA+,MAX962ESA+T,,SOIC-8_3.9x4.9mm_P1.27mm,,
+U801,1,STM32H7S3Z8T6,STM32H7S3Z8T6,,LQFP-144_20x20mm_P0.5mm,STM32H7R3Z8T6（同腳位）,

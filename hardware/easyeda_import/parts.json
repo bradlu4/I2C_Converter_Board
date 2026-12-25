@@ -1,0 +1,5342 @@
+{
+ "C101": {
+  "addIntoBom": true,
+  "supplierId": "C51205",
+  "manufacturerId": "CL31B475KBHNNNE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "偏壓後有效值約 2.2uF（規格 5.4）",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "4.7uF/50V"
+  }
+ },
+ "C102": {
+  "addIntoBom": true,
+  "supplierId": "C5341638",
+  "manufacturerId": "CC1210KKX7R8BB226",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "無極性陶瓷；兩顆合計偏壓後有效值約 22uF（待核對偏壓曲線）",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "22uF/25V"
+  }
+ },
+ "C103": {
+  "addIntoBom": true,
+  "supplierId": "C5341638",
+  "manufacturerId": "CC1210KKX7R8BB226",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "無極性陶瓷；兩顆合計偏壓後有效值約 22uF（待核對偏壓曲線）",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "22uF/25V"
+  }
+ },
+ "C104": {
+  "addIntoBom": true,
+  "supplierId": "C26404",
+  "manufacturerId": "CL05B332KB5NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "3.3nF/50V"
+  }
+ },
+ "C105": {
+  "addIntoBom": true,
+  "supplierId": "C98195",
+  "manufacturerId": "CL21B475KAFNNNE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "4.7uF/25V"
+  }
+ },
+ "C106": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF/50V"
+  }
+ },
+ "C107": {
+  "addIntoBom": true,
+  "supplierId": "C26404",
+  "manufacturerId": "CL05B332KB5NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "3.3nF/50V"
+  }
+ },
+ "C108": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "Q-26 未定：有效值 >= 150uF，待 PoC-9；定料時要寫明 ESR 上限",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "220uF/25V"
+  }
+ },
+ "C109": {
+  "addIntoBom": true,
+  "supplierId": "C14860",
+  "manufacturerId": "CL31B106KAHNNNE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "10uF/25V"
+  }
+ },
+ "C110": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF/50V"
+  }
+ },
+ "D101": {
+  "addIntoBom": true,
+  "supplierId": "C501890",
+  "manufacturerId": "SMAJ13CA",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "必須雙向",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "SMAJ13CA"
+  }
+ },
+ "H101": {
+  "addIntoBom": false,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "M3"
+  }
+ },
+ "H102": {
+  "addIntoBom": false,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "M3"
+  }
+ },
+ "H103": {
+  "addIntoBom": false,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "M3"
+  }
+ },
+ "H104": {
+  "addIntoBom": false,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "M3"
+  }
+ },
+ "J101": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "694106301002",
+  "manufacturer": "Wuerth Elektronik",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "中心針 2.0 mm，配 5.5x2.1 mm 插頭；30 V／5 A；第 3 腳只供插入偵測",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "5.5x2.1mm 中心正極"
+  }
+ },
+ "R101": {
+  "addIntoBom": true,
+  "supplierId": "C5127855",
+  "manufacturerId": "HoLRT2512-2W-680mR-1%",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "耐脈衝型；反接阻尼，不串在電源路徑；脈衝能力待向原廠確認",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "0.68R"
+  }
+ },
+ "R102": {
+  "addIntoBom": true,
+  "supplierId": "C25791",
+  "manufacturerId": "0402WGF4753TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "475k"
+  }
+ },
+ "R103": {
+  "addIntoBom": true,
+  "supplierId": "C25747",
+  "manufacturerId": "0402WGF1153TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "115k"
+  }
+ },
+ "R104": {
+  "addIntoBom": true,
+  "supplierId": "C26982",
+  "manufacturerId": "0402WGF5232TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "52.3k"
+  }
+ },
+ "R105": {
+  "addIntoBom": true,
+  "supplierId": "C60075",
+  "manufacturerId": "0402WGF3321TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "3.32k"
+  }
+ },
+ "R106": {
+  "addIntoBom": true,
+  "supplierId": "C27005",
+  "manufacturerId": "0402WGF3573TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "357k"
+  }
+ },
+ "R107": {
+  "addIntoBom": true,
+  "supplierId": "C82292",
+  "manufacturerId": "0402WGF1433TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "143k"
+  }
+ },
+ "R108": {
+  "addIntoBom": true,
+  "supplierId": "C52269",
+  "manufacturerId": "0402WGF4421TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "4.42k"
+  }
+ },
+ "R109": {
+  "addIntoBom": true,
+  "supplierId": "C25887",
+  "manufacturerId": "0402WGF3652TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "36.5k"
+  }
+ },
+ "R110": {
+  "addIntoBom": true,
+  "supplierId": "C25741",
+  "manufacturerId": "0402WGF1003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100k"
+  }
+ },
+ "R111": {
+  "addIntoBom": true,
+  "supplierId": "C25741",
+  "manufacturerId": "0402WGF1003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100k"
+  }
+ },
+ "R112": {
+  "addIntoBom": true,
+  "supplierId": "C25744",
+  "manufacturerId": "0402WGF1002TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "10k"
+  }
+ },
+ "R113": {
+  "addIntoBom": true,
+  "supplierId": "C25744",
+  "manufacturerId": "0402WGF1002TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "10k"
+  }
+ },
+ "R114": {
+  "addIntoBom": true,
+  "supplierId": "C25741",
+  "manufacturerId": "0402WGF1003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100k"
+  }
+ },
+ "TP101": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "VSYS"
+  }
+ },
+ "TP102": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "DCIN"
+  }
+ },
+ "TP103": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "GND"
+  }
+ },
+ "TP104": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "GND"
+  }
+ },
+ "TP105": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "GND"
+  }
+ },
+ "TP106": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "GND"
+  }
+ },
+ "U101": {
+  "addIntoBom": true,
+  "supplierId": "C3662799",
+  "manufacturerId": "TPS259470ARPWR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "TPS259470A"
+  }
+ },
+ "U102": {
+  "addIntoBom": true,
+  "supplierId": "C3662799",
+  "manufacturerId": "TPS259470ARPWR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "TPS259470A"
+  }
+ },
+ "C201": {
+  "addIntoBom": true,
+  "supplierId": "C237493",
+  "manufacturerId": "GRM21BZ71E106KE15L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "10uF/25V"
+  }
+ },
+ "C202": {
+  "addIntoBom": true,
+  "supplierId": "C237493",
+  "manufacturerId": "GRM21BZ71E106KE15L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "10uF/25V"
+  }
+ },
+ "C203": {
+  "addIntoBom": true,
+  "supplierId": "C697423",
+  "manufacturerId": "GRT188R61E106ME13D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X5R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "10uF/25V"
+  }
+ },
+ "C204": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF/25V"
+  }
+ },
+ "C205": {
+  "addIntoBom": true,
+  "supplierId": "C697423",
+  "manufacturerId": "GRT188R61E106ME13D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X5R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "10uF/25V"
+  }
+ },
+ "C206": {
+  "addIntoBom": true,
+  "supplierId": "C258782",
+  "manufacturerId": "GRM21BC81C226ME44L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X6S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "22uF/16V"
+  }
+ },
+ "C207": {
+  "addIntoBom": true,
+  "supplierId": "C258782",
+  "manufacturerId": "GRM21BC81C226ME44L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X6S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "22uF/16V"
+  }
+ },
+ "C208": {
+  "addIntoBom": true,
+  "supplierId": "C14860",
+  "manufacturerId": "CL31B106KAHNNNE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "10uF/25V"
+  }
+ },
+ "C209": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF/50V"
+  }
+ },
+ "C210": {
+  "addIntoBom": true,
+  "supplierId": "C26404",
+  "manufacturerId": "CL05B332KB5NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "3.3nF"
+  }
+ },
+ "C211": {
+  "addIntoBom": true,
+  "supplierId": "C258782",
+  "manufacturerId": "GRM21BC81C226ME44L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X6S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "22uF/16V"
+  }
+ },
+ "C212": {
+  "addIntoBom": true,
+  "supplierId": "C258782",
+  "manufacturerId": "GRM21BC81C226ME44L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X6S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "22uF/16V"
+  }
+ },
+ "C213": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C214": {
+  "addIntoBom": true,
+  "supplierId": "C14860",
+  "manufacturerId": "CL31B106KAHNNNE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "10uF/25V"
+  }
+ },
+ "C215": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF/50V"
+  }
+ },
+ "C216": {
+  "addIntoBom": true,
+  "supplierId": "C26404",
+  "manufacturerId": "CL05B332KB5NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "3.3nF"
+  }
+ },
+ "C217": {
+  "addIntoBom": true,
+  "supplierId": "C258782",
+  "manufacturerId": "GRM21BC81C226ME44L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X6S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "22uF/16V"
+  }
+ },
+ "C218": {
+  "addIntoBom": true,
+  "supplierId": "C258782",
+  "manufacturerId": "GRM21BC81C226ME44L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X6S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "22uF/16V"
+  }
+ },
+ "C219": {
+  "addIntoBom": true,
+  "supplierId": "C95841",
+  "manufacturerId": "CL21B106KOQNNNE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "10uF/16V"
+  }
+ },
+ "C220": {
+  "addIntoBom": true,
+  "supplierId": "C15195",
+  "manufacturerId": "CL05B103KB5NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "10nF"
+  }
+ },
+ "C221": {
+  "addIntoBom": true,
+  "supplierId": "C1518210",
+  "manufacturerId": "GRM1555CYA103JE01D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "35V",
+   "Value": "10nF"
+  }
+ },
+ "C222": {
+  "addIntoBom": true,
+  "supplierId": "C95841",
+  "manufacturerId": "CL21B106KOQNNNE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "10uF/16V"
+  }
+ },
+ "L201": {
+  "addIntoBom": true,
+  "supplierId": "C3033018",
+  "manufacturerId": "XFL4020-152MEC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "1.5uH"
+  }
+ },
+ "L202": {
+  "addIntoBom": true,
+  "supplierId": "C122469",
+  "manufacturerId": "XFL4020-222MEC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "2.2uH"
+  }
+ },
+ "L203": {
+  "addIntoBom": true,
+  "supplierId": "C122469",
+  "manufacturerId": "XFL4020-222MEC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "2.2uH"
+  }
+ },
+ "R201": {
+  "addIntoBom": true,
+  "supplierId": "C25741",
+  "manufacturerId": "0402WGF1003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100k"
+  }
+ },
+ "R202": {
+  "addIntoBom": true,
+  "supplierId": "C25741",
+  "manufacturerId": "0402WGF1003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "省電模式；改接 GND 為強制 PWM",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100k"
+  }
+ },
+ "R203": {
+  "addIntoBom": true,
+  "supplierId": "C44358",
+  "manufacturerId": "0402WGF3323TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "332k"
+  }
+ },
+ "R204": {
+  "addIntoBom": true,
+  "supplierId": "C25904",
+  "manufacturerId": "0402WGF5112TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "51.1k"
+  }
+ },
+ "R205": {
+  "addIntoBom": true,
+  "supplierId": "C25741",
+  "manufacturerId": "0402WGF1003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100k"
+  }
+ },
+ "R206": {
+  "addIntoBom": true,
+  "supplierId": "C25741",
+  "manufacturerId": "0402WGF1003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100k"
+  }
+ },
+ "R207": {
+  "addIntoBom": true,
+  "supplierId": "C25761",
+  "manufacturerId": "0402WGF1873TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "187k"
+  }
+ },
+ "R208": {
+  "addIntoBom": true,
+  "supplierId": "C25897",
+  "manufacturerId": "0402WGF4992TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "49.9k"
+  }
+ },
+ "R209": {
+  "addIntoBom": true,
+  "supplierId": "C850819",
+  "manufacturerId": "AT0402BRD0715K8L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "15.8k 0.1%"
+  }
+ },
+ "R210": {
+  "addIntoBom": true,
+  "supplierId": "C2692734",
+  "manufacturerId": "PTFR0402B4K99P9",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "4.99k 0.1%"
+  }
+ },
+ "R211": {
+  "addIntoBom": true,
+  "supplierId": "C25741",
+  "manufacturerId": "0402WGF1003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100k"
+  }
+ },
+ "R212": {
+  "addIntoBom": true,
+  "supplierId": "C25741",
+  "manufacturerId": "0402WGF1003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100k"
+  }
+ },
+ "TP201": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "3V3"
+  }
+ },
+ "TP202": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "3V3_AFE"
+  }
+ },
+ "TP203": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "V6"
+  }
+ },
+ "TP204": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "3V8"
+  }
+ },
+ "U201": {
+  "addIntoBom": true,
+  "supplierId": "C109322",
+  "manufacturerId": "TPS63070RNMR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "TPS63070"
+  }
+ },
+ "U202": {
+  "addIntoBom": true,
+  "supplierId": "C81563",
+  "manufacturerId": "TPS62132RGTR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "TPS62132"
+  }
+ },
+ "U203": {
+  "addIntoBom": true,
+  "supplierId": "C43590",
+  "manufacturerId": "TPS62130RGTR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "TPS62130"
+  }
+ },
+ "U204": {
+  "addIntoBom": true,
+  "supplierId": "C840111",
+  "manufacturerId": "TPS7A9001DSKR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "TPS7A90"
+  }
+ },
+ "C301": {
+  "addIntoBom": true,
+  "supplierId": "C19110",
+  "manufacturerId": "CL21B225KAFNNNE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "2.2uF/16V"
+  }
+ },
+ "C302": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C303": {
+  "addIntoBom": true,
+  "supplierId": "C19110",
+  "manufacturerId": "CL21B225KAFNNNE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "2.2uF/16V"
+  }
+ },
+ "C311": {
+  "addIntoBom": true,
+  "supplierId": "C19110",
+  "manufacturerId": "CL21B225KAFNNNE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "2.2uF/16V"
+  }
+ },
+ "C312": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C313": {
+  "addIntoBom": true,
+  "supplierId": "C19110",
+  "manufacturerId": "CL21B225KAFNNNE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "2.2uF/16V"
+  }
+ },
+ "C321": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C322": {
+  "addIntoBom": true,
+  "supplierId": "C237435",
+  "manufacturerId": "GRM188Z71A106MA73D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "10V",
+   "Value": "10uF/10V"
+  }
+ },
+ "R301": {
+  "addIntoBom": true,
+  "supplierId": "C25741",
+  "manufacturerId": "0402WGF1003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100k"
+  }
+ },
+ "R302": {
+  "addIntoBom": true,
+  "supplierId": "C850952",
+  "manufacturerId": "AT0402BRD0730K1L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "30.1k 0.1%"
+  }
+ },
+ "R303": {
+  "addIntoBom": true,
+  "supplierId": "C2693071",
+  "manufacturerId": "PTFR0402B13K3N9",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "13.3k 0.1%"
+  }
+ },
+ "R304": {
+  "addIntoBom": true,
+  "supplierId": "C852494",
+  "manufacturerId": "RT0402BRD0711K5L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "11.5k 0.1%"
+  }
+ },
+ "R305": {
+  "addIntoBom": true,
+  "supplierId": "C852494",
+  "manufacturerId": "RT0402BRD0711K5L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "11.5k 0.1%"
+  }
+ },
+ "R306": {
+  "addIntoBom": true,
+  "supplierId": "C25900",
+  "manufacturerId": "0402WGF4701TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "4.7k"
+  }
+ },
+ "R311": {
+  "addIntoBom": true,
+  "supplierId": "C25741",
+  "manufacturerId": "0402WGF1003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100k"
+  }
+ },
+ "R312": {
+  "addIntoBom": true,
+  "supplierId": "C850952",
+  "manufacturerId": "AT0402BRD0730K1L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "30.1k 0.1%"
+  }
+ },
+ "R313": {
+  "addIntoBom": true,
+  "supplierId": "C852920",
+  "manufacturerId": "RT0402BRD077K87L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "7.87k 0.1%"
+  }
+ },
+ "R314": {
+  "addIntoBom": true,
+  "supplierId": "C852920",
+  "manufacturerId": "RT0402BRD077K87L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "7.87k 0.1%"
+  }
+ },
+ "R315": {
+  "addIntoBom": true,
+  "supplierId": "C852920",
+  "manufacturerId": "RT0402BRD077K87L",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "7.87k 0.1%"
+  }
+ },
+ "R316": {
+  "addIntoBom": true,
+  "supplierId": "C25900",
+  "manufacturerId": "0402WGF4701TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "4.7k"
+  }
+ },
+ "R321": {
+  "addIntoBom": true,
+  "supplierId": "C25900",
+  "manufacturerId": "0402WGF4701TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "4.7k"
+  }
+ },
+ "R322": {
+  "addIntoBom": true,
+  "supplierId": "C25900",
+  "manufacturerId": "0402WGF4701TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "4.7k"
+  }
+ },
+ "TP301": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "VCCA"
+  }
+ },
+ "TP302": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "VCCB"
+  }
+ },
+ "U301": {
+  "addIntoBom": true,
+  "supplierId": "C2863998",
+  "manufacturerId": "TLV76701DRVR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "TLV76701"
+  }
+ },
+ "U302": {
+  "addIntoBom": true,
+  "supplierId": "C2863998",
+  "manufacturerId": "TLV76701DRVR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "TLV76701"
+  }
+ },
+ "U303": {
+  "addIntoBom": true,
+  "supplierId": "C478093",
+  "manufacturerId": "MCP4728T-E/UN",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "MCP4728"
+  }
+ },
+ "C401": {
+  "addIntoBom": true,
+  "supplierId": "C29936",
+  "manufacturerId": "CL10B105KA8NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "1uF"
+  }
+ },
+ "C402": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C403": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 U401 IN",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C404": {
+  "addIntoBom": true,
+  "supplierId": "C19110",
+  "manufacturerId": "CL21B225KAFNNNE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "有效值 >= 1uF",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "2.2uF/16V"
+  }
+ },
+ "C405": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C411": {
+  "addIntoBom": true,
+  "supplierId": "C237615",
+  "manufacturerId": "GRM188C71C475KE21D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "4.7uF/10V"
+  }
+ },
+ "C412": {
+  "addIntoBom": true,
+  "supplierId": "C29936",
+  "manufacturerId": "CL10B105KA8NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "1uF/10V"
+  }
+ },
+ "C413": {
+  "addIntoBom": true,
+  "supplierId": "C237615",
+  "manufacturerId": "GRM188C71C475KE21D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "4.7uF/10V"
+  }
+ },
+ "C414": {
+  "addIntoBom": true,
+  "supplierId": "C99228",
+  "manufacturerId": "0603B225K250NT",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "2.2uF/10V"
+  }
+ },
+ "C415": {
+  "addIntoBom": true,
+  "supplierId": "C237615",
+  "manufacturerId": "GRM188C71C475KE21D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "4.7uF/10V"
+  }
+ },
+ "C416": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C417": {
+  "addIntoBom": true,
+  "supplierId": "C95841",
+  "manufacturerId": "CL21B106KOQNNNE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "10uF/10V"
+  }
+ },
+ "D401": {
+  "addIntoBom": true,
+  "supplierId": "C23848",
+  "manufacturerId": "MBR0520LT1G",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "22 mA 時 VF <= 0.35 V；50 C 反向漏電典型 <= 100 uA（無保證值，Q-30）",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "MBR0520L"
+  }
+ },
+ "D411": {
+  "addIntoBom": true,
+  "supplierId": "C23848",
+  "manufacturerId": "MBR0520LT1G",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "開機箝位（陽極 AFE_VEE）；承受 >= 92 mA",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "MBR0520L"
+  }
+ },
+ "D412": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ES1D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "SET 開路保護（陰極 AFE_VEE）；矽二極體，承受 >= 150 mA",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "ES1D"
+  }
+ },
+ "FB401": {
+  "addIntoBom": true,
+  "supplierId": "C85833",
+  "manufacturerId": "BLM18KG601SN1D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "直流電阻 0.15 ohm（通路商資料）；50 mA 時壓降約 8 mV",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "600R@100MHz"
+  }
+ },
+ "R411": {
+  "addIntoBom": true,
+  "supplierId": "C45956",
+  "manufacturerId": "0402WGF3603TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "360k"
+  }
+ },
+ "R412": {
+  "addIntoBom": true,
+  "supplierId": "C324794",
+  "manufacturerId": "RC-02K4993FT",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "499k"
+  }
+ },
+ "R413": {
+  "addIntoBom": true,
+  "supplierId": "C25798",
+  "manufacturerId": "0402WGF7502TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "75k"
+  }
+ },
+ "R414": {
+  "addIntoBom": true,
+  "supplierId": "C270572",
+  "manufacturerId": "0402WGF9311TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "9.31k"
+  }
+ },
+ "R415": {
+  "addIntoBom": true,
+  "supplierId": "C270572",
+  "manufacturerId": "0402WGF9311TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "9.31k"
+  }
+ },
+ "TP401": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "VREF+"
+  }
+ },
+ "TP411": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "AFE_VEE"
+  }
+ },
+ "TP412": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "VNEG_2V1"
+  }
+ },
+ "U401": {
+  "addIntoBom": true,
+  "supplierId": "C2156866",
+  "manufacturerId": "REF3430IDBVR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "REF3430"
+  }
+ },
+ "U402": {
+  "addIntoBom": true,
+  "supplierId": "C129351",
+  "manufacturerId": "LM27761DSGR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "LM27761"
+  }
+ },
+ "U403": {
+  "addIntoBom": true,
+  "supplierId": "C580037",
+  "manufacturerId": "LT3090EDD#TRPBF",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "LT3090"
+  }
+ },
+ "C501": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C502": {
+  "addIntoBom": true,
+  "supplierId": "C1546",
+  "manufacturerId": "0402CG101J500NT",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "靠近 U501 第 7 腳",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100pF"
+  }
+ },
+ "C511": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C512": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C521": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C522": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "D501": {
+  "addIntoBom": false,
+  "supplierId": "C138714",
+  "manufacturerId": "TPD4E05U06DQAR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "ESD 預留；每線 0.5 pF；認明 TI 原廠",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "TPD4E05U06（不上件）"
+  }
+ },
+ "D503": {
+  "addIntoBom": false,
+  "supplierId": "C138714",
+  "manufacturerId": "TPD4E05U06DQAR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "ESD 預留；每線 0.5 pF；認明 TI 原廠",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "TPD4E05U06（不上件）"
+  }
+ },
+ "J501": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "通用排針，1x4 直插",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "排針 1x4 2.54mm"
+  }
+ },
+ "J502": {
+  "addIntoBom": true,
+  "supplierId": "C160404",
+  "manufacturerId": "SM04B-SRSS-TB(LF)(SN)",
+  "manufacturer": "JST",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "JST-SH 4P（Qwiic）"
+  }
+ },
+ "J503": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "通用排針，1x4 直插",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "排針 1x4 2.54mm"
+  }
+ },
+ "J504": {
+  "addIntoBom": true,
+  "supplierId": "C160404",
+  "manufacturerId": "SM04B-SRSS-TB(LF)(SN)",
+  "manufacturer": "JST",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "JST-SH 4P（Qwiic）"
+  }
+ },
+ "Q501": {
+  "addIntoBom": true,
+  "supplierId": "C82045",
+  "manufacturerId": "BSS138LT1G",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "BSS138LT1G"
+  }
+ },
+ "R501": {
+  "addIntoBom": true,
+  "supplierId": "C25764",
+  "manufacturerId": "0402WGF2003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "200k"
+  }
+ },
+ "R502": {
+  "addIntoBom": true,
+  "supplierId": "C25744",
+  "manufacturerId": "0402WGF1002TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "10k"
+  }
+ },
+ "R511": {
+  "addIntoBom": true,
+  "supplierId": "C25900",
+  "manufacturerId": "0402WGF4701TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "4.7k"
+  }
+ },
+ "R512": {
+  "addIntoBom": true,
+  "supplierId": "C25900",
+  "manufacturerId": "0402WGF4701TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "4.7k"
+  }
+ },
+ "R513": {
+  "addIntoBom": true,
+  "supplierId": "C25879",
+  "manufacturerId": "0402WGF2201TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "2.2k"
+  }
+ },
+ "R514": {
+  "addIntoBom": true,
+  "supplierId": "C25879",
+  "manufacturerId": "0402WGF2201TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "2.2k"
+  }
+ },
+ "R521": {
+  "addIntoBom": true,
+  "supplierId": "C25900",
+  "manufacturerId": "0402WGF4701TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "4.7k"
+  }
+ },
+ "R522": {
+  "addIntoBom": true,
+  "supplierId": "C25900",
+  "manufacturerId": "0402WGF4701TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "4.7k"
+  }
+ },
+ "R523": {
+  "addIntoBom": true,
+  "supplierId": "C25879",
+  "manufacturerId": "0402WGF2201TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "2.2k"
+  }
+ },
+ "R524": {
+  "addIntoBom": true,
+  "supplierId": "C25879",
+  "manufacturerId": "0402WGF2201TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "2.2k"
+  }
+ },
+ "R531": {
+  "addIntoBom": true,
+  "supplierId": "C25744",
+  "manufacturerId": "0402WGF1002TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "10k"
+  }
+ },
+ "R532": {
+  "addIntoBom": true,
+  "supplierId": "C25744",
+  "manufacturerId": "0402WGF1002TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "10k"
+  }
+ },
+ "R533": {
+  "addIntoBom": true,
+  "supplierId": "C25744",
+  "manufacturerId": "0402WGF1002TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "10k"
+  }
+ },
+ "R534": {
+  "addIntoBom": true,
+  "supplierId": "C25744",
+  "manufacturerId": "0402WGF1002TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "10k"
+  }
+ },
+ "TP501": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "XLAT_EN"
+  }
+ },
+ "U501": {
+  "addIntoBom": true,
+  "supplierId": "C123752",
+  "manufacturerId": "PCA9306DCTR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "PCA9306DCT"
+  }
+ },
+ "U502": {
+  "addIntoBom": true,
+  "supplierId": "C2653302",
+  "manufacturerId": "SN74CB3Q3125PWR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "SN74CB3Q3125"
+  }
+ },
+ "U503": {
+  "addIntoBom": true,
+  "supplierId": "C2653302",
+  "manufacturerId": "SN74CB3Q3125PWR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "SN74CB3Q3125"
+  }
+ },
+ "C601": {
+  "addIntoBom": true,
+  "supplierId": "C883563",
+  "manufacturerId": "GJM1555C1H4R0WB01D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.05pF",
+   "Voltage": "",
+   "Value": "4pF"
+  }
+ },
+ "C602": {
+  "addIntoBom": true,
+  "supplierId": "C72134",
+  "manufacturerId": "GJM1555C1H1R0WB01D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.05pF",
+   "Voltage": "",
+   "Value": "1pF"
+  }
+ },
+ "C603": {
+  "addIntoBom": true,
+  "supplierId": "C5454540",
+  "manufacturerId": "JZ030",
+  "manufacturer": "Knowles Voltronics",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "第 2 腳（轉子）接地；用陶瓷起子調整；不可波焊、不可塗鎖固漆",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "1.5-3pF"
+  }
+ },
+ "C604": {
+  "addIntoBom": true,
+  "supplierId": "C13533",
+  "manufacturerId": "CL05C331JB5NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "330pF"
+  }
+ },
+ "C605": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 U603 門檻腳",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C606": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 U603 門檻腳",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C607": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 U603 第 8 腳",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C611": {
+  "addIntoBom": true,
+  "supplierId": "C883563",
+  "manufacturerId": "GJM1555C1H4R0WB01D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.05pF",
+   "Voltage": "",
+   "Value": "4pF"
+  }
+ },
+ "C612": {
+  "addIntoBom": true,
+  "supplierId": "C72134",
+  "manufacturerId": "GJM1555C1H1R0WB01D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.05pF",
+   "Voltage": "",
+   "Value": "1pF"
+  }
+ },
+ "C613": {
+  "addIntoBom": true,
+  "supplierId": "C5454540",
+  "manufacturerId": "JZ030",
+  "manufacturer": "Knowles Voltronics",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "第 2 腳（轉子）接地；用陶瓷起子調整；不可波焊、不可塗鎖固漆",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "1.5-3pF"
+  }
+ },
+ "C614": {
+  "addIntoBom": true,
+  "supplierId": "C13533",
+  "manufacturerId": "CL05C331JB5NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "330pF"
+  }
+ },
+ "C615": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 U604 門檻腳",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C616": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 U604 門檻腳",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C617": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 U604 第 8 腳",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C621": {
+  "addIntoBom": true,
+  "supplierId": "C883563",
+  "manufacturerId": "GJM1555C1H4R0WB01D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.05pF",
+   "Voltage": "",
+   "Value": "4pF"
+  }
+ },
+ "C622": {
+  "addIntoBom": true,
+  "supplierId": "C72134",
+  "manufacturerId": "GJM1555C1H1R0WB01D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.05pF",
+   "Voltage": "",
+   "Value": "1pF"
+  }
+ },
+ "C623": {
+  "addIntoBom": true,
+  "supplierId": "C5454540",
+  "manufacturerId": "JZ030",
+  "manufacturer": "Knowles Voltronics",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "第 2 腳（轉子）接地；用陶瓷起子調整；不可波焊、不可塗鎖固漆",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "1.5-3pF"
+  }
+ },
+ "C624": {
+  "addIntoBom": true,
+  "supplierId": "C13533",
+  "manufacturerId": "CL05C331JB5NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "330pF"
+  }
+ },
+ "C625": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 U605 門檻腳",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C626": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 U605 門檻腳",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C627": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 U605 第 8 腳",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C631": {
+  "addIntoBom": true,
+  "supplierId": "C883563",
+  "manufacturerId": "GJM1555C1H4R0WB01D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.05pF",
+   "Voltage": "",
+   "Value": "4pF"
+  }
+ },
+ "C632": {
+  "addIntoBom": true,
+  "supplierId": "C72134",
+  "manufacturerId": "GJM1555C1H1R0WB01D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.05pF",
+   "Voltage": "",
+   "Value": "1pF"
+  }
+ },
+ "C633": {
+  "addIntoBom": true,
+  "supplierId": "C5454540",
+  "manufacturerId": "JZ030",
+  "manufacturer": "Knowles Voltronics",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "第 2 腳（轉子）接地；用陶瓷起子調整；不可波焊、不可塗鎖固漆",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "1.5-3pF"
+  }
+ },
+ "C634": {
+  "addIntoBom": true,
+  "supplierId": "C13533",
+  "manufacturerId": "CL05C331JB5NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "330pF"
+  }
+ },
+ "C635": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 U606 門檻腳",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C636": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 U606 門檻腳",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C637": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 U606 第 8 腳",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C641": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C642": {
+  "addIntoBom": true,
+  "supplierId": "C29936",
+  "manufacturerId": "CL10B105KA8NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "1uF"
+  }
+ },
+ "C643": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C644": {
+  "addIntoBom": true,
+  "supplierId": "C29936",
+  "manufacturerId": "CL10B105KA8NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "1uF"
+  }
+ },
+ "C651": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C652": {
+  "addIntoBom": true,
+  "supplierId": "C29936",
+  "manufacturerId": "CL10B105KA8NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "1uF"
+  }
+ },
+ "C653": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C654": {
+  "addIntoBom": true,
+  "supplierId": "C29936",
+  "manufacturerId": "CL10B105KA8NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "1uF"
+  }
+ },
+ "R601": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "MCU0805MD5104BP500",
+  "manufacturer": "Vishay",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "LCSC 無貨；DigiKey 可購",
+   "TCR": "25 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "5.1M 0.1%"
+  }
+ },
+ "R602": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "MCU0805MD5104BP500",
+  "manufacturer": "Vishay",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "LCSC 無貨；DigiKey 可購",
+   "TCR": "25 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "5.1M 0.1%"
+  }
+ },
+ "R603": {
+  "addIntoBom": true,
+  "supplierId": "C25076",
+  "manufacturerId": "0402WGF1000TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100"
+  }
+ },
+ "R604": {
+  "addIntoBom": true,
+  "supplierId": "C25105",
+  "manufacturerId": "0402WGF330JTCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "33"
+  }
+ },
+ "R605": {
+  "addIntoBom": true,
+  "supplierId": "C25105",
+  "manufacturerId": "0402WGF330JTCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "33"
+  }
+ },
+ "R611": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "MCU0805MD5104BP500",
+  "manufacturer": "Vishay",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "LCSC 無貨；DigiKey 可購",
+   "TCR": "25 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "5.1M 0.1%"
+  }
+ },
+ "R612": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "MCU0805MD5104BP500",
+  "manufacturer": "Vishay",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "LCSC 無貨；DigiKey 可購",
+   "TCR": "25 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "5.1M 0.1%"
+  }
+ },
+ "R613": {
+  "addIntoBom": true,
+  "supplierId": "C25076",
+  "manufacturerId": "0402WGF1000TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100"
+  }
+ },
+ "R614": {
+  "addIntoBom": true,
+  "supplierId": "C25105",
+  "manufacturerId": "0402WGF330JTCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "33"
+  }
+ },
+ "R615": {
+  "addIntoBom": true,
+  "supplierId": "C25105",
+  "manufacturerId": "0402WGF330JTCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "33"
+  }
+ },
+ "R621": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "MCU0805MD5104BP500",
+  "manufacturer": "Vishay",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "LCSC 無貨；DigiKey 可購",
+   "TCR": "25 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "5.1M 0.1%"
+  }
+ },
+ "R622": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "MCU0805MD5104BP500",
+  "manufacturer": "Vishay",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "LCSC 無貨；DigiKey 可購",
+   "TCR": "25 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "5.1M 0.1%"
+  }
+ },
+ "R623": {
+  "addIntoBom": true,
+  "supplierId": "C25076",
+  "manufacturerId": "0402WGF1000TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100"
+  }
+ },
+ "R624": {
+  "addIntoBom": true,
+  "supplierId": "C25105",
+  "manufacturerId": "0402WGF330JTCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "33"
+  }
+ },
+ "R625": {
+  "addIntoBom": true,
+  "supplierId": "C25105",
+  "manufacturerId": "0402WGF330JTCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "33"
+  }
+ },
+ "R631": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "MCU0805MD5104BP500",
+  "manufacturer": "Vishay",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "LCSC 無貨；DigiKey 可購",
+   "TCR": "25 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "5.1M 0.1%"
+  }
+ },
+ "R632": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "MCU0805MD5104BP500",
+  "manufacturer": "Vishay",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "LCSC 無貨；DigiKey 可購",
+   "TCR": "25 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "5.1M 0.1%"
+  }
+ },
+ "R633": {
+  "addIntoBom": true,
+  "supplierId": "C25076",
+  "manufacturerId": "0402WGF1000TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100"
+  }
+ },
+ "R634": {
+  "addIntoBom": true,
+  "supplierId": "C25105",
+  "manufacturerId": "0402WGF330JTCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "33"
+  }
+ },
+ "R635": {
+  "addIntoBom": true,
+  "supplierId": "C25105",
+  "manufacturerId": "0402WGF330JTCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "33"
+  }
+ },
+ "TP601": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "ADC_SDA_A"
+  }
+ },
+ "TP611": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "ADC_SCL_A"
+  }
+ },
+ "TP621": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "ADC_SDA_B"
+  }
+ },
+ "TP631": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "ADC_SCL_B"
+  }
+ },
+ "U601": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "LTC6269IMS8E#PBF",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "或 LTC6269HMS8E#PBF；不可用 -10 版（增益 1 不穩定）",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "LTC6269IMS8E"
+  }
+ },
+ "U602": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "LTC6269IMS8E#PBF",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "或 LTC6269HMS8E#PBF；不可用 -10 版（增益 1 不穩定）",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "LTC6269IMS8E"
+  }
+ },
+ "U603": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "MAX962ESA+T",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "MAX962ESA+"
+  }
+ },
+ "U604": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "MAX962ESA+T",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "MAX962ESA+"
+  }
+ },
+ "U605": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "MAX962ESA+T",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "MAX962ESA+"
+  }
+ },
+ "U606": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "MAX962ESA+T",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "MAX962ESA+"
+  }
+ },
+ "C701": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C702": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C703": {
+  "addIntoBom": true,
+  "supplierId": "C237615",
+  "manufacturerId": "GRM188C71C475KE21D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "4.7uF/10V"
+  }
+ },
+ "C704": {
+  "addIntoBom": true,
+  "supplierId": "C237615",
+  "manufacturerId": "GRM188C71C475KE21D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "4.7uF/10V"
+  }
+ },
+ "C721": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C722": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C723": {
+  "addIntoBom": true,
+  "supplierId": "C237615",
+  "manufacturerId": "GRM188C71C475KE21D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "4.7uF/10V"
+  }
+ },
+ "C724": {
+  "addIntoBom": true,
+  "supplierId": "C237615",
+  "manufacturerId": "GRM188C71C475KE21D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "4.7uF/10V"
+  }
+ },
+ "C741": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C742": {
+  "addIntoBom": true,
+  "supplierId": "C29936",
+  "manufacturerId": "CL10B105KA8NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "1uF"
+  }
+ },
+ "R701": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB133V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "13k 0.1%"
+  }
+ },
+ "R702": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB202V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "2k 0.1%"
+  }
+ },
+ "R703": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB202V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "2k 0.1%"
+  }
+ },
+ "R704": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB302V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "3k 0.1%"
+  }
+ },
+ "R705": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB133V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "13k 0.1%"
+  }
+ },
+ "R706": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB202V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "2k 0.1%"
+  }
+ },
+ "R707": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB202V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "2k 0.1%"
+  }
+ },
+ "R708": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB302V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "3k 0.1%"
+  }
+ },
+ "R709": {
+  "addIntoBom": true,
+  "supplierId": "C723637",
+  "manufacturerId": "RT0603BRD0720KL",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "20k 0.1%"
+  }
+ },
+ "R710": {
+  "addIntoBom": true,
+  "supplierId": "C723637",
+  "manufacturerId": "RT0603BRD0720KL",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "20k 0.1%"
+  }
+ },
+ "R711": {
+  "addIntoBom": true,
+  "supplierId": "C25741",
+  "manufacturerId": "0402WGF1003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100k"
+  }
+ },
+ "R712": {
+  "addIntoBom": true,
+  "supplierId": "C25101",
+  "manufacturerId": "0402WGF220KTCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "2.2"
+  }
+ },
+ "R713": {
+  "addIntoBom": true,
+  "supplierId": "C25101",
+  "manufacturerId": "0402WGF220KTCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "2.2"
+  }
+ },
+ "R721": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB133V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "13k 0.1%"
+  }
+ },
+ "R722": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB202V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "2k 0.1%"
+  }
+ },
+ "R723": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB202V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "2k 0.1%"
+  }
+ },
+ "R724": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB302V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "3k 0.1%"
+  }
+ },
+ "R725": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB133V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "13k 0.1%"
+  }
+ },
+ "R726": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB202V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "2k 0.1%"
+  }
+ },
+ "R727": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB202V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "2k 0.1%"
+  }
+ },
+ "R728": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "ERA-3ARB302V",
+  "manufacturer": "Panasonic",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "10 ppm/K",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "3k 0.1%"
+  }
+ },
+ "R729": {
+  "addIntoBom": true,
+  "supplierId": "C723637",
+  "manufacturerId": "RT0603BRD0720KL",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "20k 0.1%"
+  }
+ },
+ "R730": {
+  "addIntoBom": true,
+  "supplierId": "C723637",
+  "manufacturerId": "RT0603BRD0720KL",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "20k 0.1%"
+  }
+ },
+ "R731": {
+  "addIntoBom": true,
+  "supplierId": "C25741",
+  "manufacturerId": "0402WGF1003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "100k"
+  }
+ },
+ "R732": {
+  "addIntoBom": true,
+  "supplierId": "C25101",
+  "manufacturerId": "0402WGF220KTCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "2.2"
+  }
+ },
+ "R733": {
+  "addIntoBom": true,
+  "supplierId": "C25101",
+  "manufacturerId": "0402WGF220KTCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "2.2"
+  }
+ },
+ "TP701": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "VTH_A_70"
+  }
+ },
+ "TP702": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "VTH_A_30"
+  }
+ },
+ "TP721": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "VTH_B_70"
+  }
+ },
+ "TP722": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "VTH_B_30"
+  }
+ },
+ "U701": {
+  "addIntoBom": true,
+  "supplierId": "C2673443",
+  "manufacturerId": "TMUX1574PWR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "TMUX1574"
+  }
+ },
+ "U702": {
+  "addIntoBom": true,
+  "supplierId": "C2673443",
+  "manufacturerId": "TMUX1574PWR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "TMUX1574"
+  }
+ },
+ "U703": {
+  "addIntoBom": true,
+  "supplierId": "C529552",
+  "manufacturerId": "OPA4376AIPWR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "OPA4376"
+  }
+ },
+ "C801": {
+  "addIntoBom": true,
+  "supplierId": "C99228",
+  "manufacturerId": "0603B225K250NT",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 VCAP1（43 腳）；ESR < 100 mohm",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "2.2uF"
+  }
+ },
+ "C802": {
+  "addIntoBom": true,
+  "supplierId": "C99228",
+  "manufacturerId": "0603B225K250NT",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 VCAP2（79 腳）；ESR < 100 mohm",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "2.2uF"
+  }
+ },
+ "C803": {
+  "addIntoBom": true,
+  "supplierId": "C99228",
+  "manufacturerId": "0603B225K250NT",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 VCAP3（98 腳）；ESR < 100 mohm",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "2.2uF"
+  }
+ },
+ "C804": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 DVDD（120 腳）；ESR < 100 mohm",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C805": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C806": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C807": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C808": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C809": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C810": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C811": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C812": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C813": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C814": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C815": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C816": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C817": {
+  "addIntoBom": true,
+  "supplierId": "C237615",
+  "manufacturerId": "GRM188C71C475KE21D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "4.7uF"
+  }
+ },
+ "C818": {
+  "addIntoBom": true,
+  "supplierId": "C237615",
+  "manufacturerId": "GRM188C71C475KE21D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "4.7uF"
+  }
+ },
+ "C819": {
+  "addIntoBom": true,
+  "supplierId": "C29936",
+  "manufacturerId": "CL10B105KA8NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "1uF"
+  }
+ },
+ "C820": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C821": {
+  "addIntoBom": true,
+  "supplierId": "C29936",
+  "manufacturerId": "CL10B105KA8NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "1uF"
+  }
+ },
+ "C822": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C823": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C824": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C825": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C826": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C827": {
+  "addIntoBom": true,
+  "supplierId": "C237615",
+  "manufacturerId": "GRM188C71C475KE21D",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7S",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "16V",
+   "Value": "4.7uF"
+  }
+ },
+ "C828": {
+  "addIntoBom": true,
+  "supplierId": "C29936",
+  "manufacturerId": "CL10B105KA8NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "1uF"
+  }
+ },
+ "C829": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C830": {
+  "addIntoBom": true,
+  "supplierId": "C29936",
+  "manufacturerId": "CL10B105KA8NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "25V",
+   "Value": "1uF"
+  }
+ },
+ "C831": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C832": {
+  "addIntoBom": true,
+  "supplierId": "C32949",
+  "manufacturerId": "CL05C100JB5NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "依實板寄生電容調整",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "10pF"
+  }
+ },
+ "C833": {
+  "addIntoBom": true,
+  "supplierId": "C32949",
+  "manufacturerId": "CL05C100JB5NNNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "依實板寄生電容調整",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "10pF"
+  }
+ },
+ "C834": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "靠近 NRST 腳",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "R801": {
+  "addIntoBom": true,
+  "supplierId": "C25744",
+  "manufacturerId": "0402WGF1002TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "10k"
+  }
+ },
+ "R802": {
+  "addIntoBom": true,
+  "supplierId": "C25744",
+  "manufacturerId": "0402WGF1002TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "10k"
+  }
+ },
+ "SW801": {
+  "addIntoBom": true,
+  "supplierId": "C318884",
+  "manufacturerId": "TS-1187A-B-A-B",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "RESET"
+  }
+ },
+ "SW802": {
+  "addIntoBom": true,
+  "supplierId": "C318884",
+  "manufacturerId": "TS-1187A-B-A-B",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "BOOT0"
+  }
+ },
+ "TP801": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "VCORE"
+  }
+ },
+ "U801": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "STM32H7S3Z8T6",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "STM32H7R3Z8T6（同腳位）",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "STM32H7S3Z8T6"
+  }
+ },
+ "Y801": {
+  "addIntoBom": true,
+  "supplierId": "C284163",
+  "manufacturerId": "TXM24M0004252BBCEO00T",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "CL 8 pF、ESR 最大 55 ohm、+-10/30 ppm",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "24MHz 8pF"
+  }
+ },
+ "C841": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C842": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C843": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C844": {
+  "addIntoBom": false,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "C845": {
+  "addIntoBom": true,
+  "supplierId": "C307331",
+  "manufacturerId": "CL05B104KB54PNC",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "X7R",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "100nF"
+  }
+ },
+ "D801": {
+  "addIntoBom": true,
+  "supplierId": "C2986030",
+  "manufacturerId": "19-217/G7C-AN1P2/6T",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "電源（綠）"
+  }
+ },
+ "D802": {
+  "addIntoBom": true,
+  "supplierId": "C2986030",
+  "manufacturerId": "19-217/G7C-AN1P2/6T",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "狀態（綠）"
+  }
+ },
+ "D803": {
+  "addIntoBom": true,
+  "supplierId": "C2286",
+  "manufacturerId": "KT-0603R",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "錯誤（紅）"
+  }
+ },
+ "J801": {
+  "addIntoBom": true,
+  "supplierId": "C448647",
+  "manufacturerId": "FTSH-105-01-L-DV-K-TR",
+  "manufacturer": "Samtec",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "SWD 2x5 1.27mm"
+  }
+ },
+ "J802": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "通用排針，1x3 直插",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "排針 1x3 2.54mm"
+  }
+ },
+ "R811": {
+  "addIntoBom": true,
+  "supplierId": "C723637",
+  "manufacturerId": "RT0603BRD0720KL",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "20k 0.1%"
+  }
+ },
+ "R812": {
+  "addIntoBom": true,
+  "supplierId": "C723637",
+  "manufacturerId": "RT0603BRD0720KL",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "20k 0.1%"
+  }
+ },
+ "R813": {
+  "addIntoBom": true,
+  "supplierId": "C723637",
+  "manufacturerId": "RT0603BRD0720KL",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "20k 0.1%"
+  }
+ },
+ "R814": {
+  "addIntoBom": true,
+  "supplierId": "C723637",
+  "manufacturerId": "RT0603BRD0720KL",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "20k 0.1%"
+  }
+ },
+ "R815": {
+  "addIntoBom": true,
+  "supplierId": "C25764",
+  "manufacturerId": "0402WGF2003TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "200k"
+  }
+ },
+ "R816": {
+  "addIntoBom": true,
+  "supplierId": "C25897",
+  "manufacturerId": "0402WGF4992TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "49.9k"
+  }
+ },
+ "R817": {
+  "addIntoBom": true,
+  "supplierId": "C723637",
+  "manufacturerId": "RT0603BRD0720KL",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "20k 0.1%"
+  }
+ },
+ "R818": {
+  "addIntoBom": true,
+  "supplierId": "C723637",
+  "manufacturerId": "RT0603BRD0720KL",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "0.1%",
+   "Voltage": "",
+   "Value": "20k 0.1%"
+  }
+ },
+ "R821": {
+  "addIntoBom": true,
+  "supplierId": "C11702",
+  "manufacturerId": "0402WGF1001TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "1k"
+  }
+ },
+ "R822": {
+  "addIntoBom": true,
+  "supplierId": "C11702",
+  "manufacturerId": "0402WGF1001TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "1k"
+  }
+ },
+ "R823": {
+  "addIntoBom": true,
+  "supplierId": "C11702",
+  "manufacturerId": "0402WGF1001TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "1k"
+  }
+ },
+ "R824": {
+  "addIntoBom": true,
+  "supplierId": "C11702",
+  "manufacturerId": "0402WGF1001TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "1k"
+  }
+ },
+ "R825": {
+  "addIntoBom": true,
+  "supplierId": "C11702",
+  "manufacturerId": "0402WGF1001TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "1k"
+  }
+ },
+ "R831": {
+  "addIntoBom": false,
+  "supplierId": "C25744",
+  "manufacturerId": "0402WGF1002TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "10k"
+  }
+ },
+ "R832": {
+  "addIntoBom": false,
+  "supplierId": "C25105",
+  "manufacturerId": "0402WGF330JTCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "33"
+  }
+ },
+ "TP802": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "ADC_SPARE"
+  }
+ },
+ "TP803": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "DBG_IO0"
+  }
+ },
+ "TP804": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "DBG_IO1"
+  }
+ },
+ "U802": {
+  "addIntoBom": false,
+  "supplierId": "C179173",
+  "manufacturerId": "W25Q32JVSSIQ",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "W25Q32JV（不上件）"
+  }
+ },
+ "C901": {
+  "addIntoBom": true,
+  "supplierId": "C282239",
+  "manufacturerId": "CC0402JRNPO9BN391",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "靠近 J901；濾除雜訊（AN5225 14.2）",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "390pF"
+  }
+ },
+ "C902": {
+  "addIntoBom": true,
+  "supplierId": "C282239",
+  "manufacturerId": "CC0402JRNPO9BN391",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "C0G",
+   "Note": "靠近 J901；濾除雜訊（AN5225 14.2）",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "50V",
+   "Value": "390pF"
+  }
+ },
+ "D901": {
+  "addIntoBom": false,
+  "supplierId": "C138714",
+  "manufacturerId": "TPD4E05U06DQAR",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "ESD 預留；每線 0.5 pF；認明 TI 原廠；緊靠 J901",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "TPD4E05U06（不上件）"
+  }
+ },
+ "J901": {
+  "addIntoBom": true,
+  "supplierId": "C5184243",
+  "manufacturerId": "USB4105-GF-A-120",
+  "manufacturer": "GCT",
+  "other": {
+   "Alternate": "USB4105-GF-A（C3020560，固定腳 0.95 mm，封裝相同）",
+   "Dielectric": "",
+   "Note": "",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "USB4105-GF-A-120"
+  }
+ },
+ "R901": {
+  "addIntoBom": false,
+  "supplierId": "C25905",
+  "manufacturerId": "0402WGF5101TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "預設不上件；要改用外接 Rd 時上件，並拆掉 R903",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "5.1k"
+  }
+ },
+ "R902": {
+  "addIntoBom": false,
+  "supplierId": "C25905",
+  "manufacturerId": "0402WGF5101TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "預設不上件；要改用外接 Rd 時上件，並拆掉 R904",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "5.1k"
+  }
+ },
+ "R903": {
+  "addIntoBom": true,
+  "supplierId": "C17168",
+  "manufacturerId": "0402WGF0000TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "預設上件；MCU 內部提供 Rd",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "0"
+  }
+ },
+ "R904": {
+  "addIntoBom": true,
+  "supplierId": "C17168",
+  "manufacturerId": "0402WGF0000TCE",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "預設上件；MCU 內部提供 Rd",
+   "TCR": "",
+   "Tolerance": "1%",
+   "Voltage": "",
+   "Value": "0"
+  }
+ },
+ "TP901": {
+  "addIntoBom": true,
+  "supplierId": "",
+  "manufacturerId": "",
+  "manufacturer": "",
+  "other": {
+   "Alternate": "",
+   "Dielectric": "",
+   "Note": "測試點",
+   "TCR": "",
+   "Tolerance": "",
+   "Voltage": "",
+   "Value": "VBUS"
+  }
+ }
+}

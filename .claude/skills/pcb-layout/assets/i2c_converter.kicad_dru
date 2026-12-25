@@ -1,0 +1,40 @@
+(version 1)
+# Custom rules for the I2C converter board (JLCPCB 4-layer, 1 oz, JLC04161H-7628).
+# Copy to hardware/kicad/I2C_Converter_Board.kicad_dru. KiCad applies the LAST matching rule, so keep the general
+# fabrication rules first. Sources: .claude/skills/pcb-layout/references/jlcpcb.md and board-i2c-converter.md.
+
+# ---- Fabrication: recommended values, not the absolute limits of the board house ----
+(rule "fab track width" (constraint track_width (min 0.127mm)))
+(rule "fab clearance" (constraint clearance (min 0.127mm)))
+(rule "fab via size" (condition "A.Type == 'Via'") (constraint hole_size (min 0.2mm)) (constraint annular_width (min 0.125mm)))
+(rule "fab hole to copper" (constraint hole_clearance (min 0.2mm)))
+# USB4105 land pattern: 0.194 mm between the GND pads and the locating holes, as drawn by GCT
+(rule "fab hole to copper J901" (condition "A.memberOfFootprint('J901') && B.memberOfFootprint('J901')") (constraint hole_clearance (min 0.19mm)))
+(rule "fab hole to hole" (constraint hole_to_hole (min 0.2mm)))
+(rule "fab pad hole to pad hole" (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Parent != B.Parent") (constraint hole_to_hole (min 0.45mm)))
+(rule "fab routed edge" (constraint edge_clearance (min 0.3mm)))
+
+# ---- Power: prefer zones. Warnings, because sense and divider branches of the same net may be thin ----
+(rule "input power" (severity warning) (condition "A.NetName == 'VBUS' || A.NetName == 'DCIN' || A.NetName == 'VSYS'") (constraint track_width (min 0.5mm)))
+(rule "main rails" (severity warning) (condition "A.NetName == 'V6' || A.NetName == '*3V8' || A.NetName == '3V3_AFE' || A.NetName == 'AFE_VEE'") (constraint track_width (min 0.25mm)))
+(rule "dcin spacing" (condition "A.NetName == 'DCIN' && A.Type != 'Pad' && B.Type != 'Pad'") (constraint clearance (min 0.2mm)))
+
+# ---- USB 2.0 HS: 90 ohm on JLC04161H-7628. Needs the nets renamed to USB_D+ / USB_D- ----
+# Gap errors at the J901 pads are expected (pad pitch 0.5 mm): exclude those in the DRC window. Do not add an
+# intersectsCourtyard('J901') exception: KiCad 10.0.5 then applies it to the whole pair and misses real errors.
+(rule "usb pair" (condition "A.inDiffPair('*USB_D')")
+  (constraint track_width (min 0.235mm) (opt 0.247mm) (max 0.26mm))
+  (constraint diff_pair_gap (min 0.14mm) (opt 0.152mm) (max 0.165mm))
+  (constraint diff_pair_uncoupled (max 10mm)))
+(rule "usb pair spacing" (condition "A.inDiffPair('*USB_D') && !B.inDiffPair('*USB_D') && B.NetName != 'GND' && A.Type == 'Track' && B.Type == 'Track'") (constraint clearance (min 0.5mm)))
+
+# ---- High-impedance attenuator nodes (5.1 Mohm): about 0.3 pF is left for the track once L2 is cut out ----
+# 10 mm counts the track inside the pads too; outside the pads the limit is 6 mm (check_placement.py)
+(rule "afe node" (condition "A.NetName == 'Net-(U601?-+)' || A.NetName == 'Net-(U602?-+)'")
+  (constraint track_width (min 0.127mm) (max 0.2mm))
+  (constraint via_count (max 0))
+  (constraint length (max 10mm)))
+(rule "afe node spacing" (condition "(A.NetName == 'Net-(U601?-+)' || A.NetName == 'Net-(U602?-+)') && A.Type == 'Track' && B.Type == 'Track' && A.NetName != B.NetName") (constraint clearance (min 0.3mm)))
+
+# ---- Buck switch nodes: stay on one layer, away from analog ----
+(rule "switch node" (condition "A.NetName == 'Net-(L202-Pad1)' || A.NetName == 'Net-(L203-Pad1)' || A.NetName == 'Net-(U201-L1)' || A.NetName == 'Net-(U201-L2)'") (constraint via_count (max 0)))
