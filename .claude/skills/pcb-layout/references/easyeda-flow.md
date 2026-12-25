@@ -2,7 +2,7 @@
 
 本機版本 4.1.140。文件：<https://prodocs.easyeda.com/en/>
 
-**狀態（2026-12-25）：匯入成功並驗證。** 工程在 `Documents/EasyEDA-Pro/projects/I2C-Converter-Board/`（`.eprj3` 資料夾，只在本機）。零件還排成格子，尚未佈局。驗證結果見第 2 節。
+**狀態（2026-12-25）：匯入成功並驗證。** 工程在 `Documents/EasyEDA-Pro/projects/I2C-Converter-Board/`（`.eprj3` 資料夾）；repo 內的備份在 `hardware/easyeda/I2C-Converter-Board/`。擺件、走線 v1 與絲印已完成。**備份不會自動同步**：每次改完工程並關閉後，要整個資料夾重新複製並 commit；還原時把資料夾複製回 `projects/`，不要直接在 repo 裡開啟。驗證結果見第 2 節。
 
 ## 目錄
 1. 匯入與比對

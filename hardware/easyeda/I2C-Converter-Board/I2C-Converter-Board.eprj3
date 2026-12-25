@@ -1,0 +1,378 @@
+{
+  "name": "I2C-Converter-Board",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-25 10:06:53",
+  "updated_at": "2026-12-25 10:06:53",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "ab7debdafb72cfa5",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "6b20ca50210c000f": {
+        "uuid": "6b20ca50210c000f",
+        "title": "Board1",
+        "zIndex": 1
+      },
+      "d98f7041ccb33d3b": {
+        "uuid": "d98f7041ccb33d3b",
+        "title": "I2C_Converter_Board",
+        "zIndex": -1
+      }
+    },
+    "schematics": {
+      "e1dbf248a384be29": {
+        "uuid": "e1dbf248a384be29",
+        "name": "afe",
+        "board": "",
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164432987
+      },
+      "ff4b3b7a4faed294": {
+        "uuid": "ff4b3b7a4faed294",
+        "name": "i2c",
+        "board": "",
+        "source": "",
+        "version": "1798164485273",
+        "updateTime": 1798164485273
+      },
+      "eedf52257c165b9d": {
+        "uuid": "eedf52257c165b9d",
+        "name": "I2C_Converter_Board",
+        "board": "d98f7041ccb33d3b",
+        "source": "",
+        "version": "1798164698989",
+        "updateTime": 1798164698989
+      },
+      "cc93d8cbf79dec51": {
+        "uuid": "cc93d8cbf79dec51",
+        "name": "mcu",
+        "board": "",
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433096
+      },
+      "f3826f65212b8112": {
+        "uuid": "f3826f65212b8112",
+        "name": "mcu_io",
+        "board": "",
+        "source": "",
+        "version": "1798164490683",
+        "updateTime": 1798164490683
+      },
+      "c8c46d5cb6eddd00": {
+        "uuid": "c8c46d5cb6eddd00",
+        "name": "pwr_analog",
+        "board": "",
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433152
+      },
+      "f910abe4b307b965": {
+        "uuid": "f910abe4b307b965",
+        "name": "pwr_input",
+        "board": "",
+        "source": "",
+        "version": "1798164493641",
+        "updateTime": 1798164493641
+      },
+      "595392215397b3c9": {
+        "uuid": "595392215397b3c9",
+        "name": "pwr_rails",
+        "board": "",
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433168
+      },
+      "ff0ffc485da2809f": {
+        "uuid": "ff0ffc485da2809f",
+        "name": "pwr_vccx",
+        "board": "",
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433176
+      },
+      "384d9e0ee597db59": {
+        "uuid": "384d9e0ee597db59",
+        "name": "Schematic1",
+        "board": "6b20ca50210c000f",
+        "source": "",
+        "version": "1798164425424",
+        "updateTime": 1798164425424
+      },
+      "27d304f54e75c9ef": {
+        "uuid": "27d304f54e75c9ef",
+        "name": "thr",
+        "board": "",
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433227
+      },
+      "7e09e8d0363bf21a": {
+        "uuid": "7e09e8d0363bf21a",
+        "name": "usb",
+        "board": "",
+        "source": "",
+        "version": "1798164498991",
+        "updateTime": 1798164498991
+      }
+    },
+    "sheets": {
+      "62553d96cc06f08e": {
+        "uuid": "62553d96cc06f08e",
+        "title": "afe",
+        "schematic_uuid": "e1dbf248a384be29",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164432987
+      },
+      "f3d23ac156d17c88": {
+        "uuid": "f3d23ac156d17c88",
+        "title": "i2c",
+        "schematic_uuid": "ff4b3b7a4faed294",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798164485273",
+        "updateTime": 1798164485273
+      },
+      "644d89d2eb97724b": {
+        "uuid": "644d89d2eb97724b",
+        "title": "I2C_Converter_Board",
+        "schematic_uuid": "eedf52257c165b9d",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798164698989",
+        "updateTime": 1798164698989
+      },
+      "f0f93ae80c62ba00": {
+        "uuid": "f0f93ae80c62ba00",
+        "title": "mcu",
+        "schematic_uuid": "cc93d8cbf79dec51",
+        "zIndex": 4,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433096
+      },
+      "7b6b859c98ee5cfe": {
+        "uuid": "7b6b859c98ee5cfe",
+        "title": "mcu_io",
+        "schematic_uuid": "f3826f65212b8112",
+        "zIndex": 5,
+        "source": "",
+        "version": "1798164490683",
+        "updateTime": 1798164490683
+      },
+      "37bc8eb977e76438": {
+        "uuid": "37bc8eb977e76438",
+        "title": "pwr_analog",
+        "schematic_uuid": "c8c46d5cb6eddd00",
+        "zIndex": 6,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433152
+      },
+      "ee2b37cd01208c80": {
+        "uuid": "ee2b37cd01208c80",
+        "title": "pwr_input",
+        "schematic_uuid": "f910abe4b307b965",
+        "zIndex": 7,
+        "source": "",
+        "version": "1798164493641",
+        "updateTime": 1798164493641
+      },
+      "3b29dfc527edf139": {
+        "uuid": "3b29dfc527edf139",
+        "title": "pwr_rails",
+        "schematic_uuid": "595392215397b3c9",
+        "zIndex": 8,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433168
+      },
+      "a2ca9598fb544406": {
+        "uuid": "a2ca9598fb544406",
+        "title": "pwr_vccx",
+        "schematic_uuid": "ff0ffc485da2809f",
+        "zIndex": 9,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433176
+      },
+      "6ffb986ba5ceede7": {
+        "uuid": "6ffb986ba5ceede7",
+        "title": "P1",
+        "schematic_uuid": "384d9e0ee597db59",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798164425424",
+        "updateTime": 1798164425424
+      },
+      "6a03c7904a0a52aa": {
+        "uuid": "6a03c7904a0a52aa",
+        "title": "thr",
+        "schematic_uuid": "27d304f54e75c9ef",
+        "zIndex": 10,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433227
+      },
+      "8441962b83b7b3ce": {
+        "uuid": "8441962b83b7b3ce",
+        "title": "usb",
+        "schematic_uuid": "7e09e8d0363bf21a",
+        "zIndex": 11,
+        "source": "",
+        "version": "1798164498991",
+        "updateTime": 1798164498991
+      }
+    },
+    "pcbs": {
+      "44212a64a458a4c2": {
+        "uuid": "44212a64a458a4c2",
+        "title": "I2C_Converter_Board",
+        "board": "d98f7041ccb33d3b",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798182155963",
+        "updateTime": 1798182155963
+      },
+      "185d6806a32f0402": {
+        "uuid": "185d6806a32f0402",
+        "title": "PCB1",
+        "board": "6b20ca50210c000f",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798164424278",
+        "updateTime": 1798164424278
+      }
+    },
+    "panels": {
+      "4a0ec666258f4e19": {
+        "uuid": "4a0ec666258f4e19",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {
+      "540a18aaecce3cad": {
+        "uuid": "540a18aaecce3cad",
+        "title": "afe",
+        "docType": 17,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164432992
+      },
+      "aaf606c8c5002e50": {
+        "uuid": "aaf606c8c5002e50",
+        "title": "i2c",
+        "docType": 17,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164432999
+      },
+      "d7c80391bf904588": {
+        "uuid": "d7c80391bf904588",
+        "title": "mcu",
+        "docType": 17,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433108
+      },
+      "b5b0be943111206e": {
+        "uuid": "b5b0be943111206e",
+        "title": "mcu_io",
+        "docType": 17,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433146
+      },
+      "ca0d3c688dce0a60": {
+        "uuid": "ca0d3c688dce0a60",
+        "title": "pwr_analog",
+        "docType": 17,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433156
+      },
+      "fe9e124a70844eb7": {
+        "uuid": "fe9e124a70844eb7",
+        "title": "pwr_input",
+        "docType": 17,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433165
+      },
+      "178b9764e2388e9f": {
+        "uuid": "178b9764e2388e9f",
+        "title": "pwr_rails",
+        "docType": 17,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433172
+      },
+      "ad030b7ef6498f99": {
+        "uuid": "ad030b7ef6498f99",
+        "title": "pwr_vccx",
+        "docType": 17,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433224
+      },
+      "afcb61b93b80c9ea": {
+        "uuid": "afcb61b93b80c9ea",
+        "title": "thr",
+        "docType": 17,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433229
+      },
+      "0b3f07ffc16a17e0": {
+        "uuid": "0b3f07ffc16a17e0",
+        "title": "usb",
+        "docType": 17,
+        "source": "",
+        "version": "1798164431476",
+        "updateTime": 1798164433233
+      }
+    },
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "ab7debdafb72cfa5",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

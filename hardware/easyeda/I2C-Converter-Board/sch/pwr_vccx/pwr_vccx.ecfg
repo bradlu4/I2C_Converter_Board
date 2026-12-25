@@ -1,0 +1,9 @@
+{"type":"DOCHEAD","ticket":86}||{"docType":"SYMBOL","client":"e5695f0062e36509","uuid":"ad030b7ef6498f99","updateTime":1798164433224,"version":"1798164431476","editVersion":"4.1.140","user":{}}|
+{"type":"META","ticket":86,"id":"META"}||{"title":"pwr_vccx","tags":[],"docType":17,"source":""}|
+{"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0,"yAxisDirection":"up"}|
+{"type":"PART","ticket":2,"id":"1"}||{"title":"1"}|
+{"type":"RECT","ticket":3,"id":"ie0"}||{"partId":"1","groupId":"","locked":false,"zIndex":0,"dotX1":-160,"dotY1":35,"dotX2":160,"dotY2":-35,"radiusX":0,"radiusY":0,"rotation":0,"strokeColor":null,"strokeWidth":1,"strokeStyle":"SOLID","fillColor":null,"fillStyle":"NONE","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":4,"id":"ie1"}||{"partId":"1","groupId":"","locked":false,"zIndex":1,"parentId":"1","key":"Name","value":"pwr_vccx","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":5,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":5,"id":"ie2"}||{"partId":"1","groupId":"","locked":false,"zIndex":2,"parentId":"1","key":"Designator","value":"?","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":5,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","yAxisDirection":"up"}|
+{"type":"DOCHEAD","ticket":85}||{"docType":"SCH","client":"e5695f0062e36509","uuid":"ff0ffc485da2809f","updateTime":1798164433176,"version":"1798164431476","editVersion":"4.1.140","user":{}}|
+{"type":"META","ticket":85,"id":"META"}||{"title":"pwr_vccx","source":"","board":"","zIndex":null}
